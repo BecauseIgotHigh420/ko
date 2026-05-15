@@ -12,6 +12,5 @@ venv/
 .env
 .cache/
 .pytest_cache/
-data/output/
 *.log
 .DS_Store
