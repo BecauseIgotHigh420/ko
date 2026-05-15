@@ -3,7 +3,7 @@
 from typing import Dict, Type
 
 from .scrapers.base import BaseScraper
-from .scrapers import un_careers, eu_careers, workday, generic_html, successfactors
+from .scrapers import un_careers, eu_careers, workday, generic_html, successfactors, undp
 
 SCRAPER_REGISTRY: Dict[str, Type[BaseScraper]] = {
     "un_careers": un_careers.UNCareersScraper,
@@ -11,6 +11,7 @@ SCRAPER_REGISTRY: Dict[str, Type[BaseScraper]] = {
     "workday": workday.WorkdayScraper,
     "successfactors": successfactors.SuccessFactorsScraper,
     "generic_html": generic_html.GenericHTMLScraper,
+    "undp": undp.UNDPScraper,
 }
 
 
