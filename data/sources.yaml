@@ -1,0 +1,190 @@
+sources:
+  - organization: "United Nations"
+    group: "UN"
+    source_url: "https://careers.un.org/jobSearchDescription/search?jobFamily=&jobNet=&jobCategory=&salary=&dutyStation=&closing=0&language=en-US&setLng=en-US"
+    api_url: "https://careers.un.org/api/jobs?language=en-US&pageSize=50&pageNum=1"
+    scraper_type: "un_careers"
+
+  - organization: "UNDP"
+    group: "UN"
+    source_url: "https://jobs.undp.org/cj_view_jobs.cfm"
+    scraper_type: "generic_html"
+
+  - organization: "UNICEF"
+    group: "UN"
+    source_url: "https://jobs.unicef.org/cw/en-us/listing/"
+    scraper_type: "workday"
+
+  - organization: "UNHCR"
+    group: "UN"
+    source_url: "https://www.unhcr.org/careers-unhcr"
+    api_url: "https://www.unhcr.org/api/careers/jobs?language=en&status=open"
+    scraper_type: "generic_html"
+
+  - organization: "WFP"
+    group: "UN"
+    source_url: "https://career5.successfactors.eu/career?company=C0000168410P&lang=en_US&career_ns=job_listing&navBarLevel=JOB_LIST"
+    scraper_type: "successfactors"
+
+  - organization: "FAO"
+    group: "UN Specialized Agency"
+    source_url: "https://www.fao.org/employment/en/"
+    scraper_type: "generic_html"
+
+  - organization: "ILO"
+    group: "UN Specialized Agency"
+    source_url: "https://jobs.ilo.org/en-US/listing/"
+    scraper_type: "workday"
+
+  - organization: "WHO"
+    group: "UN Specialized Agency"
+    source_url: "https://who.wd2.myworkdayjobs.com/en-US/WHO"
+    scraper_type: "workday"
+
+  - organization: "UNESCO"
+    group: "UN Specialized Agency"
+    source_url: "https://careers.unesco.org/en-us/listing/"
+    scraper_type: "workday"
+
+  - organization: "IAEA"
+    group: "UN Related"
+    source_url: "https://www.iaea.org/employment"
+    scraper_type: "generic_html"
+
+  - organization: "IOM"
+    group: "UN Related"
+    source_url: "https://recruit.iom.int/en-US/listing/"
+    scraper_type: "workday"
+
+  - organization: "World Bank Group"
+    group: "International Financial Institution"
+    source_url: "https://jobs.worldbank.org/en/exp/all?startRow=0"
+    api_url: "https://jobs.worldbank.org/en/exp/all/list?startRow=0&pageSize=50"
+    scraper_type: "generic_html"
+
+  - organization: "IMF"
+    group: "International Financial Institution"
+    source_url: "https://www.imf.org/en/About/Recruitment"
+    scraper_type: "generic_html"
+
+  - organization: "African Development Bank"
+    group: "International Financial Institution"
+    source_url: "https://www.afdb.org/en/about-us/careers"
+    scraper_type: "generic_html"
+
+  - organization: "Inter-American Development Bank"
+    group: "International Financial Institution"
+    source_url: "https://jobs.iadb.org/en"
+    scraper_type: "workday"
+
+  - organization: "OECD"
+    group: "International Organization"
+    source_url: "https://www.oecd.org/en/about/careers.html"
+    api_url: "https://oecdgroup.taleo.net/careersection/ext/joblist.ftl?lang=en&radiusType=K&portal=7620164217&src=CWS-11240"
+    scraper_type: "generic_html"
+
+  - organization: "NATO"
+    group: "International Organization"
+    source_url: "https://www.nato.int/cps/en/natolive/vacancies.htm"
+    scraper_type: "generic_html"
+
+  - organization: "ESA"
+    group: "International Organization"
+    source_url: "https://esajobs.esa.int/careersection/1/joblist.ftl?lang=en"
+    scraper_type: "generic_html"
+
+  - organization: "EPO"
+    group: "International Organization"
+    source_url: "https://jobs.epo.org/cw/en-us/listing/"
+    scraper_type: "workday"
+
+  - organization: "WTO"
+    group: "International Organization"
+    source_url: "https://www.wto.org/english/thewto_e/vacan_e/career_e.htm"
+    scraper_type: "generic_html"
+
+  - organization: "ICC"
+    group: "International Court"
+    source_url: "https://www.icc-cpi.int/jobs"
+    scraper_type: "generic_html"
+
+  - organization: "ICRC"
+    group: "International Organization"
+    source_url: "https://careers.icrc.org/global/en/listing"
+    scraper_type: "workday"
+
+  - organization: "EU Careers"
+    group: "European Union"
+    source_url: "https://epso.europa.eu/en/job-opportunities/open-competitions"
+    api_url: "https://epso.europa.eu/api/en/job-opportunities?status=open"
+    scraper_type: "eu_careers"
+
+  - organization: "EEA"
+    group: "European Union Agency"
+    source_url: "https://www.eea.europa.eu/about-us/jobs"
+    scraper_type: "generic_html"
+
+  - organization: "EMA"
+    group: "European Union Agency"
+    source_url: "https://www.ema.europa.eu/en/about-us/careers"
+    scraper_type: "generic_html"
+
+  - organization: "EASA"
+    group: "European Union Agency"
+    source_url: "https://www.easa.europa.eu/en/the-agency/careers"
+    scraper_type: "generic_html"
+
+  - organization: "EFSA"
+    group: "European Union Agency"
+    source_url: "https://www.efsa.europa.eu/en/careers"
+    scraper_type: "generic_html"
+
+  - organization: "ECDC"
+    group: "European Union Agency"
+    source_url: "https://www.ecdc.europa.eu/en/about-us/work-us/vacancies"
+    scraper_type: "generic_html"
+
+  - organization: "EUDA"
+    group: "European Union Agency"
+    source_url: "https://www.euda.europa.eu/about/jobs_en"
+    scraper_type: "generic_html"
+
+  - organization: "EBA"
+    group: "European Union Agency"
+    source_url: "https://www.eba.europa.eu/about-us/careers"
+    scraper_type: "generic_html"
+
+  - organization: "ESMA"
+    group: "European Union Agency"
+    source_url: "https://www.esma.europa.eu/about-esma/careers"
+    scraper_type: "generic_html"
+
+  - organization: "EIOPA"
+    group: "European Union Agency"
+    source_url: "https://www.eiopa.europa.eu/about/careers_en"
+    scraper_type: "generic_html"
+
+  - organization: "Frontex"
+    group: "European Union Agency"
+    source_url: "https://www.frontex.europa.eu/careers/"
+    scraper_type: "generic_html"
+
+  - organization: "Europol"
+    group: "European Union Agency"
+    source_url: "https://www.europol.europa.eu/careers-procurement/vacancies"
+    scraper_type: "generic_html"
+
+  - organization: "Eurojust"
+    group: "European Union Agency"
+    source_url: "https://www.eurojust.europa.eu/about-us/jobs"
+    scraper_type: "generic_html"
+
+  - organization: "ECHA"
+    group: "European Union Agency"
+    source_url: "https://echa.europa.eu/about-us/jobs"
+    scraper_type: "generic_html"
+
+  - organization: "ENISA"
+    group: "European Union Agency"
+    source_url: "https://www.enisa.europa.eu/recruitment"
+    scraper_type: "generic_html"
