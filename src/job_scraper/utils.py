@@ -214,32 +214,44 @@ def normalize_country(location_text: Optional[str]) -> Optional[str]:
     if not text:
         return None
 
-    # Check direct alias mapping
+    # Check direct alias mapping (exact match first)
     if text in COUNTRY_ALIASES:
         return COUNTRY_ALIASES[text]
 
-    # Check if any full country name is contained
-    for alias, canonical in COUNTRY_ALIASES.items():
-        if alias in text:
-            return canonical
-
-    # Check city→country
+    # Check city→country first (cities are multi-char, safer match)
     for city, country in CITY_COUNTRY_MAP.items():
-        if city in text:
+        # Use word-boundary style matching: city must appear as whole word
+        pattern = r'\b' + re.escape(city) + r'\b'
+        if re.search(pattern, text):
             return country
+
+    # Check alias mapping with word-boundary matching
+    # Sort by length descending to prefer longer (more specific) matches
+    for alias, canonical in sorted(COUNTRY_ALIASES.items(), key=lambda x: -len(x[0])):
+        if len(alias) <= 2:
+            # Short 2-letter codes: only match as whole word or token
+            pattern = r'(?<![a-z])' + re.escape(alias) + r'(?![a-z])'
+        else:
+            pattern = r'\b' + re.escape(alias) + r'\b'
+        if re.search(pattern, text):
+            return canonical
 
     # Try extracting last comma-separated token (often country)
     if "," in location_text:
         parts = [p.strip() for p in location_text.split(",")]
-        last = parts[-1].lower()
+        last = parts[-1].lower().strip()
         if last in COUNTRY_ALIASES:
             return COUNTRY_ALIASES[last]
-        for alias, canonical in COUNTRY_ALIASES.items():
-            if alias in last:
-                return canonical
         for city, country in CITY_COUNTRY_MAP.items():
-            if city in last:
+            if re.search(r'\b' + re.escape(city) + r'\b', last):
                 return country
+        for alias, canonical in sorted(COUNTRY_ALIASES.items(), key=lambda x: -len(x[0])):
+            if len(alias) <= 2:
+                pattern = r'(?<![a-z])' + re.escape(alias) + r'(?![a-z])'
+            else:
+                pattern = r'\b' + re.escape(alias) + r'\b'
+            if re.search(pattern, last):
+                return canonical
 
     return None
 
