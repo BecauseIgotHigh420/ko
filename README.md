@@ -1,3 +1,79 @@
+# ko — data tools
+
+This repo hosts two standalone Python tools:
+
+1. **[GemHunter](#gemhunter--startup-gems-to-replicate)** — discover recently-founded startups that are already doing extremely well (via the TrustMRR verified-revenue API), and build your own filterable "gems to replicate" website.
+2. **[International Organizations Job Scraper](#international-organizations-job-scraper)** — collect job postings from the UN, EU agencies, IFIs, and more.
+
+---
+
+# GemHunter — startup gems to replicate
+
+Find **new startups founded in the last 6 months that already have strong,
+verified revenue** — the ideas most worth replicating. GemHunter pulls from the
+[TrustMRR API](https://trustmrr.com/docs/api) (revenue verified hourly via
+Stripe/RevenueCat/etc.), keeps only young companies, ranks them by a transparent
+gem score, and generates a standalone filterable HTML website plus JSON/CSV.
+
+## How the gem score works
+
+Each candidate is scored 0–100 from four log-scaled, min-max-normalised signals
+so no single mega-outlier dominates:
+
+| Signal | Weight | Meaning |
+|--------|-------:|---------|
+| **Traction** | 35% | Current monthly revenue (MRR / last 30 days) |
+| **Velocity** | 30% | Total revenue ÷ months since founding — how *fast* they got here |
+| **Growth** | 20% | 30-day revenue growth |
+| **Efficiency** | 15% | Revenue per visitor — do they monetise traffic well? |
+
+Only startups founded within the window (default 6 months) and above a minimum
+monthly revenue (default \$100) are considered. The per-startup breakdown is
+stored in `gems.json` so the ranking is fully explainable.
+
+## Setup
+
+```bash
+pip install -e ".[dev]"          # or: pip install -r requirements.txt
+
+# Your TrustMRR key (starts with tmrr_). Never commit it — .env is gitignored.
+export TRUSTMRR_API_KEY=tmrr_your_key_here
+```
+
+## Usage
+
+```bash
+# Top gems from the last 6 months -> data/output/gems.{html,json,csv}
+gemhunter run
+
+# Tighter window, scan deeper, seed the scan from the fastest growers
+gemhunter run --months 3 --max-pages 12 --sort growth-desc
+
+# Focus on one category, require real revenue
+gemhunter run --category ai --min-mrr 500 --top 40
+```
+
+Open `data/output/gems.html` in any browser — it's fully self-contained
+(search, category filter, sort, dark/light mode; no server needed).
+
+### `gemhunter run` options
+
+| Option | Default | Description |
+|--------|---------|-------------|
+| `--api-key` | `$TRUSTMRR_API_KEY` | TrustMRR API key (`tmrr_…`) |
+| `--months` | `6` | Max startup age in months (lookback window) |
+| `--max-pages` | `8` | Pages to scan (50/page, self-throttled to ~18 req/min) |
+| `--sort` | `revenue-desc` | Server-side sort seeding the scan (`growth-desc`, `best-deal`, …) |
+| `--category` | — | TrustMRR category slug (`ai`, `saas`, `fintech`, …) |
+| `--min-mrr` | `100` | Minimum monthly revenue to qualify |
+| `--top` | `60` | Keep the top N gems |
+| `--output-dir` | `data/output` | Where to write `gems.{html,json,csv}` |
+
+> Scores are heuristic signals, **not** investment advice. TrustMRR enforces
+> 20 requests/min per key; GemHunter self-throttles to stay under that.
+
+---
+
 # International Organizations Job Scraper
 
 A modular, production-quality Python scraper that collects job postings from

@@ -36,6 +36,10 @@ dev = [
 
 [project.scripts]
 job-scraper = "job_scraper.__main__:cli"
+gemhunter = "gemhunter.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/job_scraper", "src/gemhunter"]
 
 [tool.ruff]
 line-length = 100
