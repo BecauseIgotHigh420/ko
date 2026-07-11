@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html >
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="last-modified" content="Mon, 04 May 2026 18:38:55 GMT" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta name="description" content="Commission-free investing, plus the tools you need to put your money in motion. Sign up and get your first stock for free. Certain limitations apply." />
+<meta name="keywords" content="" />
+<meta name="robots" content="noindex,nofollow">
+
+<link rel="canonical" href="https://press.robinhood.com">
+
+<link rel="icon" href="//v.fastcdn.co/u/62ba1c13/65828194-0-Favicon-128x128.png" type="image/png">
+<link rel="apple-touch-icon" href="//v.fastcdn.co/u/62ba1c13/65828194-0-Favicon-128x128.png" type="image/png">
+<title>Robinhood | Let’s put your money to work</title>
+
+    <meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Robinhood | Let’s put your money to work">
+<meta property="og:description" content="Commission-free investing, plus the tools you need to put your money in motion. Sign up and get your first stock for free. Certain limitations apply.">
+<meta property="og:site_name" content="">
+<meta property="og:url" content="https://press.robinhood.com">
+<meta property="og:image" content="https://v.fastcdn.co/u/62ba1c13/56105646-0-RH-Header-1200x672.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://v.fastcdn.co/u/62ba1c13/56105646-0-RH-Header-1200x672.png">
+
+    
+
+    <link rel="preload" as="script" href="//g.fastcdn.co/js/utils.1fafbdaa1d1813a4d8aa1.js"></link>
+    <link rel="preload" as="script" href="//g.fastcdn.co/js/Cradle.57a75cdd0059ccef60c11.js"></link>
+    <link rel="preconnect dns-prefetch" href="https://ec.instapagemetrics.com" crossorigin></link>
+
+
+
+    <!-- Facebook Pixel -->
+<script>
+function setupFBPixel(){
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1887010164928006');
+  fbq('track', 'PageView');
+};
+
+setupFBPixel();
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1887010164928006&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel -->
+
+
+    <!-- Google Tag Manager -->
+<script>
+function setupGTM() {
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5Q7W7D3');
+}
+
+setupGTM();
+</script>
+<!-- End Google Tag Manager -->
+
+
+
+    
+
+  <style type="text/css" media="screen">
+    body{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;margin:0;width:100%;font-family:CapsuleSansText;font-weight:400;background:rgb(255,255,255);}:root{--item-cover-z-index:1000030;--section-relative-margin:0 auto;}a{text-decoration:none;color:inherit;}a:not(.btn):hover{text-decoration:underline;}input,select,textarea,p,h1,h2,h3,h4,h5,h6{margin:0;font-size:inherit;font-weight:inherit;}u > span{text-decoration:inherit;}ol,ul{padding-left:2.5rem;margin:.625rem 0;}p{word-wrap:break-word;}h1 > span,h2 > span,h3 > span,h4 > span,h5 > span,h6 > span{display:block;word-wrap:break-word;}iframe{border:0;}*{box-sizing:border-box;}:root.js-text-scaling{--mobile-font-size:4vw;--default-font-size:16px;}.item-absolute{position:absolute;}.item-relative{position:relative;}.item-block{display:block;height:100%;width:100%;}.item-cover{z-index:var(--item-cover-z-index);}body#landing-page .iti.iti--container.iti--inline-dropdown,body#landing-page .iti.iti--container.iti--fullscreen-popup{z-index:calc(var(--item-cover-z-index) + 1);}.item-breakword{word-wrap:break-word;}.item-content-box{box-sizing:content-box;}.hidden{display:none;}body#landing-page#landing-page .hidden-step{visibility:hidden;width:0;height:0;}.clearfix{clear:both;}sup,sub{margin-left:0.1rem;line-height:0;}body#landing-page .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:none;}@keyframes slide-down{from{opacity:0;transform:translateY(-50px);}}@keyframes fade-in{from{opacity:0;}}@supports (-webkit-overflow-scrolling:touch){@media (-webkit-min-device-pixel-ratio:2), (min-resolution:192dpi){.image[src$=".svg"]{width:calc(100% + 1px);}}}.show-for-sr{border:0 !important;clip:rect(1px,1px,1px,1px) !important;-webkit-clip-path:inset(50%) !important;clip-path:inset(50%) !important;height:1px !important;margin:-1px !important;overflow:hidden !important;padding:0 !important;position:absolute !important;width:1px !important;white-space:nowrap !important;}.headline,.accordion-headline > .text{font-family:Phonic;font-weight:400;font-style:normal;}.btn{font-family:CapsuleSansText;}.section-fit{max-width:400px;}.section-relative{position:relative;margin:0 auto;}.js-text-scaling .section-relative{margin:var(--section-relative-margin);}.section-inner{height:100%;}[class*='sticky-block-footer'] .section:last-child{bottom:0;z-index:1000015;}[class*='sticky-block-header'] .section:first-child{top:0;z-index:1000015;}.sticky-block-header .section:first-child,.sticky-block-footer .section:last-child{position:sticky;}#page-block-kcghvc15eha{height:3.4375rem;max-width:100%;}#page-block-kcghvc15eha .section-holder-border{border:0;border-right:0;border-left:0;}#page-block-kcghvc15eha .section-block{background:rgb(255,255,255);height:3.4375rem;}#page-block-kcghvc15eha .section-holder-overlay{display:none;}#element-323{top:0.6875rem;left:1.25rem;height:2rem;width:22.5rem;z-index:9;color:#37465A;font-size:1.4375rem;line-height:2.0125rem;text-align:right;font-weight:400;}#element-323 .x_7b2817bf{color:#000000;}#element-323 strong{font-weight:700;}#element-323.headline{font-weight:400;}#element-226{top:0.9375rem;left:1.25rem;height:1.5rem;width:8rem;z-index:7;}#page-block-1s34pxmw1qd{height:24.4375rem;max-width:400px;}#page-block-1s34pxmw1qd .section-holder-border{border:0;}#page-block-1s34pxmw1qd .section-block{background:url(//v.fastcdn.co/u/62ba1c13/65175378-0-press-page-mobile.svg) repeat rgb(0,0,0) 50% 50% / cover;height:24.4375rem;}#page-block-1s34pxmw1qd .section-holder-overlay{display:none;}#element-2{top:2.375rem;left:2.5625rem;height:4.5625rem;width:19.75rem;z-index:4;color:#FFFFFF;font-size:1.625rem;line-height:2.275rem;text-align:center;font-weight:400;}#element-2 .x_f2074b6c{color:#ffffff;}#element-2 strong{font-weight:700;}#element-2.headline{font-weight:400;}#page-block-qtihu69v9qb{height:30.3125rem;max-width:100%;}#page-block-qtihu69v9qb .section-holder-border{border:0;}#page-block-qtihu69v9qb .section-block{background:rgb(255,255,255);height:30.3125rem;}#page-block-qtihu69v9qb .section-holder-overlay{display:none;}#element-246{top:2.625rem;left:0;height:2.25rem;width:24.9375rem;z-index:8;color:#000000;font-size:1.625rem;line-height:2.275rem;text-align:center;font-weight:400;}#element-246 .x_7b2817bf{color:#000000;}#element-246.headline{font-weight:400;}#element-324{top:11.25rem;left:0;height:1.9375rem;width:24.9375rem;z-index:10;color:#000000;font-size:1.625rem;line-height:1.95rem;text-align:center;font-weight:400;}#element-324 .x_7b2817bf{color:#000000;}#element-324.headline{font-weight:400;}#element-325{top:19.8125rem;left:0;height:1.9375rem;width:24.9375rem;z-index:11;color:#000000;font-size:1.625rem;line-height:1.95rem;text-align:center;font-weight:400;}#element-325 .x_7b2817bf{color:#000000;}#element-325.headline{font-weight:400;}#element-326{top:6.125rem;left:0;height:1.375rem;width:24.9375rem;z-index:12;color:#000000;font-size:1.125rem;line-height:1.35rem;text-align:center;font-weight:400;}#element-326 .x_7b2817bf{color:#000000;}#element-326 strong{font-weight:700;}#element-326.headline{font-weight:400;}#element-327{top:14.5625rem;left:0;height:1.375rem;width:24.9375rem;z-index:13;color:#000000;font-size:1.125rem;line-height:1.35rem;text-align:center;font-weight:400;}#element-327 .x_7b2817bf{color:#000000;}#element-327 strong{font-weight:700;}#element-327.headline{font-weight:400;}#element-361{top:23.9375rem;left:6.5rem;height:1.875rem;width:2rem;z-index:18;}#element-360{top:23.9375rem;left:9.8125rem;height:1.875rem;width:2rem;z-index:17;}#element-359{top:23.9375rem;left:13.125rem;height:1.875rem;width:2rem;z-index:16;}#element-358{top:24.0625rem;left:16.4375rem;height:1.5625rem;width:2rem;z-index:15;}#element-358 .cropped{background:url(//v.fastcdn.co/u/62ba1c13/65143361-0-X.svg) 0 -0.2308rem / 2rem 1.9231rem;}#page-block-f8bmwv041r5{height:136.4375rem;max-width:100%;}#page-block-f8bmwv041r5 .section-holder-border{border:0.0625rem solid #000000;border-right:0;border-left:0;}#page-block-f8bmwv041r5 .section-block{background:rgb(255,255,255);height:136.4375rem;}#page-block-f8bmwv041r5 .section-holder-overlay{display:none;}#element-9{top:2.5rem;left:1.25rem;height:1.625rem;width:22.5rem;z-index:3;color:#000000;font-size:1.625rem;line-height:1.625rem;text-align:center;font-weight:400;}#element-9 .x_7b2817bf{color:#000000;}#element-9 strong{font-weight:700;}#element-9.headline{font-weight:400;}#element-365{top:6.3125rem;left:1.25rem;height:21.0625rem;width:22.5rem;z-index:25;}.circle{border-radius:50%;}.shape{height:inherit;}.line-horizontal{height:.625rem;}.line-vertical{height:100%;margin-right:.625rem;}[class*='line-']{box-sizing:content-box;}.item-relative .line-horizontal{height:0;width:100%;}.item-relative .line-vertical{height:100%;width:0;}.item-relative > .box,.item-relative > .circle{width:100%;height:100%;}#element-365 .shape{border:0.0625rem solid #D4D0C9;border-radius:1.5625rem 1.5625rem 1.5625rem 1.5625rem;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII=) repeat 41% 0 / cover;}#element-259{top:28.625rem;left:1.25rem;height:2.25rem;width:17.75rem;z-index:23;color:#000000;font-size:1.625rem;line-height:2.275rem;text-align:left;font-weight:400;}#element-259 .x_7b2817bf{color:#000000;}#element-259.headline{font-weight:400;}#element-264{top:32.3125rem;left:1.25rem;height:2.8125rem;width:17.75rem;z-index:24;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-264 .x_7b2817bf{color:#000000;}#element-264.paragraph{font-weight:400;}#element-264 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-264 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-264 li::marker{font-size:16px;color:inherit;}#element-381{top:36.3125rem;left:1.25rem;height:1.5rem;width:8.5625rem;z-index:28;}#element-344{top:42.875rem;left:1.25rem;height:15.5625rem;width:22.5rem;z-index:14;}#element-371{top:59.6875rem;left:1.25rem;height:2.25rem;width:17.75rem;z-index:26;color:#000000;font-size:1.625rem;line-height:2.275rem;text-align:left;font-weight:400;}#element-371.headline{font-weight:400;}#element-372{top:63.375rem;left:1.25rem;height:2.8125rem;width:17.75rem;z-index:27;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-372.paragraph{font-weight:400;}#element-372 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-372 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-372 li::marker{font-size:16px;color:inherit;}#element-382{top:67.375rem;left:1.25rem;height:1.5rem;width:8.5625rem;z-index:29;}#element-356{top:74rem;left:1.25rem;height:15.5625rem;width:22.5rem;z-index:21;}#element-347{top:90.8125rem;left:1.25rem;height:2.25rem;width:17.75rem;z-index:19;color:#000000;font-size:1.625rem;line-height:2.275rem;text-align:left;font-weight:400;}#element-347 .x_7b2817bf{color:#000000;}#element-347.headline{font-weight:400;}#element-349{top:94.4375rem;left:1.25rem;height:7rem;width:19.9375rem;z-index:20;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-349 .x_7b2817bf{color:#000000;}#element-349.paragraph{font-weight:400;}#element-349 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-349 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-349 li::marker{font-size:16px;color:inherit;}#element-362{top:102rem;left:1.25rem;height:6rem;width:19.625rem;z-index:22;color:#000000;font-size:0.75rem;line-height:1.2rem;text-align:left;font-weight:400;}#element-362 .x_7b2817bf{color:#000000;}#element-362.paragraph{font-weight:400;}#element-362 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-362 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-362 li::marker{font-size:16px;color:inherit;}#element-383{top:109.5rem;left:1.25rem;height:1.5rem;width:8.5625rem;z-index:30;}#page-block-2mqth2mr87l{height:31.625rem;max-width:100%;}#page-block-2mqth2mr87l .section-holder-border{border:0;}#page-block-2mqth2mr87l .section-block{background:rgb(0,0,0);height:31.625rem;}#page-block-2mqth2mr87l .section-holder-overlay{display:none;}#element-225{top:3.0625rem;left:1.25rem;height:1.6875rem;width:8.75rem;z-index:6;}#element-105{top:6rem;left:1.25rem;height:13.5rem;width:21.8125rem;z-index:5;color:#37465A;font-size:0.875rem;line-height:1.225rem;text-align:left;font-weight:400;}#element-105 .x_f2074b6c{color:#ffffff;}#element-105.paragraph{font-weight:400;}#element-105 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-105 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-105 li::marker{font-size:16px;color:inherit;}@font-face{font-family:"CapsuleSansText";src:url("https://v.fastcdn.co/a/1614802151_capsulesanstext-medium.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:500;font-display:swap;}@font-face{font-family:"CapsuleSansText";src:url("https://v.fastcdn.co/a/1614802151_capsulesanstext-light.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:300;font-display:swap;}@font-face{font-family:"CapsuleSansText";src:url("https://v.fastcdn.co/a/1614802150_capsulesanstext-demi.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:600;font-display:swap;}@font-face{font-family:"CapsuleSansText";src:url("https://v.fastcdn.co/a/1614802150_capsulesanstext-book.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:400;font-display:swap;}@font-face{font-family:"CapsuleSansText";src:url("https://v.fastcdn.co/a/1614802150_capsulesanstext-bold.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:700;font-display:swap;}@font-face{font-family:"Phonic";src:url("https://cdn.robinhood.com/assets/generated_assets/robinhood_presents/cab3bc984eb7772025165c752a262fd4875da177838cd386e252dae693ab8479-RHPhonic-Regular.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:400;font-display:swap;}@font-face{font-family:"Phonic";src:url("https://cdn.robinhood.com/assets/generated_assets/robinhood_presents/2212e0fdaa4ff7c39dab4c2f7da6f2c295a5ff42d235f43f612fe0c1e4ffc8b5-RHPhonic-Light.otf"), local("Open Sans"), url("https://storage.googleapis.com/instapage-fonts/OpenSans.ttf");font-weight:300;font-display:swap;}@media screen and (max-width:400px){:root{font-size:4vw;}:root.js-text-scaling{font-size:var(--mobile-font-size);}}@media screen and (min-width:401px) and (max-width:767px){:root{font-size:16px;}:root.js-text-scaling{font-size:var(--default-font-size);}}@media screen and (min-width:768px) and (max-width:1200px){:root{font-size:1.33vw;}}@media screen and (min-width:768px) and (max-width:7680px){.hidden-desktop{display:none;}}@media screen and (max-width:767px){.hidden-mobile{display:none;}.sticky-block-header-onlyonmobile .section:first-child,.sticky-block-footer-onlyonmobile .section:last-child{position:sticky;}}@media screen and (min-width:768px){.section-fit{max-width:60rem;}.sticky-block-header-onlyondesktop .section:first-child,.sticky-block-footer-onlyondesktop .section:last-child{position:sticky;}#page-block-kcghvc15eha{height:5rem;max-width:100%;}#page-block-kcghvc15eha .section-holder-border{border:0;border-right:0;border-left:0;}#page-block-kcghvc15eha .section-block{background:rgb(255,255,255);height:5rem;}#page-block-kcghvc15eha .section-holder-overlay{display:none;}#element-323{top:1.0625rem;left:40.125rem;height:2.8125rem;width:23.125rem;z-index:9;color:#37465A;font-size:1.75rem;line-height:2.8rem;text-align:right;font-weight:400;}#element-323 .x_7b2817bf{color:#000000;}#element-323 strong{font-weight:700;}#element-323.headline{font-weight:400;}#element-226{top:1.6875rem;left:-5.625rem;height:1.625rem;width:8.5rem;z-index:7;}#page-block-1s34pxmw1qd{height:28.3125rem;max-width:100%;}#page-block-1s34pxmw1qd .section-holder-border{border:0;}#page-block-1s34pxmw1qd .section-block{background:url(//v.fastcdn.co/u/62ba1c13/65190968-0-press-page-hero-1200.jpg) repeat rgb(0,0,0) 50% 50% / cover;height:28.3125rem;}#page-block-1s34pxmw1qd .section-holder-overlay{display:none;}#element-2{top:10.875rem;left:8rem;height:6.125rem;width:27.1875rem;z-index:4;color:#FFFFFF;font-size:2.5625rem;line-height:3.075rem;text-align:left;font-weight:400;}#element-2 .x_f2074b6c{color:#ffffff;}#element-2 strong{font-weight:700;}#element-2.headline{font-weight:400;}#page-block-qtihu69v9qb{height:16.3125rem;max-width:100%;}#page-block-qtihu69v9qb .section-holder-border{border:0;border-right:0;border-left:0;}#page-block-qtihu69v9qb .section-block{background:rgb(255,255,255);height:16.3125rem;}#page-block-qtihu69v9qb .section-holder-overlay{display:none;}#element-246{top:5.25rem;left:-3.375rem;height:2.125rem;width:17.1875rem;z-index:8;color:#000000;font-size:1.75rem;line-height:2.1rem;text-align:center;font-weight:400;}#element-246 .x_7b2817bf{color:#000000;}#element-246.headline{font-weight:400;}#element-324{top:5.25rem;left:22.6875rem;height:2.125rem;width:16.625rem;z-index:10;color:#000000;font-size:1.75rem;line-height:2.1rem;text-align:center;font-weight:400;}#element-324 .x_7b2817bf{color:#000000;}#element-324.headline{font-weight:400;}#element-325{top:5.25rem;left:48.0625rem;height:2.125rem;width:10.0625rem;z-index:11;color:#000000;font-size:1.75rem;line-height:2.1rem;text-align:center;font-weight:400;}#element-325 .x_7b2817bf{color:#000000;}#element-325.headline{font-weight:400;}#element-326{top:9.125rem;left:-3.375rem;height:1.375rem;width:18.3125rem;z-index:12;color:#000000;font-size:1.125rem;line-height:1.35rem;text-align:center;font-weight:400;}#element-326 .x_7b2817bf{color:#000000;}#element-326 strong{font-weight:700;}#element-326.headline{font-weight:400;}#element-327{top:9.125rem;left:18.0625rem;height:1.375rem;width:25.875rem;z-index:13;color:#000000;font-size:1.125rem;line-height:1.35rem;text-align:center;font-weight:400;}#element-327 .x_7b2817bf{color:#000000;}#element-327 strong{font-weight:700;}#element-327.headline{font-weight:400;}#element-361{top:9.3125rem;left:48.0625rem;height:1.5rem;width:1.625rem;z-index:18;}#element-360{top:9.3125rem;left:50.875rem;height:1.5rem;width:1.625rem;z-index:17;}#element-359{top:9.3125rem;left:53.6875rem;height:1.5rem;width:1.625rem;z-index:16;}#element-358{top:9.4375rem;left:56.4375rem;height:1.25rem;width:1.625rem;z-index:15;}#element-358 .cropped{background:url(//v.fastcdn.co/u/62ba1c13/65143361-0-X.svg) 0 -0.1846rem / 1.625rem 1.5385rem;}#page-block-f8bmwv041r5{height:96.9375rem;max-width:100%;}#page-block-f8bmwv041r5 .section-holder-border{border:0.0625rem solid #000000;border-right:0;border-left:0;}#page-block-f8bmwv041r5 .section-block{background:rgb(255,255,255);height:96.9375rem;}#page-block-f8bmwv041r5 .section-holder-overlay{display:none;}#element-9{top:4.5625rem;left:0;height:3.6875rem;width:59.9375rem;z-index:3;color:#000000;font-size:3.0625rem;line-height:3.675rem;text-align:center;font-weight:400;}#element-9 .x_7b2817bf{color:#000000;}#element-9 strong{font-weight:700;}#element-9.headline{font-weight:400;}#element-365{top:14.1875rem;left:3.9375rem;height:21.0625rem;width:30.75rem;z-index:25;}#element-365 .shape{border:0.0625rem solid #D4D0C9;border-radius:1.5625rem 1.5625rem 1.5625rem 1.5625rem;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII=) repeat 41% 0 / cover;}#element-259{top:14.1875rem;left:38.1875rem;height:2.4375rem;width:17.75rem;z-index:23;color:#000000;font-size:1.75rem;line-height:2.45rem;text-align:left;font-weight:400;}#element-259 .x_7b2817bf{color:#000000;}#element-259.headline{font-weight:400;}#element-264{top:17.3125rem;left:38.1875rem;height:2.8125rem;width:17.75rem;z-index:24;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-264 .x_7b2817bf{color:#000000;}#element-264.paragraph{font-weight:400;}#element-264 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-264 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-264 li::marker{font-size:16px;color:inherit;}#element-381{top:21.6875rem;left:38.1875rem;height:1.5rem;width:8.5625rem;z-index:28;}#element-344{top:41.25rem;left:3.9375rem;height:21.0625rem;width:30.5rem;z-index:14;}#element-371{top:41.25rem;left:38.1875rem;height:2.4375rem;width:17.75rem;z-index:26;color:#000000;font-size:1.75rem;line-height:2.45rem;text-align:left;font-weight:400;}#element-371.headline{font-weight:400;}#element-372{top:44.625rem;left:38.1875rem;height:2.8125rem;width:17.75rem;z-index:27;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-372.paragraph{font-weight:400;}#element-372 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-372 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-372 li::marker{font-size:16px;color:inherit;}#element-382{top:49rem;left:38.1875rem;height:1.5rem;width:8.5625rem;z-index:29;}#element-356{top:68.25rem;left:4rem;height:21.0625rem;width:30.5rem;z-index:21;}#element-347{top:68.25rem;left:38.1875rem;height:2.4375rem;width:17.75rem;z-index:19;color:#000000;font-size:1.75rem;line-height:2.45rem;text-align:left;font-weight:400;}#element-347 .x_7b2817bf{color:#000000;}#element-347.headline{font-weight:400;}#element-349{top:71.3125rem;left:38.1875rem;height:7rem;width:19.9375rem;z-index:20;color:#000000;font-size:0.875rem;line-height:1.4rem;text-align:left;font-weight:400;}#element-349 .x_7b2817bf{color:#000000;}#element-349.paragraph{font-weight:400;}#element-349 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-349 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-349 li::marker{font-size:16px;color:inherit;}#element-362{top:78.8125rem;left:38.1875rem;height:6rem;width:19.625rem;z-index:22;color:#000000;font-size:0.75rem;line-height:1.2rem;text-align:left;font-weight:400;}#element-362 .x_7b2817bf{color:#000000;}#element-362.paragraph{font-weight:400;}#element-362 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-362 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-362 li::marker{font-size:16px;color:inherit;}#element-383{top:86.3125rem;left:38.1875rem;height:1.5rem;width:8.5625rem;z-index:30;}#page-block-2mqth2mr87l{height:16.9375rem;max-width:100%;}#page-block-2mqth2mr87l .section-holder-border{border:0;}#page-block-2mqth2mr87l .section-block{background:rgb(0,0,0);height:16.9375rem;}#page-block-2mqth2mr87l .section-holder-overlay{display:none;}#element-225{top:3.125rem;left:-5.625rem;height:2.5rem;width:13.0625rem;z-index:6;}#element-105{top:3.125rem;left:12.0625rem;height:9.625rem;width:46.4375rem;z-index:5;color:#37465A;font-size:0.75rem;line-height:1.2rem;text-align:left;font-weight:400;}#element-105 .x_f2074b6c{color:#ffffff;}#element-105.paragraph{font-weight:400;}#element-105 ul{padding-left:max(40px,calc(16px * 1));list-style-type:disc;}#element-105 ol{list-style-type:decimal;padding-left:max(40px,calc(16px * 1));}#element-105 li::marker{font-size:16px;color:inherit;}} 
+  </style>
+
+    <script>
+  window.__variantsData = [ { name: 'A', chance: 100 } ];
+
+window.__page_id = 24008414;
+  window.__customer_id = 4213106;
+  window.__default_experience_id = 24008414;
+  window.__version = 29;
+  window.__variant = "A";
+  window.__variant_id = 1;
+  window.__variant_custom_name = "Variation A";
+  window.__preview = false;
+  window.__page_type = 2;
+  window.__variant_hash = "3d951916362f754940ce65bb8d74412bc97600b3";
+  window.__page_domain = "press.robinhood.com";
+  window.__page_generator = true;
+  window.__experiment_id = null;
+  window._Translate = { 
+    translations: {},
+    set: function (text, translation) { this.translations[text] = translation; },
+    get: function (text) { return this.translations[text] || text; }
+  };
+</script>
+<script id="ip-config" type="application/json">
+  {"mobileDisabled":false,"snowplowWrapperUrl":"//g.fastcdn.co/js/sptw.31d41b233d6e5d26d7141.js","downloadFileEndpoint":"https://app.instapage.com/ajax/pageserver/files/serve-file","reCaptchaEnabled":false,"snowplowUrl":"https://cdn.instapagemetrics.com/t/js/3/it.js"}
+</script>
+
+  <script id="ip-analytics" type="application/json">{"trackingData":{"ownerId":3803961,"customerId":4213106,"pageId":24008414,"publishedVersion":29,"variationName":"A","variationId":1,"linkedVariationId":2,"variation":"A","trackedLinks":[{"href":"https://robinhood.com/","ariaLabel":"","id":"7wtz4x0h83r","type":"url","track":true,"targetNewWindow":false,"passParameters":false},{"href":"mailto:press@robinhood.com","ariaLabel":"","id":"k0ej23p4nym","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.linkedin.com/company/robinhood","ariaLabel":"","id":"ay4swkcdcz","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.instagram.com/robinhoodapp/?hl=en","ariaLabel":"","id":"uc3ulj2qcc","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.facebook.com/robinhoodapp/","ariaLabel":"","id":"sgos6kf1mqh","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.robinhood.com","ariaLabel":"","id":"8htsqdx0eln","type":"url","track":true,"targetNewWindow":false,"passParameters":false}],"allLinks":[{"href":"https://robinhood.com/","ariaLabel":"","id":"7wtz4x0h83r","type":"url","track":true,"targetNewWindow":false,"passParameters":false},{"href":"mailto:press@robinhood.com","ariaLabel":"","id":"k0ej23p4nym","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://robinhood.com/us/en/newsroom/","ariaLabel":"","id":"ws0sh267tnh","type":"url","track":false,"targetNewWindow":false,"passParameters":false},{"href":"https://www.linkedin.com/company/robinhood","ariaLabel":"","id":"ay4swkcdcz","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.instagram.com/robinhoodapp/?hl=en","ariaLabel":"","id":"uc3ulj2qcc","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://www.facebook.com/robinhoodapp/","ariaLabel":"","id":"sgos6kf1mqh","type":"url","track":true,"targetNewWindow":true,"passParameters":false},{"href":"https://twitter.com/RobinhoodApp?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor","ariaLabel":"","id":"jdeu539vkg9","type":"url","track":false,"targetNewWindow":true,"passParameters":false},{"href":"//v.fastcdn.co/u/62ba1c13/65871811-0-Robinhood.-Leadershi.zip","ariaLabel":"","id":"h922rme3c3q","type":"download","track":false,"targetNewWindow":false,"passParameters":false},{"type":"url","track":false,"targetNewWindow":false,"passParameters":false},{"href":"//v.fastcdn.co/u/62ba1c13/65200321-0-RobinhoodProducts.zip","ariaLabel":"","id":"jd8ehvlalpd","type":"download","track":false,"targetNewWindow":false,"passParameters":false},{"type":"url","track":false,"targetNewWindow":false,"passParameters":false},{"href":"//v.fastcdn.co/u/62ba1c13/65828198-0-Robinhood-Logos.zip","ariaLabel":"","id":"uo8xzapvyye","type":"download","track":false,"targetNewWindow":false,"passParameters":false},{"href":"https://www.robinhood.com","ariaLabel":"","id":"8htsqdx0eln","type":"url","track":true,"targetNewWindow":false,"passParameters":false}],"user_id":3803961},"conversionSettings":{"forms":true,"links":true,"external":false}}</script>
+
+  <script id="ip-trkr" type="text/javascript" async=1>
+    ;(function(p,l,o,w,i,n,g){if(!p[i]){p.GlobalSnowplowNamespace=p.GlobalSnowplowNamespace||[];
+    p.GlobalSnowplowNamespace.push(i);p[i]=function(){(p[i].q=p[i].q||[]).push(arguments)
+    };p[i].q=p[i].q||[];n=l.createElement(o);g=l.getElementsByTagName(o)[0];n.async=1;
+    n.src=w;g.parentNode.insertBefore(n,g)}}(window,document,"script","https://cdn.instapagemetrics.com/t/js/3/it.js","instapageSp"));
+    ;(function(i,n,s,t,a,p,g){i[a]||(i[a]=function(){(i[a].q=i[a].q||[]).push(arguments)},
+    i[a].q=i[a].q||[],p=n.createElement(s),g=n.getElementsByTagName(s)[0],p.async=1,
+    p.src=t,g.parentNode.insertBefore(p,g))}(window,document,"script","//g.fastcdn.co/js/sptw.31d41b233d6e5d26d7141.js","_instapageSnowplow"));
+    try {
+      var trackingData = JSON.parse(document.querySelector('#ip-analytics').text).trackingData;
+      window._instapageSnowplow('setWrapperConfig', {
+        lpContext: {
+          lp_id: trackingData.pageId,
+          lp_variation_id: trackingData.variationId,
+          lp_version: trackingData.publishedVersion,
+          subaccount_id: trackingData.customerId
+        },
+        collectorHost: "https://ec.instapagemetrics.com"
+      });
+      if (!localStorage.getItem('IP_NO_TRACKING')) {
+        window._instapageSnowplow('enableActivityTracking');
+        window._instapageSnowplow('trackPageView');
+      }
+    } catch (e) {
+      console.warn('Snowplow tracker error', e);
+    }
+  </script>
+
+  <script id="ip-cm" type="text/javascript" async=1>
+    ;(function(c,o,n,s,e,m,a){c[e]||(c[e]=function(){(c[e].q=c[e].q||[]).push(arguments)},
+     c[e].q=c[e].q||[],m=o.createElement(n),a=o.getElementsByTagName(n)[0],m.async=1,
+     m.src=s,a.parentNode.insertBefore(m,a))}(window,document,"script","https://g.fastcdn.co/js/cm.js","_instapageConsentManagement"));
+ </script>
+
+
+
+
+
+    <script   src="//g.fastcdn.co/js/utils.1fafbdaa1d1813a4d8aa1.js"></script>
+
+  <!-- F_INSTAPAGE[dynamic_text_replacement;page_generator] -->
+
+  <!-- Workspace Level Script Head -->
+  
+  <!-- end Workspace Level Script Head -->
+
+  <!-- custom HEAD code-->
+  <meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@RobinhoodApp" />
+<meta name="twitter:title" content="Let's put your money to work" />
+<meta name="twitter:description" content="Commission-free investing, plus the tools you need to put your money in motion. Sign up and get your first stock for free. Certain limitations apply." />
+<meta name="twitter:image" content="http://v.fastcdn.co/u/62ba1c13/56105646-0-RH-Header-1200x672.png" />
+  
+  <!-- end custom HEAD code-->
+
+  <!--Website schema -->
+  <!-- end Website schema -->
+</head>
+<body id="landing-page">
+<!-- Workspace Level Script Body -->
+
+<!-- end Workspace Level Script Body -->
+
+<!-- custom BODY code-->
+
+
+<!-- end custom BODY code-->
+
+
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Q7W7D3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+<main class="">
+    <section class="section section-relative " id="page-block-kcghvc15eha" data-at="section">
+   
+  <div class="section-holder-border item-block item-absolute" data-at="section-border"></div>
+  <div class="section-holder-overlay item-block item-absolute" data-at="section-overlay"></div>
+  <div class="section-block">
+    <div class="section-inner section-fit section-relative">
+        <div class="widget item-absolute headline " id="element-323" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf">Press</span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-226">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://robinhood.com/" 
+      class="url-link item-content-box item-block" 
+      id="link-7wtz4x0h83r"
+      
+      data-at="image-link"
+      data-link-7wtz4x0h83r
+      
+      
+      
+      
+      
+    >
+      <img
+        class="item-content-box item-block image "
+        data-at="image"
+        alt=""
+        src="//v.fastcdn.co/t/62ba1c13/4071728a/1728969419-65144984-136x26-RH-lockup-black.png"
+        srcset="//v.fastcdn.co/t/62ba1c13/4071728a/1728969419-65144984-272x52-RH-lockup-black.png 2x"
+      >
+    </a>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="section section-relative " id="page-block-1s34pxmw1qd" data-at="section">
+   
+  <div class="section-holder-border item-block item-absolute" data-at="section-border"></div>
+  <div class="section-holder-overlay item-block item-absolute" data-at="section-overlay"></div>
+  <div class="section-block">
+    <div class="section-inner section-fit section-relative">
+        <div class="widget item-absolute headline " id="element-2" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_f2074b6c">Robinhood Media Resources</span></span>
+    </h1>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="section section-relative " id="page-block-qtihu69v9qb" data-at="section">
+   
+  <div class="section-holder-border item-block item-absolute" data-at="section-border"></div>
+  <div class="section-holder-overlay item-block item-absolute" data-at="section-overlay"></div>
+  <div class="section-block">
+    <div class="section-inner section-fit section-relative">
+        <div class="widget item-absolute headline " id="element-246" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf">Contact</span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-324" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf">News</span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-325" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf">Social</span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-326" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf"><a href="mailto:press@robinhood.com" id="link-k0ej23p4nym" target="_blank" data-link-k0ej23p4nym class="url-link">press@robinhood.com</a></span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-327" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf"><a href="https://robinhood.com/us/en/newsroom/" id="link-ws0sh267tnh" data-link-ws0sh267tnh class="url-link">newsroom.aboutrobinhood.com</a></span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-361">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://www.linkedin.com/company/robinhood" 
+      class="url-link item-content-box item-block" 
+      id="link-ay4swkcdcz"
+      
+      data-at="image-link"
+      data-link-ay4swkcdcz
+      target="_blank"
+      
+      
+      
+      
+    >
+      <img
+        class="item-content-box item-block image "
+        data-at="image"
+        alt=""
+        src="//v.fastcdn.co/t/62ba1c13/4071728a/1728969422-57903611-26x24-LinkedIn-Logo.png"
+        srcset="//v.fastcdn.co/t/62ba1c13/4071728a/1728969422-57903611-52x48-LinkedIn-Logo.png 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-360">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://www.instagram.com/robinhoodapp/?hl&#x3D;en" 
+      class="url-link item-content-box item-block" 
+      id="link-uc3ulj2qcc"
+      
+      data-at="image-link"
+      data-link-uc3ulj2qcc
+      target="_blank"
+      
+      
+      
+      
+    >
+      <img
+        class="item-content-box item-block image "
+        data-at="image"
+        alt=""
+        src="//v.fastcdn.co/t/62ba1c13/4071728a/1728969421-57903601-26x24-Instagram-Logo.png"
+        srcset="//v.fastcdn.co/t/62ba1c13/4071728a/1728969422-57903601-52x48-Instagram-Logo.png 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-359">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://www.facebook.com/robinhoodapp/" 
+      class="url-link item-content-box item-block" 
+      id="link-sgos6kf1mqh"
+      
+      data-at="image-link"
+      data-link-sgos6kf1mqh
+      target="_blank"
+      
+      
+      
+      
+    >
+      <img
+        class="item-content-box item-block image "
+        data-at="image"
+        alt=""
+        src="//v.fastcdn.co/t/62ba1c13/4071728a/1728969420-57903591-26x24-Facebook-Logo.png"
+        srcset="//v.fastcdn.co/t/62ba1c13/4071728a/1728969421-57903591-52x48-Facebook-Logo.png 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-358">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://twitter.com/RobinhoodApp?ref_src&#x3D;twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" 
+      class="url-link item-content-box item-block" 
+      id="link-jdeu539vkg9"
+      
+      data-at="image-link"
+      data-link-jdeu539vkg9
+      target="_blank"
+      
+      
+      
+      
+    >
+    </a>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="section section-relative " id="page-block-f8bmwv041r5" data-at="section">
+   
+  <div class="section-holder-border item-block item-absolute" data-at="section-border"></div>
+  <div class="section-holder-overlay item-block item-absolute" data-at="section-overlay"></div>
+  <div class="section-block">
+    <div class="section-inner section-fit section-relative">
+        <div class="widget item-absolute headline " id="element-9" data-at="headline">
+  <div class="contents">
+    <h1>
+      <span  ><span  class="x_7b2817bf">Media Assets</span></span>
+    </h1>
+  </div>
+</div>
+
+        <div class="widget item-absolute " id="element-365" data-at="box">
+  <div
+    class="contents shape img-lazy box figure "
+    data-src="//v.fastcdn.co/u/62ba1c13/65870911-0-2026-02-11-Robinhood.jpg"
+  ></div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-259" data-at="headline">
+  <div class="contents">
+    <h3>
+      <span  ><span  class="x_7b2817bf">Leadership</span></span>
+    </h3>
+  </div>
+</div>
+
+        <div class="widget item-absolute paragraph  " id="element-264" data-at="paragraph">
+  <div class="contents">
+    <p  ><span  class="x_7b2817bf">Find high-res headshots of the Robinhood leadership team.</span></p>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-381">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="//v.fastcdn.co/u/62ba1c13/65871811-0-Robinhood.-Leadershi.zip" 
+      class="download-link item-content-box item-block" 
+      id="link-h922rme3c3q"
+      
+      data-at="image-link"
+      data-link-h922rme3c3q
+      
+      
+      download
+      
+      
+    >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-size-modificator=" 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-344">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65195655-0-Frame-1526-1.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65195655-0-Frame-1526-1.svg"
+        data-retina-size-modificator=" 2x"
+      >
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-371" data-at="headline">
+  <div class="contents">
+    <h3>
+      <span  >Products</span>
+    </h3>
+  </div>
+</div>
+
+        <div class="widget item-absolute paragraph  " id="element-372" data-at="paragraph">
+  <div class="contents">
+    <p  >Need to feature a Robinhood product? Explore images of our user interface.</p>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-382">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="//v.fastcdn.co/u/62ba1c13/65200321-0-RobinhoodProducts.zip" 
+      class="download-link item-content-box item-block" 
+      id="link-jd8ehvlalpd"
+      
+      data-at="image-link"
+      data-link-jd8ehvlalpd
+      
+      
+      download
+      
+      
+    >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-size-modificator=" 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-356">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65143486-0-Frame-1527.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65143486-0-Frame-1527.svg"
+        data-retina-size-modificator=" 2x"
+      >
+  </div>
+</div>
+
+        <div class="widget item-absolute headline " id="element-347" data-at="headline">
+  <div class="contents">
+    <h3>
+      <span  ><span  class="x_7b2817bf">Logos</span></span>
+    </h3>
+  </div>
+</div>
+
+        <div class="widget item-absolute paragraph  " id="element-349" data-at="paragraph">
+  <div class="contents">
+    <p  ><span  class="x_7b2817bf">Download the official Robinhood logos for use on light and dark backgrounds. Our logo is a core element of our brand. We ask that you use it in a consistent manner and do not rotate, alter, or add colors and effects to our wordmark.</span></p>
+  </div>
+</div>
+
+        <div class="widget item-absolute paragraph  " id="element-362" data-at="paragraph">
+  <div class="contents">
+    <p  ><span  class="x_7b2817bf">Legal Notice: Trademarks are owned by Robinhood Markets, Inc. Robinhood marks and logos may be used with prior written permission. For editorial use, please email press@robinhood.com for a password to access our Press Kit that includes Robinhood marks and logos.&nbsp;</span></p>
+  </div>
+</div>
+
+        <div class="widget item-absolute  " id="element-383">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="//v.fastcdn.co/u/62ba1c13/65828198-0-Robinhood-Logos.zip" 
+      class="download-link item-content-box item-block" 
+      id="link-uo8xzapvyye"
+      
+      data-at="image-link"
+      data-link-uo8xzapvyye
+      
+      
+      download
+      
+      
+    >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65145417-0-Inline-Button.svg"
+        data-retina-size-modificator=" 2x"
+      >
+    </a>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="section section-relative " id="page-block-2mqth2mr87l" data-at="section">
+   
+  <div class="section-holder-border item-block item-absolute" data-at="section-border"></div>
+  <div class="section-holder-overlay item-block item-absolute" data-at="section-overlay"></div>
+  <div class="section-block">
+    <div class="section-inner section-fit section-relative">
+        <div class="widget item-absolute  " id="element-225">
+  <div
+    class="contents cropped item-block"
+    
+    
+  >
+    <a
+      href="https://www.robinhood.com" 
+      class="url-link item-content-box item-block" 
+      id="link-8htsqdx0eln"
+      
+      data-at="image-link"
+      data-link-8htsqdx0eln
+      
+      
+      
+      
+      
+    >
+      <img
+        class="item-content-box item-block image img-lazy"
+        data-at="image"
+        alt=""
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mM89h8AApEBx2iaqpQAAAAASUVORK5CYII&#x3D;"
+        data-src="//v.fastcdn.co/u/62ba1c13/65143520-0-Robinhood-Logo--New-.svg"
+        data-retina-src="//v.fastcdn.co/u/62ba1c13/65143520-0-Robinhood-Logo--New-.svg"
+        data-retina-size-modificator=" 2x"
+      >
+    </a>
+  </div>
+</div>
+
+        <div class="widget item-absolute paragraph  " id="element-105" data-at="paragraph">
+  <div class="contents">
+    <br><p  ><span  class="x_f2074b6c">Robinhood Markets, Inc. (NASDAQ: HOOD) is a global leader in financial services offering retail brokerage, crypto, advisory, digital banking services, and private markets access to a new generation of investors. Additional information about Robinhood can be found at www.robinhood.com.</span></p><p  ><span  class="x_f2074b6c"><br></span></p><p  ><span  class="x_f2074b6c">Robinhood, 85 Willow Road, Menlo Park, CA 94025</span></p><p  ><span  class="x_f2074b6c"><br></span></p><p  ><span  class="x_f2074b6c">© 2026 Robinhood. All rights reserved.</span></p>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+
+
+
+
+<!-- Workspace Level Script Footer -->
+
+<!-- end Workspace Level Script Footer -->
+
+<!-- custom FOOTER code-->
+
+<script>!function(r,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"function"==typeof define&&define.amd?define(["exports"],e):e((r="undefined"!=typeof globalThis?globalThis:r||self).uuid={})}(this,(function(r){"use strict";var e,n=new Uint8Array(16);function t(){if(!e&&!(e="undefined"!=typeof crypto&&crypto.getRandomValues&&crypto.getRandomValues.bind(crypto)||"undefined"!=typeof msCrypto&&"function"==typeof msCrypto.getRandomValues&&msCrypto.getRandomValues.bind(msCrypto)))throw new Error("crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported");return e(n)}var o=/^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000)$/i;function a(r){return"string"==typeof r&&o.test(r)}for(var i,u,f=[],s=0;s<256;++s)f.push((s+256).toString(16).substr(1));function c(r){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,n=(f[r[e+0]]+f[r[e+1]]+f[r[e+2]]+f[r[e+3]]+"-"+f[r[e+4]]+f[r[e+5]]+"-"+f[r[e+6]]+f[r[e+7]]+"-"+f[r[e+8]]+f[r[e+9]]+"-"+f[r[e+10]]+f[r[e+11]]+f[r[e+12]]+f[r[e+13]]+f[r[e+14]]+f[r[e+15]]).toLowerCase();if(!a(n))throw TypeError("Stringified UUID is invalid");return n}var l=0,d=0;function v(r){if(!a(r))throw TypeError("Invalid UUID");var e,n=new Uint8Array(16);return n[0]=(e=parseInt(r.slice(0,8),16))>>>24,n[1]=e>>>16&255,n[2]=e>>>8&255,n[3]=255&e,n[4]=(e=parseInt(r.slice(9,13),16))>>>8,n[5]=255&e,n[6]=(e=parseInt(r.slice(14,18),16))>>>8,n[7]=255&e,n[8]=(e=parseInt(r.slice(19,23),16))>>>8,n[9]=255&e,n[10]=(e=parseInt(r.slice(24,36),16))/1099511627776&255,n[11]=e/4294967296&255,n[12]=e>>>24&255,n[13]=e>>>16&255,n[14]=e>>>8&255,n[15]=255&e,n}function p(r,e,n){function t(r,t,o,a){if("string"==typeof r&&(r=function(r){r=unescape(encodeURIComponent(r));for(var e=[],n=0;n<r.length;++n)e.push(r.charCodeAt(n));return e}(r)),"string"==typeof t&&(t=v(t)),16!==t.length)throw TypeError("Namespace must be array-like (16 iterable integer values, 0-255)");var i=new Uint8Array(16+r.length);if(i.set(t),i.set(r,t.length),(i=n(i))[6]=15&i[6]|e,i[8]=63&i[8]|128,o){a=a||0;for(var u=0;u<16;++u)o[a+u]=i[u];return o}return c(i)}try{t.name=r}catch(r){}return t.DNS="6ba7b810-9dad-11d1-80b4-00c04fd430c8",t.URL="6ba7b811-9dad-11d1-80b4-00c04fd430c8",t}function h(r){return 14+(r+64>>>9<<4)+1}function y(r,e){var n=(65535&r)+(65535&e);return(r>>16)+(e>>16)+(n>>16)<<16|65535&n}function g(r,e,n,t,o,a){return y((i=y(y(e,r),y(t,a)))<<(u=o)|i>>>32-u,n);var i,u}function m(r,e,n,t,o,a,i){return g(e&n|~e&t,r,e,o,a,i)}function w(r,e,n,t,o,a,i){return g(e&t|n&~t,r,e,o,a,i)}function b(r,e,n,t,o,a,i){return g(e^n^t,r,e,o,a,i)}function A(r,e,n,t,o,a,i){return g(n^(e|~t),r,e,o,a,i)}var U=p("v3",48,(function(r){if("string"==typeof r){var e=unescape(encodeURIComponent(r));r=new Uint8Array(e.length);for(var n=0;n<e.length;++n)r[n]=e.charCodeAt(n)}return function(r){for(var e=[],n=32*r.length,t="0123456789abcdef",o=0;o<n;o+=8){var a=r[o>>5]>>>o%32&255,i=parseInt(t.charAt(a>>>4&15)+t.charAt(15&a),16);e.push(i)}return e}(function(r,e){r[e>>5]|=128<<e%32,r[h(e)-1]=e;for(var n=1732584193,t=-271733879,o=-1732584194,a=271733878,i=0;i<r.length;i+=16){var u=n,f=t,s=o,c=a;n=m(n,t,o,a,r[i],7,-680876936),a=m(a,n,t,o,r[i+1],12,-389564586),o=m(o,a,n,t,r[i+2],17,606105819),t=m(t,o,a,n,r[i+3],22,-1044525330),n=m(n,t,o,a,r[i+4],7,-176418897),a=m(a,n,t,o,r[i+5],12,1200080426),o=m(o,a,n,t,r[i+6],17,-1473231341),t=m(t,o,a,n,r[i+7],22,-45705983),n=m(n,t,o,a,r[i+8],7,1770035416),a=m(a,n,t,o,r[i+9],12,-1958414417),o=m(o,a,n,t,r[i+10],17,-42063),t=m(t,o,a,n,r[i+11],22,-1990404162),n=m(n,t,o,a,r[i+12],7,1804603682),a=m(a,n,t,o,r[i+13],12,-40341101),o=m(o,a,n,t,r[i+14],17,-1502002290),n=w(n,t=m(t,o,a,n,r[i+15],22,1236535329),o,a,r[i+1],5,-165796510),a=w(a,n,t,o,r[i+6],9,-1069501632),o=w(o,a,n,t,r[i+11],14,643717713),t=w(t,o,a,n,r[i],20,-373897302),n=w(n,t,o,a,r[i+5],5,-701558691),a=w(a,n,t,o,r[i+10],9,38016083),o=w(o,a,n,t,r[i+15],14,-660478335),t=w(t,o,a,n,r[i+4],20,-405537848),n=w(n,t,o,a,r[i+9],5,568446438),a=w(a,n,t,o,r[i+14],9,-1019803690),o=w(o,a,n,t,r[i+3],14,-187363961),t=w(t,o,a,n,r[i+8],20,1163531501),n=w(n,t,o,a,r[i+13],5,-1444681467),a=w(a,n,t,o,r[i+2],9,-51403784),o=w(o,a,n,t,r[i+7],14,1735328473),n=b(n,t=w(t,o,a,n,r[i+12],20,-1926607734),o,a,r[i+5],4,-378558),a=b(a,n,t,o,r[i+8],11,-2022574463),o=b(o,a,n,t,r[i+11],16,1839030562),t=b(t,o,a,n,r[i+14],23,-35309556),n=b(n,t,o,a,r[i+1],4,-1530992060),a=b(a,n,t,o,r[i+4],11,1272893353),o=b(o,a,n,t,r[i+7],16,-155497632),t=b(t,o,a,n,r[i+10],23,-1094730640),n=b(n,t,o,a,r[i+13],4,681279174),a=b(a,n,t,o,r[i],11,-358537222),o=b(o,a,n,t,r[i+3],16,-722521979),t=b(t,o,a,n,r[i+6],23,76029189),n=b(n,t,o,a,r[i+9],4,-640364487),a=b(a,n,t,o,r[i+12],11,-421815835),o=b(o,a,n,t,r[i+15],16,530742520),n=A(n,t=b(t,o,a,n,r[i+2],23,-995338651),o,a,r[i],6,-198630844),a=A(a,n,t,o,r[i+7],10,1126891415),o=A(o,a,n,t,r[i+14],15,-1416354905),t=A(t,o,a,n,r[i+5],21,-57434055),n=A(n,t,o,a,r[i+12],6,1700485571),a=A(a,n,t,o,r[i+3],10,-1894986606),o=A(o,a,n,t,r[i+10],15,-1051523),t=A(t,o,a,n,r[i+1],21,-2054922799),n=A(n,t,o,a,r[i+8],6,1873313359),a=A(a,n,t,o,r[i+15],10,-30611744),o=A(o,a,n,t,r[i+6],15,-1560198380),t=A(t,o,a,n,r[i+13],21,1309151649),n=A(n,t,o,a,r[i+4],6,-145523070),a=A(a,n,t,o,r[i+11],10,-1120210379),o=A(o,a,n,t,r[i+2],15,718787259),t=A(t,o,a,n,r[i+9],21,-343485551),n=y(n,u),t=y(t,f),o=y(o,s),a=y(a,c)}return[n,t,o,a]}(function(r){if(0===r.length)return[];for(var e=8*r.length,n=new Uint32Array(h(e)),t=0;t<e;t+=8)n[t>>5]|=(255&r[t/8])<<t%32;return n}(r),8*r.length))}));function I(r,e,n,t){switch(r){case 0:return e&n^~e&t;case 1:return e^n^t;case 2:return e&n^e&t^n&t;case 3:return e^n^t}}function C(r,e){return r<<e|r>>>32-e}var R=p("v5",80,(function(r){var e=[1518500249,1859775393,2400959708,3395469782],n=[1732584193,4023233417,2562383102,271733878,3285377520];if("string"==typeof r){var t=unescape(encodeURIComponent(r));r=[];for(var o=0;o<t.length;++o)r.push(t.charCodeAt(o))}else Array.isArray(r)||(r=Array.prototype.slice.call(r));r.push(128);for(var a=r.length/4+2,i=Math.ceil(a/16),u=new Array(i),f=0;f<i;++f){for(var s=new Uint32Array(16),c=0;c<16;++c)s[c]=r[64*f+4*c]<<24|r[64*f+4*c+1]<<16|r[64*f+4*c+2]<<8|r[64*f+4*c+3];u[f]=s}u[i-1][14]=8*(r.length-1)/Math.pow(2,32),u[i-1][14]=Math.floor(u[i-1][14]),u[i-1][15]=8*(r.length-1)&4294967295;for(var l=0;l<i;++l){for(var d=new Uint32Array(80),v=0;v<16;++v)d[v]=u[l][v];for(var p=16;p<80;++p)d[p]=C(d[p-3]^d[p-8]^d[p-14]^d[p-16],1);for(var h=n[0],y=n[1],g=n[2],m=n[3],w=n[4],b=0;b<80;++b){var A=Math.floor(b/20),U=C(h,5)+I(A,y,g,m)+w+e[A]+d[b]>>>0;w=m,m=g,g=C(y,30)>>>0,y=h,h=U}n[0]=n[0]+h>>>0,n[1]=n[1]+y>>>0,n[2]=n[2]+g>>>0,n[3]=n[3]+m>>>0,n[4]=n[4]+w>>>0}return[n[0]>>24&255,n[0]>>16&255,n[0]>>8&255,255&n[0],n[1]>>24&255,n[1]>>16&255,n[1]>>8&255,255&n[1],n[2]>>24&255,n[2]>>16&255,n[2]>>8&255,255&n[2],n[3]>>24&255,n[3]>>16&255,n[3]>>8&255,255&n[3],n[4]>>24&255,n[4]>>16&255,n[4]>>8&255,255&n[4]]}));r.NIL="00000000-0000-0000-0000-000000000000",r.parse=v,r.stringify=c,r.v1=function(r,e,n){var o=e&&n||0,a=e||new Array(16),f=(r=r||{}).node||i,s=void 0!==r.clockseq?r.clockseq:u;if(null==f||null==s){var v=r.random||(r.rng||t)();null==f&&(f=i=[1|v[0],v[1],v[2],v[3],v[4],v[5]]),null==s&&(s=u=16383&(v[6]<<8|v[7]))}var p=void 0!==r.msecs?r.msecs:Date.now(),h=void 0!==r.nsecs?r.nsecs:d+1,y=p-l+(h-d)/1e4;if(y<0&&void 0===r.clockseq&&(s=s+1&16383),(y<0||p>l)&&void 0===r.nsecs&&(h=0),h>=1e4)throw new Error("uuid.v1(): Can't create more than 10M uuids/sec");l=p,d=h,u=s;var g=(1e4*(268435455&(p+=122192928e5))+h)%4294967296;a[o++]=g>>>24&255,a[o++]=g>>>16&255,a[o++]=g>>>8&255,a[o++]=255&g;var m=p/4294967296*1e4&268435455;a[o++]=m>>>8&255,a[o++]=255&m,a[o++]=m>>>24&15|16,a[o++]=m>>>16&255,a[o++]=s>>>8|128,a[o++]=255&s;for(var w=0;w<6;++w)a[o+w]=f[w];return e||c(a)},r.v3=U,r.v4=function(r,e,n){var o=(r=r||{}).random||(r.rng||t)();if(o[6]=15&o[6]|64,o[8]=63&o[8]|128,e){n=n||0;for(var a=0;a<16;++a)e[n+a]=o[a];return e}return c(o)},r.v5=R,r.validate=a,r.version=function(r){if(!a(r))throw TypeError("Invalid UUID");return parseInt(r.substr(14,1),16)},Object.defineProperty(r,"__esModule",{value:!0})}));
+
+const SECONDS_IN_YEAR = 365*24*60*60
+
+function filterCookie(key) {
+  return (
+    (
+      document.cookie.split(";").filter((s) => {
+        return s.includes(key);
+      })[0] || `${key}=`
+    ).split("=")[1] || null
+  );
+}
+
+const { userAgent, platform } = navigator;
+let deviceId = filterCookie("device_id");
+
+if (deviceId == null) {
+  // eslint-disable-next-line no-undef
+  deviceId = uuid.v4()
+  
+  const d = new Date();
+  d.setTime(d.getTime() + (SECONDS_IN_YEAR*10));
+  
+  document.cookie = `device_id=${deviceId}; expires=${d.toUTCString()}; secure: ${window.location.protocol === 'https:'}`
+}
+
+const campaign = filterCookie("campaign");
+const campaignVersion = filterCookie("campaign_version");
+const isSafari = userAgent.includes("Safari") && !userAgent.includes("Chrome");
+const INSTAPAGE = "Instapage";
+const type = isSafari
+  ? "text/plain; charset=UTF-8"
+  : "application/json; charset=UTF-8";
+
+// Update the instapage id you wish to reference (if you wish to track experiments)
+const pageId = null
+let variant = ''
+if (pageId) {
+  variant = filterCookie(pageId)
+}
+
+// Update the element ids you wish to target for impressions
+const impressionElementIds = ["element-268"];
+async function impressionEvent(impressionElementId, cb) {
+  const element = document.getElementById(impressionElementId);
+
+  // check if element present
+  if (element) {
+    cb();
+
+    const timestamp = new Date().toISOString().replace("T", " ").slice(0, -1);
+
+    await fetch(new Request(`https://crumbs.robinhood.com/track`), {
+      method: "POST",
+      keepalive: true,
+      mode: "no-cors",
+      headers: undefined,
+      body: new Blob(
+        [
+          JSON.stringify([
+            {
+              timestamp,
+              device: {
+                platform: INSTAPAGE,
+                device_version: userAgent,
+                os_version: platform,
+                device_id: deviceId,
+                campaign,
+                campaign_version: campaignVersion,
+              },
+              app: {
+                language: window.navigator.language,
+                locale: "US",
+                version: INSTAPAGE,
+              },
+              event: {
+                category: "web_event",
+                data: { additional_info: {} },
+                additional_info: {},
+                event: "page_load",
+                experiments: variant,
+                url: window.location.hostname,
+                web_referrer: "",
+                web_referrer_host: "",
+              },
+              user: {},
+            },
+          ]),
+        ],
+        {
+          type,
+        }
+      ),
+    });
+  }
+}
+
+impressionElementIds.forEach((impressionElementId) => {
+  const interval = setInterval(() => {
+    impressionEvent(impressionElementId, () => clearInterval(interval));
+  }, 100);
+});
+
+// Update the element ids you wish to target for clicks
+const clickElementIds = ["element-268", "element-96"];
+function signUpClickEvent(clickElementId, cb) {
+  const element = document.getElementById(clickElementId);
+
+  // check if element present
+  if (element) {
+    cb();
+    element.onclick = async function onclick() {
+      const timestamp = new Date().toISOString().replace("T", " ").slice(0, -1);
+
+      await fetch(new Request(`https://crumbs.robinhood.com/track`), {
+        method: "POST",
+        keepalive: true,
+        mode: "no-cors",
+        headers: undefined,
+        body: new Blob(
+          [
+            JSON.stringify([
+              {
+                timestamp,
+                device: {
+                  platform: INSTAPAGE,
+                  device_version: userAgent,
+                  os_version: platform,
+                  device_id: deviceId,
+                  campaign,
+                  campaign_version: campaignVersion,
+                },
+                app: {
+                  language: window.navigator.language,
+                  locale: "US",
+                  version: INSTAPAGE,
+                },
+                event: {
+                  category: "web_event",
+                  data: { additional_info: {} },
+                  additional_info: {},
+                  event: "tap",
+                  experiments: variant,
+                  url: window.location.hostname,
+                  web_referrer: "",
+                  web_referrer_host: "",
+                },
+                user: {},
+              },
+            ]),
+          ],
+          {
+            type,
+          }
+        ),
+      });
+    };
+  }
+}
+
+clickElementIds.forEach((clickElementId) => {
+  const interval = setInterval(() => {
+    signUpClickEvent(clickElementId, () => clearInterval(interval));
+  }, 100);
+});</script>
+<!-- end custom FOOTER code-->
+
+
+  <script   src="//g.fastcdn.co/js/Cradle.57a75cdd0059ccef60c11.js"></script>
+  <script  async defer src="//g.fastcdn.co/js/LazyImage.de012230dc90a5d737431.js"></script>
+  <script   src="//g.fastcdn.co/js/Links.c935694996d7f850e59f1.js"></script>
+  <script  async src="https://heatmap-events-collector.instapage.com/static/lib.js"></script>
+
+<!-- Generated at: 2026-05-04T18:38:57.777Z -->
+<!--
+
+-->
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a19a777a0e5c0cf8',t:'MTc4MzgwMDc4NA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>

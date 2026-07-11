@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Access denied</title>
+  <link rel="icon" href="">
+  <style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  iframe {
+    display: block;
+    border: none;
+    width: 100vw;
+    height: 100vh;
+  }
+</style>
+</head>
+<body>
+  <iframe srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang&#x3D;&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset&#x3D;&quot;utf-8&quot;&gt;
+&lt;meta name&#x3D;&quot;viewport&quot; content&#x3D;&quot;width&#x3D;device-width, initial-scale&#x3D;1&quot;&gt;
+&lt;title&gt;Access denied&lt;&#x2F;title&gt;
+&lt;style&gt;
+  :root { --rh-green:#00C805; --ink:#1c1c1e; --muted:#6b7280; }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;
+    justify-content:center;background:#fff;color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Helvetica,Arial,sans-serif}
+  .card{max-width:520px;padding:48px 32px;text-align:center}
+  .bar{width:48px;height:4px;background:var(--rh-green);border-radius:2px;margin:0 auto 28px}
+  h1{font-size:26px;line-height:1.25;margin:0 0 12px}
+  p{font-size:15px;line-height:1.6;color:var(--muted);margin:0 0 12px}
+  .foot{margin-top:28px;font-size:12px;color:#9ca3af}
+&lt;&#x2F;style&gt;
+&lt;&#x2F;head&gt;
+&lt;body&gt;
+  &lt;main class&#x3D;&quot;card&quot;&gt;
+    &lt;div class&#x3D;&quot;bar&quot;&gt;&lt;&#x2F;div&gt;
+    &lt;h1&gt;Access denied&lt;&#x2F;h1&gt;
+    &lt;p&gt;You don&#39;t have access to this resource. It&#39;s protected by Robinhood Zero
+       Trust, and no policy grants access to it from here.&lt;&#x2F;p&gt;
+    &lt;p&gt;If you believe this is a mistake, reach out in &lt;strong&gt;#ask-security&lt;&#x2F;strong&gt;
+       or contact your IT help desk.&lt;&#x2F;p&gt;
+    &lt;p class&#x3D;&quot;foot&quot;&gt;Robinhood &amp;middot; Zero Trust Network Access&lt;&#x2F;p&gt;
+  &lt;&#x2F;main&gt;
+&lt;&#x2F;body&gt;
+&lt;&#x2F;html&gt;
+" sandbox="allow-scripts" width="100%" height="100%"></iframe>
+</body>
+</html>

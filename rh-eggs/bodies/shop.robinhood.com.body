@@ -1,0 +1,3105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    <link rel="icon" type="image/png" href="//shop.robinhood.com/cdn/shop/t/6/assets/favicon.png?v=125580836788405736281770830206">
+    
+    
+    <style data-shopify>
+  
+
+  :root {
+    /* Typography */
+    --font-primary--family: 'RH Phonic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --font-primary--style: normal;
+    --font-primary--weight: 400;
+    --global-letter-spacing: -0.6px;
+    
+    /* Layout */
+    --global-border-radius: 27px;
+    --global-padding: 20px;
+    --global-main-font-size: clamp(18px, 2vw, 20px);
+    --global-main-font-size-mobile: 18px;
+    --global-main-line-height: 1.2;
+  }
+  
+  /* Set root font-size for rem scaling */
+  html {
+    font-size: clamp(14px, 1vw, 16px);
+  }
+  
+  :root {
+    
+    /* REM Conversion System (based on 16px root) */
+    /* Usage: var(--rem-4) = 0.25rem = 4px */
+    --rem-1: 0.0625rem;   /* 1px */
+    --rem-2: 0.125rem;    /* 2px */
+    --rem-3: 0.1875rem;   /* 3px */
+    --rem-4: 0.25rem;     /* 4px */
+    --rem-5: 0.3125rem;   /* 5px */
+    --rem-6: 0.375rem;    /* 6px */
+    --rem-8: 0.5rem;      /* 8px */
+    --rem-10: 0.625rem;   /* 10px */
+    --rem-12: 0.75rem;    /* 12px */
+    --rem-14: 0.875rem;   /* 14px */
+    --rem-16: 1rem;       /* 16px */
+    --rem-18: 1.125rem;   /* 18px */
+    --rem-20: 1.25rem;    /* 20px */
+    --rem-24: 1.5rem;     /* 24px */
+    --rem-28: 1.75rem;    /* 28px */
+    --rem-32: 2rem;       /* 32px */
+    --rem-40: 2.5rem;     /* 40px */
+    --rem-48: 3rem;       /* 48px */
+    --rem-56: 3.5rem;     /* 56px */
+    --rem-64: 4rem;       /* 64px */
+    --rem-80: 5rem;       /* 80px */
+    --rem-96: 6rem;       /* 96px */
+    --rem-128: 8rem;      /* 128px */
+    
+    /* Theme Colors (from settings) */
+    --color-background: ;
+    --color-foreground: ;
+    
+    /* Brand Colors - Robinhood Merch */
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-black-alt: #110E08;
+    
+    /* Robinhood Brand Grays */
+    --color-rh-gray-light: #f1efed;
+    --color-rh-gray-1: #f1efed;
+    --color-rh-gray-2: #e4e1dd;
+    --color-rh-gray-3: #DAD7D3;
+    --color-rh-gray-4: #d0cdc9;
+    --color-rh-gray-5: #d0cdc9;
+    
+    /* Robinhood Accent */
+    --color-rh-neon: #ccff00;
+    
+    /* Color Variations with Opacity */
+    --color-white-50: rgba(255, 255, 255, 0.5);
+    --color-black-50: rgba(0, 0, 0, 0.5);
+    --color-rh-light-12: rgba(241, 239, 237, 0.12);
+  }
+
+  /* =============================================================================
+   * THEME COLOR MODES
+   * ============================================================================= */
+  
+  /* Light Mode (Default) */
+  .theme-light {
+    --theme-bg: var(--color-white);
+    --theme-text: var(--color-black);
+    --theme-text-muted: var(--color-black-50);
+    --theme-surface: var(--color-rh-gray-1);
+    --theme-surface-alt: var(--color-rh-gray-2);
+    --theme-border: var(--color-rh-gray-3);
+    --theme-accent: var(--color-rh-neon);
+
+  }
+  
+  /* Dark Mode */
+  .theme-dark {
+    --theme-bg: var(--color-black);
+    --theme-text: var(--color-white);
+    --theme-text-muted: var(--color-white-50);
+    --theme-surface: var(--color-rh-gray-5);
+    --theme-surface-alt: var(--color-rh-gray-3);
+    --theme-border: var(--color-rh-gray-2);
+    --theme-accent: var(--color-rh-neon);
+
+  }
+  
+  /* Apply theme colors to body */
+  body {
+    font-size: var(--global-main-font-size);
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+    letter-spacing: var(--global-letter-spacing);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* =============================================================================
+   * VIEWPORT-BASED HEADER VISIBILITY
+   * ============================================================================= */
+  
+  /* Default header styles (white logo and links for dark backgrounds) */
+  header .header__logo-desktop svg,
+  header .header__logo-mobile svg {
+    filter: none;
+    transition: filter 0.3s ease;
+  }
+  
+  .floating-links__item {
+    color: var(--color-white);
+    transition: color 0.3s ease;
+  }
+
+  /* Single image hero: white text when hero visible */
+  body.has-single-image-hero.hero-visible .floating-links__item {
+    color: var(--color-white);
+  }
+  
+  .floating-links__item:hover {
+    color: var(--color-rh-neon);
+  }
+  
+  /* Don't apply neon hover when product grid is active or on non-homepage pages */
+  body.product-grid-active .floating-links__item:hover,
+  body:not(.page-index) .floating-links__item:hover {
+    color: var(--color-black-50);
+  }
+
+  /* Single image hero: neon hover when hero visible, black-50 when scrolled past */
+  body.has-single-image-hero.hero-visible .floating-links__item:hover {
+    color: var(--color-rh-neon);
+  }
+  
+  body.has-single-image-hero:not(.hero-visible) .floating-links__item:hover {
+    color: var(--color-black-50);
+  }
+  
+  .header__mobile-icon {
+    color: var(--color-white);
+    transition: color 0.3s ease;
+  }
+  
+  /* Footer elements default to white - high specificity for links */
+  .footer .footer__link,
+  .footer__link {
+    /* color: var(--color-white) !important; */
+    transition: color 0.3s ease, opacity 0.2s ease;
+  }
+
+  .footer__disclaimer,
+  .footer__copyright {
+    /* color: var(--color-white); */
+    transition: color 0.3s ease;
+  }
+</style>
+
+
+    
+    <link href="//shop.robinhood.com/cdn/shop/t/6/assets/critical.css?v=28892452540468651721773424773" rel="stylesheet" type="text/css" media="all" />
+    
+    
+    <link href="//shop.robinhood.com/cdn/shop/t/6/assets/header.css?v=125265737245146304231770145306" rel="stylesheet" type="text/css" media="all" />
+
+    
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta
+  property="og:site_name"
+  content="Robinhood Market"
+>
+<meta
+  property="og:url"
+  content="https://shop.robinhood.com/"
+>
+<meta
+  property="og:title"
+  content="Robinhood Market"
+>
+<meta
+  property="og:type"
+  content="website"
+>
+<meta
+  property="og:description"
+  content="Robinhood Market"
+><meta
+    property="og:image"
+    content="http://shop.robinhood.com/cdn/shop/files/RH_Merch_Meta_Image_2.jpg?v=1772134389"
+  >
+  <meta
+    property="og:image:secure_url"
+    content="https://shop.robinhood.com/cdn/shop/files/RH_Merch_Meta_Image_2.jpg?v=1772134389"
+  >
+  <meta
+    property="og:image:width"
+    content="1200"
+  >
+  <meta
+    property="og:image:height"
+    content="628"
+  ><meta
+  name="twitter:card"
+  content="summary_large_image"
+>
+<meta
+  name="twitter:title"
+  content="Robinhood Market"
+>
+<meta
+  name="twitter:description"
+  content="Robinhood Market"
+>
+
+<title>Robinhood Market
+</title>
+
+<link
+  rel="canonical"
+  href="https://shop.robinhood.com/"
+>
+
+
+
+
+    <script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/67489398863/digital_wallets/dialog">
+<meta name="shopify-checkout-api-token" content="1107c7042bbf4067ecdf209430c8e611">
+<meta id="in-context-paypal-metadata" data-shop-id="67489398863" data-venmo-supported="false" data-environment="production" data-locale="en_US" data-paypal-v4="true" data-currency="USD">
+<script async="async" src="/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3544449103"></script>
+<link rel="preconnect" href="https://shop.app" crossorigin="anonymous">
+<script async="async" src="https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3544449103&shop_id=67489398863" crossorigin="anonymous"></script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":67489398863,"countryCode":"US","currencyCode":"USD","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/67489398863","merchantName":"Robinhood Market","requiredBillingContactFields":["postalAddress","email","phone"],"requiredShippingContactFields":["postalAddress","email","phone"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","elo","jcb"],"total":{"type":"pending","label":"Robinhood Market","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script id="shopify-features" type="application/json">{"accessToken":"1107c7042bbf4067ecdf209430c8e611","betas":["rich-media-storefront-analytics"],"domain":"shop.robinhood.com","predictiveSearch":true,"shopId":67489398863,"locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "11ijgr-m8.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"USD","rate":"1.0"};
+Shopify.country = "US";
+Shopify.theme = {"name":"Full Launch Theme","id":142857437263,"schema_name":null,"schema_version":null,"theme_store_id":null,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "shop.robinhood.com/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "https://cdn.shopify.com/shopifycloud/shop-js";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.ShopifyPay = window.ShopifyPay || {};
+  window.ShopifyPay.apiHost = "shop.app\/pay";
+  window.ShopifyPay.redirectState = null;
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.01 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"index"}</script>
+<script defer="defer" async type="module" src="//shop.robinhood.com/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
+<script type="module">
+  await import("//shop.robinhood.com/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"experiments":{"f_574743f4a4e7d67652abf981a0b686df":true}});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"listener":["modules/v2/loader.listener.en.esm.js"],"avatar":["modules/v2/loader.avatar.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"],"init-shop-for-new-customer-accounts":["modules/v2/loader.init-shop-for-new-customer-accounts.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"]};
+</script>
+<script id="__st">var __st={"a":67489398863,"offset":-25200,"reqid":"a2e188e3-57e3-4326-8c13-63042d45d428-1783778451","pageurl":"shop.robinhood.com\/","u":"2c0bc93a179b","p":"home"};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.2.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-JjoPp5ZfB1sSAs5SQaol1x1GgvveM+BgmRzyDexInEQ=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//shop.robinhood.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-1bd60354.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//shop.robinhood.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script crossorigin="anonymous" defer="defer" src="//shop.robinhood.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-bf1cdb70.js?v=20250812"></script>
+<script id="shopify-origin-trials" async="async" integrity="sha256-mqQjA+yhr1DtPsW5MhDIq3zDu+LghfjNT49r/ttG3eY=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-5059b83f.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.MCP = window.Shopify.MCP || {};
+  window.Shopify.MCP.enabled = true;
+  window.Shopify.MCP.shop = "11ijgr-m8.myshopify.com";
+  window.Shopify.MCP.mcpEndpoint = "https:\/\/shop.robinhood.com\/api\/mcp";
+  window.Shopify.MCP.tools = [{"name":"search_shop_policies_and_faqs","description":"Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What is your return policy?\n  - What is your shipping policy?\n  - What is your phone number?\n  - What are your hours of operation?\"\n","inputSchema":{"$schema":"https:\/\/json-schema.org\/draft\/2020-12\/schema","type":"object","properties":{"query":{"type":"string","description":"A natural language query."},"context":{"type":"string","description":"Additional information about the request such as user demographics, mood, location, or other relevant details that could help in tailoring the response appropriately."}},"required":["query"]}}];
+</script>
+<script>var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("https:\/\/cdn.shopify.com\/storefront\/webmcp\/webmcp-0.0.4.js","");
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="https://shop.robinhood.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsHideBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.add("hidden"),t.setAttribute("aria-hidden","true"),n.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.remove("hidden"),t.removeAttribute("aria-hidden"),n.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id='scb4127' type='text/javascript' async='' src='https://shop.robinhood.com/cdn/shopifycloud/privacy-banner/storefront-banner.js'></script><link id="shopify-accelerated-checkout-styles" rel="stylesheet" media="screen" href="https://shop.robinhood.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css" crossorigin="anonymous">
+<style id="shopify-accelerated-checkout-cart">
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      </style>
+<link rel="stylesheet" media="screen" href="//shop.robinhood.com/cdn/shop/t/6/compiled_assets/styles.css?v=139258704495562909541773424774">
+<script id="sections-script" data-sections="intro-overlay,header" defer="defer" src="//shop.robinhood.com/cdn/shop/t/6/compiled_assets/scripts.js?v=164535801549830492921773424775"></script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+  <link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script>(function(){if ("sendBeacon" in navigator && "performance" in window) {try {var session_token_from_headers = performance.getEntriesByType('navigation')[0].serverTiming.find(x => x.name == '_s').description;} catch {var session_token_from_headers = undefined;}var session_cookie_matches = document.cookie.match(/_shopify_s=([^;]*)/);var session_token_from_cookie = session_cookie_matches && session_cookie_matches.length === 2 ? session_cookie_matches[1] : "";var session_token = session_token_from_headers || session_token_from_cookie || "";function handle_abandonment_event(e) {var entries = performance.getEntries().filter(function(entry) {return /monorail-edge.shopifysvc.com/.test(entry.name);});if (!window.abandonment_tracked && entries.length === 0) {window.abandonment_tracked = true;var currentMs = Date.now();var navigation_start = performance.timing.navigationStart;var payload = {shop_id: 67489398863,url: window.location.href,navigation_start,duration: currentMs - navigation_start,session_token,page_type: "index"};window.navigator.sendBeacon("https://monorail-edge.shopifysvc.com/v1/produce", JSON.stringify({schema_id: "online_store_buyer_site_abandonment/1.1",payload: payload,metadata: {event_created_at_ms: currentMs,event_sent_at_ms: currentMs}}));}}window.addEventListener('pagehide', handle_abandonment_event);}}());</script>
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,r=/bytedance/i;function o(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var r=0,o=e.split(";");r<o.length;r++){var d=o[r],t=d.indexOf("=");if(-1!==t){var n=d.slice(0,t).trim();if(n){var i=void 0;try{i=decodeURIComponent(n)}catch(e){i=n}if("_shopify_s"===i){var a=d.slice(t+1).trim();try{return decodeURIComponent(a)}catch(e){return a}}}}}return}catch(e){return}}function d(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}return function(t,n,i,a){var s,c,u,l,f=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{},p=(c=(s={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,u=s.legacy,(l=navigator.userAgent).match(e)?"bot":l.match(c)?"modern":l.match(u)?"legacy":l.match(r)?"bot":"unknown"),h=function(e){var r=e.version,t=e.browserTarget,n=e.surface,i=e.shopId,a=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var c,u=e.status,l=e.errorMsg;if(!a)return d("[Web Pixels Manager] No Monorail endpoint provided, skipping logging."),!1;try{var f=(new Date).getTime();c=JSON.stringify({metadata:{event_sent_at_ms:f},events:[{schema_id:"web_pixels_manager_load/3.2",payload:{version:r,bundle_target:t,page_url:s,status:u,surface:n,error_msg:l,shop_id:i,visit_token:o()},metadata:{event_created_at_ms:f}}]})}catch(e){return!1}var p,h=!1;try{"function"==typeof window.navigator.sendBeacon&&-1===(p=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===p.indexOf("iPad; CPU OS 12_")&&-1===p.indexOf("iPod touch; CPU iPhone OS 12_")&&(h=window.navigator.sendBeacon.bind(window.navigator)(a,c))}catch(e){h=!1}if(h)return!0;try{var m=new XMLHttpRequest;return m.open("POST",a,!0),m.setRequestHeader("Content-Type","text/plain"),m.send(c),!0}catch(e){return d("[Web Pixels Manager] Got an unhandled error while logging to Monorail."),!1}}}}({version:i,browserTarget:p,surface:t.surface,shopId:t.shopId,monorailEndpoint:t.monorailEndpoint});if(Boolean(null==(y=null==(m=window.Shopify)?void 0:m.analytics)?void 0:y.replayQueue))h.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var m,y;h.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var g=window.Shopify;g.analytics=g.analytics||{};var v=g.analytics;v.replayQueue=[],v.publish=function(e,r,o){return v.replayQueue.push([e,r,o]),!0};try{self.performance.mark("wpm:start")}catch(e){}var w,b="modern"===p?"modern":"legacy",P=(null!=a?a:{modern:"",legacy:""})[b],S=[(w={baseUrl:n,hashVersion:i,buildTarget:b}).baseUrl,"/wpm","/b",w.hashVersion,"modern"===w.buildTarget?"m":"l",".js"].join("");try{f.browserTarget=p,O(function(){try{O(_)}catch(e){h.emit({status:"failed",errorMsg:U(e)})}}),h.emit({status:"loading"})}catch(e){h.emit({status:"failed",errorMsg:U(e)})}}function C(){if(!function(){var e,r;return Boolean(null==(r=null==(e=window.Shopify)?void 0:e.analytics)?void 0:r.initialized)}()){var e=window.webPixelsManager.init(t)||void 0;if(e){var r=window.Shopify.analytics;r.replayQueue.forEach(function(r){var o=r[0],d=r[1],t=r[2];e.publishCustomEvent(o,d,t)}),r.replayQueue=[],r.publish=e.publishCustomEvent,r.visitor=e.visitor,r.initialized=!0}}}function _(){return h.emit({status:"failed",errorMsg:"".concat(S," has failed to load")})}function O(e){var r;!function(e){var r=e.src,o=e.async,d=void 0===o||o,t=e.onload,n=e.onerror,i=e.sri,a=e.scriptDataAttributes,s=void 0===a?{}:a,c=document.createElement("script"),u=document.querySelector("head"),l=document.querySelector("body");if(c.async=d,c.src=r,i&&(c.integrity=i,c.crossOrigin="anonymous"),s)for(var f in s)if(Object.prototype.hasOwnProperty.call(s,f))try{c.dataset[f]=s[f]}catch(e){}if(t&&c.addEventListener("load",t),n&&c.addEventListener("error",n),u)u.appendChild(c);else{if(!l)throw new Error("Did not find a head or body element to append the script");l.appendChild(c)}}({src:S,async:!0,onload:C,onerror:e,sri:(r=P,"string"==typeof r&&/^sha384-[A-Za-z0-9+/=]+$/.test(r)?P:""),scriptDataAttributes:f})}function U(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 67489398863,storefrontBaseUrl: "https://shop.robinhood.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://shop.robinhood.com/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["d5bdd5d0"],webPixelsConfigList: [{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0501","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0501","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Robinhood Market","paymentSettings":{"currencyCode":"USD"},"myshopifyDomain":"11ijgr-m8.myshopify.com","countryCode":"US","storefrontUrl":"https:\/\/shop.robinhood.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"products":[{"id":"7949762822223","handle":"pms-neon-hoodie","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43980611977295","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937985019983","handle":"memobottle","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148232783","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7949762756687","handle":"big-feather-bomber-jacket","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44388097654863","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7949762592847","handle":"waka-waka-chair","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43980611747919","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937985085519","handle":"snowpeak-mug","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148331087","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937984987215","handle":"market-cap-white","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148200015","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937985151055","handle":"black-hoodie","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148593231","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7949762691151","handle":"custom-rh-watch","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43980611846223","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937984888911","handle":"investment-tee","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927147675727","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937985052751","handle":"feather-cap-black","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148298319","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937985118287","handle":"cream-hoodie","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148396623","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8117993209935","handle":"espresso-set","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44488849293391","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8098876391503","handle":"pms-matched-crew-tee","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44415944785999","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"7937984921679","handle":"feather-tee","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"43927148003407","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8076055969871","handle":"custom-sticker-pack","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44310844112975","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8117993275471","handle":"fine-jersey-onesie","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44488849391695","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8098876325967","handle":"custom-neon-cap","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44415944556623","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8117993242703","handle":"neoprene-duffle-bag","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44488849358927","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8620543574095","handle":"liquid-asset-gray-wide-mouth-water-bottle","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"45166344536143","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8620543541327","handle":"black-market-cap-with-neon-feather","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"45166344503375","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]}],"purchasingCompany":null},},"https://shop.robinhood.com/cdn","f6c7071awd5ae59d6p44dd2b88md1137ce3",{"modern":"","legacy":""},{"trekkieShim":true,"apiClientId":"580111","themeId":"142857437263","themePublished":"true","pageType":"home","shopId":"67489398863","storefrontBaseUrl":"https:\/\/shop.robinhood.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"d5bdd5d0\"]","isMerchantRequest":"false","hashVersion":"f6c7071awd5ae59d6p44dd2b88md1137ce3","publish":"custom","events":"[[\"page_viewed\",{}]]"});})();</script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'USD';
+  var meta = {"page":{"pageType":"home","requestId":"a2e188e3-57e3-4326-8c13-63042d45d428-1783778451"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (window.__TREKKIE_SHIM_QUEUE && (method == 'track' || method == 'page')) {
+          try {
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1)
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      var first = document.getElementsByTagName('script')[0];
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.onerror = function(e) {
+  var scriptFallback = document.createElement('script');
+  scriptFallback.type = 'text/javascript';
+  scriptFallback.onerror = function(error) {
+          var Monorail = {
+      produce: function produce(monorailDomain, schemaId, payload) {
+        var currentMs = new Date().getTime();
+        var event = {
+          schema_id: schemaId,
+          payload: payload,
+          metadata: {
+            event_created_at_ms: currentMs,
+            event_sent_at_ms: currentMs
+          }
+        };
+        return Monorail.sendRequest("https://" + monorailDomain + "/v1/produce", JSON.stringify(event));
+      },
+      sendRequest: function sendRequest(endpointUrl, payload) {
+        // Try the sendBeacon API
+        if (window && window.navigator && typeof window.navigator.sendBeacon === 'function' && typeof window.Blob === 'function' && !Monorail.isIos12()) {
+          var blobData = new window.Blob([payload], {
+            type: 'text/plain'
+          });
+
+          if (window.navigator.sendBeacon(endpointUrl, blobData)) {
+            return true;
+          } // sendBeacon was not successful
+
+        } // XHR beacon
+
+        var xhr = new XMLHttpRequest();
+
+        try {
+          xhr.open('POST', endpointUrl);
+          xhr.setRequestHeader('Content-Type', 'text/plain');
+          xhr.send(payload);
+        } catch (e) {
+          console.log(e);
+        }
+
+        return false;
+      },
+      isIos12: function isIos12() {
+        return window.navigator.userAgent.lastIndexOf('iPhone; CPU iPhone OS 12_') !== -1 || window.navigator.userAgent.lastIndexOf('iPad; CPU OS 12_') !== -1;
+      }
+    };
+    Monorail.produce('monorail-edge.shopifysvc.com',
+      'trekkie_storefront_load_errors/1.1',
+      {shop_id: 67489398863,
+      theme_id: 142857437263,
+      app_name: "storefront",
+      context_url: window.location.href,
+      source_url: "//shop.robinhood.com/cdn/s/trekkie.storefront.67561e0d5e9c96760de930de52078bf367e9d8e6.min.js"});
+
+  };
+  scriptFallback.async = true;
+  scriptFallback.src = '//shop.robinhood.com/cdn/s/trekkie.storefront.67561e0d5e9c96760de930de52078bf367e9d8e6.min.js';
+  first.parentNode.insertBefore(scriptFallback, first);
+};
+script.async = true;
+script.src = '//shop.robinhood.com/cdn/s/trekkie.storefront.67561e0d5e9c96760de930de52078bf367e9d8e6.min.js';
+first.parentNode.insertBefore(script, first);
+
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":67489398863,"isMerchantRequest":null,"themeId":142857437263,"themeCityHash":"8224784243253379695","contentLanguage":"en","currency":"USD","eventMetadataId":"b742233c-d28e-48b0-8aee-b7c5bc8940ec"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["b5387b81","d5bdd5d0"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":false,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        
+      }
+    });
+
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"home","requestId":"a2e188e3-57e3-4326-8c13-63042d45d428-1783778451","shopifyEmitted":true});
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//shop.robinhood.com/cdn/shopifycloud/storefront/assets/shop_events_listener-4e26a9ce.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script>
+<script
+  defer
+  src="https://shop.robinhood.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.6.1.min.js"
+  data-application="storefront-renderer"
+  data-shop-id="67489398863"
+  data-render-region="gcp-us-east1"
+  data-page-type="index"
+  data-theme-instance-id="142857437263"
+  data-theme-name=""
+  data-theme-version=""
+  data-monorail-region="shop_domain"
+  data-resource-timing-sampling-rate="10"
+  data-shs="true"
+  data-shs-beacon="true"
+  data-shs-export-with-fetch="true"
+  data-shs-logs-sample-rate="1"
+  data-shs-beacon-endpoint="https://shop.robinhood.com/api/collect"
+></script>
+</head>
+
+  <body class="theme-dark page-index ">
+    
+    
+    
+    <!-- BEGIN sections: header-group -->
+<div id="shopify-section-sections--19069486891087__header" class="shopify-section shopify-section-group-header-group"><header>
+  <div class="header__logo">
+    
+    
+    <!-- Desktop Logo -->
+    <a href="/" class="header__logo-desktop">
+      
+        <img src="//shop.robinhood.com/cdn/shop/files/RH_Market_Lockup_White.svg?v=1772137256&amp;width=400" alt="Robinhood Market" srcset="//shop.robinhood.com/cdn/shop/files/RH_Market_Lockup_White.svg?v=1772137256&amp;width=352 352w, //shop.robinhood.com/cdn/shop/files/RH_Market_Lockup_White.svg?v=1772137256&amp;width=400 400w" width="400" height="48" loading="eager" class="header__logo-image">
+      
+    </a>
+    
+    <!-- Mobile Logo -->
+    <a href="/" class="header__logo-mobile">
+      <div class="header__logo-mobile-container">
+        
+        <svg viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:difference" clip-path="url(#clip0_88_1062)">
+<g style="mix-blend-mode:difference">
+<g clip-path="url(#clip1_88_1062)">
+<path d="M13.1564 35.8114H13.7258C13.8293 35.8114 13.9156 35.76 13.9674 35.6744C18.2638 24.8104 22.9399 19.4298 25.8732 16.2083C25.994 16.0712 25.9423 15.9684 25.7697 15.9684H20.5242C20.3344 15.9684 20.1619 16.0369 20.0411 16.2083L16.2795 20.8349C15.7274 21.5203 15.5893 22.1543 15.5893 23.0625V27.792C14.3642 31.202 13.5878 33.5153 13.0184 35.6058C12.9666 35.7429 13.0356 35.8114 13.1564 35.8114ZM32.085 10.8791C31.274 10.0223 27.616 9.98802 25.925 10.6392C25.5972 10.7934 25.4246 10.8277 25.0795 11.1361C23.5266 12.4556 22.4913 13.5008 21.5078 14.529C21.387 14.6489 21.4387 14.7689 21.6113 14.7689H27.4262C27.9611 14.7689 28.2717 15.0773 28.2717 15.6085V22.1201C28.2717 22.2914 28.4097 22.3428 28.5132 22.1886L32.016 17.6477C32.5854 16.9108 32.7579 16.6881 32.9132 15.6599C33.1203 14.152 32.9995 11.8387 32.085 10.8791ZM24.5791 28.1518L26.9775 24.2277C27.0293 24.1249 27.0466 24.005 27.0466 23.9193V17.3735C27.0466 17.2021 26.9258 17.1336 26.805 17.2707C23.1987 21.2633 20.3862 25.4615 17.7807 30.5165C17.7117 30.6536 17.798 30.7564 17.9533 30.705L23.3368 29.06C23.9407 28.9058 24.2858 28.6316 24.5791 28.1518Z" fill="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_88_1062">
+<rect width="46" height="46" fill="white"/>
+</clipPath>
+<clipPath id="clip1_88_1062">
+<rect width="19.9984" height="25.6229" fill="white" transform="translate(13.001 10.1885)"/>
+</clipPath>
+</defs>
+</svg>
+
+        
+      </div>
+    </a>
+  </div>
+
+  <!-- Mobile Product Selector (center) - Only on product pages -->
+  <div class="header__mobile-products">
+    
+  </div>
+  
+  <!-- Mobile Header Icons (right) -->
+  <div class="header__mobile-icons">
+    <button type="button" class="header__mobile-icon cart-trigger" aria-label="Cart">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<path d="M16.3996 4.60059H3.59961V16.6006H16.3996V4.60059Z" stroke="white" stroke-width="1.3" stroke-miterlimit="10"/>
+<path d="M14 4.60039V1.40039H6V4.60039" stroke="white" stroke-width="1.3" stroke-miterlimit="10"/>
+</g>
+</svg>
+
+    
+    </button>
+    <button type="button" class="header__mobile-icon mobile-menu-trigger" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<line y1="5.85" x2="20" y2="5.85" stroke="white" stroke-width="1.3"/>
+<line y1="12.85" x2="20" y2="12.85" stroke="white" stroke-width="1.3"/>
+</g>
+</svg>
+
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu-overlay" id="mobile-menu-overlay">
+  <div class="mobile-menu-overlay__header">
+    <a href="/" class="mobile-menu-overlay__logo">
+      <svg viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:difference" clip-path="url(#clip0_88_1062)">
+<g style="mix-blend-mode:difference">
+<g clip-path="url(#clip1_88_1062)">
+<path d="M13.1564 35.8114H13.7258C13.8293 35.8114 13.9156 35.76 13.9674 35.6744C18.2638 24.8104 22.9399 19.4298 25.8732 16.2083C25.994 16.0712 25.9423 15.9684 25.7697 15.9684H20.5242C20.3344 15.9684 20.1619 16.0369 20.0411 16.2083L16.2795 20.8349C15.7274 21.5203 15.5893 22.1543 15.5893 23.0625V27.792C14.3642 31.202 13.5878 33.5153 13.0184 35.6058C12.9666 35.7429 13.0356 35.8114 13.1564 35.8114ZM32.085 10.8791C31.274 10.0223 27.616 9.98802 25.925 10.6392C25.5972 10.7934 25.4246 10.8277 25.0795 11.1361C23.5266 12.4556 22.4913 13.5008 21.5078 14.529C21.387 14.6489 21.4387 14.7689 21.6113 14.7689H27.4262C27.9611 14.7689 28.2717 15.0773 28.2717 15.6085V22.1201C28.2717 22.2914 28.4097 22.3428 28.5132 22.1886L32.016 17.6477C32.5854 16.9108 32.7579 16.6881 32.9132 15.6599C33.1203 14.152 32.9995 11.8387 32.085 10.8791ZM24.5791 28.1518L26.9775 24.2277C27.0293 24.1249 27.0466 24.005 27.0466 23.9193V17.3735C27.0466 17.2021 26.9258 17.1336 26.805 17.2707C23.1987 21.2633 20.3862 25.4615 17.7807 30.5165C17.7117 30.6536 17.798 30.7564 17.9533 30.705L23.3368 29.06C23.9407 28.9058 24.2858 28.6316 24.5791 28.1518Z" fill="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_88_1062">
+<rect width="46" height="46" fill="white"/>
+</clipPath>
+<clipPath id="clip1_88_1062">
+<rect width="19.9984" height="25.6229" fill="white" transform="translate(13.001 10.1885)"/>
+</clipPath>
+</defs>
+</svg>
+
+    </a>
+    <button type="button" class="mobile-menu-overlay__close" id="mobile-menu-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  
+  <nav class="mobile-menu-overlay__nav">
+    
+    
+    
+    
+      
+        <a href="/products/pms-neon-hoodie" class="mobile-menu-overlay__link">
+          Neon Robinhoodie
+        </a>
+      
+        <a href="/products/memobottle" class="mobile-menu-overlay__link">
+          Liquid Asset Bottle
+        </a>
+      
+        <a href="/products/big-feather-bomber-jacket" class="mobile-menu-overlay__link">
+          Stealth Bomber Jacket
+        </a>
+      
+        <a href="/products/waka-waka-chair" class="mobile-menu-overlay__link">
+          Neon Waka Waka Chair
+        </a>
+      
+        
+        <!-- All Products link at the end -->
+        <a href="/#product-grid" class="mobile-menu-overlay__link">
+          All Products
+        </a>
+    
+    
+  </nav>
+  
+  <div class="mobile-menu-overlay__footer">
+    
+    
+      
+        
+        
+      
+    
+    
+    
+    <button type="button" class="mobile-menu-overlay__footer-link cart-trigger">Cart (0)</button>
+  </div>
+</div>
+
+<!-- Floating Bottom Left Links -->
+<div class="floating-links">
+  
+  
+    
+    
+  
+  
+  
+  <button type="button" class="floating-links__item floating-links__cart cart-trigger" onclick="openCartSlideout()">
+    <span class="floating-links__text">Cart (0)</span>
+  </button>
+</div>
+
+
+
+
+
+
+</div>
+<!-- END sections: header-group -->
+
+    <section id="shopify-section-template--19069487743055__intro_overlay_4rxYWw" class="shopify-section intro-overlay-section">
+
+<!-- Inline script to check localStorage immediately to prevent flash (skip in theme editor so section is always visible) -->
+
+<script>
+  (function() {
+    try {
+      if (localStorage && localStorage.getItem('robinhood-intro-seen')) {
+        document.documentElement.style.setProperty('--intro-display', 'none');
+      }
+    } catch (e) {
+      // localStorage not available, skip hiding intro
+    }
+  })();
+</script>
+
+
+<div class="intro-overlay" id="intro-overlay" data-intro-overlay data-section-id="template--19069487743055__intro_overlay_4rxYWw" data-section-type="" data-design-mode="false" style="--overlay-opacity: 0.85; display: var(--intro-display, flex);">
+  <!-- Top Bar with Logo and Time -->
+  <div class="intro-overlay__header">
+    <div class="intro-overlay__time" id="intro-time">
+      00:00
+    </div>
+  </div>
+
+  <div class="intro-overlay__content">
+    <div class="intro-overlay__text">
+      
+        <h1 class="intro-overlay__title">Welcome to the Robinhood Market</h1>
+      
+
+      
+        <p class="intro-overlay__subtitle">Your merch. Your move.</p>
+      
+    </div>
+
+    <div class="intro-overlay__indicator">
+      <div class="intro-overlay__dot">
+        <div class="intro-overlay__arrow">
+          
+
+
+
+<svg width="14" height="8" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.6274 1.15685L6.97055 6.81371L1.3137 1.15685" stroke="currentColor" stroke-width="1.2"/>
+</svg>
+
+        </div>
+      </div>
+      
+        <p class="intro-overlay__action">Swipe up to enter</p>
+      
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+</section><div id="shopify-section-template--19069487743055__hero_slides" class="shopify-section hero-slides-section">
+
+<div class="hero-slides-container" data-hero-slides data-section-id="template--19069487743055__hero_slides" data-section-type="" style="--slide-count: 5;">
+  <!-- Left Sidebar Navigation -->
+  <nav class="hero-nav" data-hero-nav>
+    <div class="hero-nav__content">
+      
+        
+          <button
+            class="hero-nav__item hero-nav__item--active"
+            data-slide-index="0"
+            type="button"
+          >
+            <span class="hero-nav__title">Neon Robinhoodie</span>
+            
+          </button>
+        
+      
+        
+          <button
+            class="hero-nav__item "
+            data-slide-index="1"
+            type="button"
+          >
+            <span class="hero-nav__title">Liquid Asset Bottle</span>
+            
+          </button>
+        
+      
+        
+          <button
+            class="hero-nav__item "
+            data-slide-index="2"
+            type="button"
+          >
+            <span class="hero-nav__title">Stealth Bomber Jacket</span>
+            
+          </button>
+        
+      
+        
+          <button
+            class="hero-nav__item "
+            data-slide-index="3"
+            type="button"
+          >
+            <span class="hero-nav__title">Neon Waka Waka Chair</span>
+            
+          </button>
+        
+      
+        
+          <button
+            class="hero-nav__item "
+            data-slide-index="4"
+            type="button"
+          >
+            <span class="hero-nav__title">All Products</span>
+          </button>
+        
+      
+    </div>
+  </nav>
+
+  <!-- Slides Container -->
+  <div class="hero-slides" data-hero-slides-container>
+    
+      
+        <div
+          class="hero-slide hero-slide--active"
+          data-slide="0"
+          
+        >
+          <!-- Background Media -->
+          
+          
+            <!-- Desktop Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--desktop">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4.jpg?quality=90&amp;v=1768425362&amp;width=2400" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4.jpg?quality=90&amp;v=1768425362&amp;width=1100 1100w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4.jpg?quality=90&amp;v=1768425362&amp;width=1500 1500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4.jpg?quality=90&amp;v=1768425362&amp;width=1920 1920w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4.jpg?quality=90&amp;v=1768425362&amp;width=2400 2400w" width="2400" height="1600" loading="eager" fetchpriority="high" sizes="100vw" class="hero-slide__image" quality="90">
+              
+            </div>
+          
+
+          
+          
+            <!-- Mobile Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--mobile">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=1500" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=750 750w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=1000 1000w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=1200 1200w, //shop.robinhood.com/cdn/shop/files/RobinHood_Sweatshirt_Neon_Lyrehc_16_0022_R4_96855daa-50f4-4e1c-bb25-ef784364e91d.png?v=1768507633&amp;width=1500 1500w" width="1500" height="2870" loading="eager" fetchpriority="high" sizes="100vw" class="hero-slide__image">
+              
+            </div>
+          
+
+          <!-- Clickable Overlay -->
+          
+          
+
+          
+            <a href="/products/pms-neon-hoodie" class="hero-slide__link" data-slide-link>
+              <span class="sr-only">Neon Robinhoodie</span>
+            </a>
+          
+
+          <!-- Mobile Text Overlay -->
+          <div class="hero-slide__mobile-overlay">
+            <a href="/products/pms-neon-hoodie">
+              <h2 class="hero-slide__mobile-title">Neon Robinhoodie</h2>
+            </a>
+            
+          </div>
+        </div>
+      
+    
+      
+        <div
+          class="hero-slide "
+          data-slide="1"
+          
+        >
+          <!-- Background Media -->
+          
+          
+            <!-- Desktop Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--desktop">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_c8af1e07-edf1-4483-8ed4-b0df11fcf3f2.jpg?quality=90&amp;v=1769036718&amp;width=2400" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_c8af1e07-edf1-4483-8ed4-b0df11fcf3f2.jpg?quality=90&amp;v=1769036718&amp;width=1100 1100w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_c8af1e07-edf1-4483-8ed4-b0df11fcf3f2.jpg?quality=90&amp;v=1769036718&amp;width=1500 1500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_c8af1e07-edf1-4483-8ed4-b0df11fcf3f2.jpg?quality=90&amp;v=1769036718&amp;width=1920 1920w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_c8af1e07-edf1-4483-8ed4-b0df11fcf3f2.jpg?quality=90&amp;v=1769036718&amp;width=2400 2400w" width="2400" height="1350" loading="lazy" sizes="100vw" class="hero-slide__image" quality="90">
+              
+            </div>
+          
+
+          
+          
+            <!-- Mobile Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--mobile">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=1500" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=750 750w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=1000 1000w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=1200 1200w, //shop.robinhood.com/cdn/shop/files/RobinHood_Editorial_Bottle_17_0088_R3_2_3d82830c-8b0d-41a0-b383-77dcf6b3025b.png?v=1768507669&amp;width=1500 1500w" width="1500" height="2870" loading="lazy" sizes="100vw" class="hero-slide__image">
+              
+            </div>
+          
+
+          <!-- Clickable Overlay -->
+          
+          
+
+          
+            <a href="/products/memobottle" class="hero-slide__link" data-slide-link>
+              <span class="sr-only">Liquid Asset Bottle</span>
+            </a>
+          
+
+          <!-- Mobile Text Overlay -->
+          <div class="hero-slide__mobile-overlay">
+            <a href="/products/memobottle">
+              <h2 class="hero-slide__mobile-title">Liquid Asset Bottle</h2>
+            </a>
+            
+          </div>
+        </div>
+      
+    
+      
+        <div
+          class="hero-slide "
+          data-slide="2"
+          
+        >
+          <!-- Background Media -->
+          
+          
+            <!-- Desktop Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--desktop">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4_3b7248dd-3fb6-4c77-b5e1-d15e7a713b16.jpg?quality=90&amp;v=1769036763&amp;width=2400" alt="" srcset="//shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4_3b7248dd-3fb6-4c77-b5e1-d15e7a713b16.jpg?quality=90&amp;v=1769036763&amp;width=1100 1100w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4_3b7248dd-3fb6-4c77-b5e1-d15e7a713b16.jpg?quality=90&amp;v=1769036763&amp;width=1500 1500w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4_3b7248dd-3fb6-4c77-b5e1-d15e7a713b16.jpg?quality=90&amp;v=1769036763&amp;width=1920 1920w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4_3b7248dd-3fb6-4c77-b5e1-d15e7a713b16.jpg?quality=90&amp;v=1769036763&amp;width=2400 2400w" width="2400" height="1350" loading="lazy" sizes="100vw" class="hero-slide__image" quality="90">
+              
+            </div>
+          
+
+          
+          
+            <!-- Mobile Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--mobile">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=1500" alt="" srcset="//shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=750 750w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=1000 1000w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=1200 1200w, //shop.robinhood.com/cdn/shop/files/Robinhood_Jacket_Black_Adeyinka_14_0249_R4.png?v=1768507737&amp;width=1500 1500w" width="1500" height="2868" loading="lazy" sizes="100vw" class="hero-slide__image">
+              
+            </div>
+          
+
+          <!-- Clickable Overlay -->
+          
+          
+
+          
+            <a href="/products/big-feather-bomber-jacket" class="hero-slide__link" data-slide-link>
+              <span class="sr-only">Stealth Bomber Jacket</span>
+            </a>
+          
+
+          <!-- Mobile Text Overlay -->
+          <div class="hero-slide__mobile-overlay">
+            <a href="/products/big-feather-bomber-jacket">
+              <h2 class="hero-slide__mobile-title">Stealth Bomber Jacket</h2>
+            </a>
+            
+          </div>
+        </div>
+      
+    
+      
+        <div
+          class="hero-slide "
+          data-slide="3"
+          
+        >
+          <!-- Background Media -->
+          
+          
+            <!-- Desktop Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--desktop">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4_908f3009-bf54-48f8-802d-783347684f23.jpg?quality=90&amp;v=1768596797&amp;width=2400" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4_908f3009-bf54-48f8-802d-783347684f23.jpg?quality=90&amp;v=1768596797&amp;width=1100 1100w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4_908f3009-bf54-48f8-802d-783347684f23.jpg?quality=90&amp;v=1768596797&amp;width=1500 1500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4_908f3009-bf54-48f8-802d-783347684f23.jpg?quality=90&amp;v=1768596797&amp;width=1920 1920w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4_908f3009-bf54-48f8-802d-783347684f23.jpg?quality=90&amp;v=1768596797&amp;width=2400 2400w" width="2400" height="1350" loading="lazy" sizes="100vw" class="hero-slide__image" quality="90">
+              
+            </div>
+          
+
+          
+          
+            <!-- Mobile Image Background -->
+            <div class="hero-slide__bg hero-slide__bg--mobile">
+              
+                <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=1500" alt="" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=750 750w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=1000 1000w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=1200 1200w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_01_0007_R4.png?v=1768507760&amp;width=1500 1500w" width="1500" height="2870" loading="lazy" sizes="100vw" class="hero-slide__image">
+              
+            </div>
+          
+
+          <!-- Clickable Overlay -->
+          
+          
+
+          
+            <a href="/products/waka-waka-chair" class="hero-slide__link" data-slide-link>
+              <span class="sr-only">Neon Waka Waka Chair</span>
+            </a>
+          
+
+          <!-- Mobile Text Overlay -->
+          <div class="hero-slide__mobile-overlay">
+            <a href="/products/waka-waka-chair">
+              <h2 class="hero-slide__mobile-title">Neon Waka Waka Chair</h2>
+            </a>
+            
+          </div>
+        </div>
+      
+    
+      
+        <div
+          id="product-grid"
+          class="hero-slide hero-slide--product-grid "
+          data-slide="4"
+          
+        >
+          <!-- Product Grid Content -->
+          <div class="hero-slide__product-grid">
+            <div class="container">
+              <div class="row product-grid">
+                
+
+                
+
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/big-feather-bomber-jacket" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Jacket_01_0002_Hero_R3.png?v=1768424556&amp;width=800" alt="Stealth Bomber Jacket" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Jacket_01_0002_Hero_R3.png?v=1768424556&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Jacket_01_0002_Hero_R3.png?v=1768424556&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Jacket_01_0002_Hero_R3.png?v=1768424556&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Jacket_01_0002_Hero_R3.png?v=1768424556&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Stealth Bomber Jacket</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$740.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/snowpeak-mug" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/Robinhood_Mug_01_0003_R2.png?v=1768423803&amp;width=800" alt="Snow Peak Feather Mug" srcset="//shop.robinhood.com/cdn/shop/files/Robinhood_Mug_01_0003_R2.png?v=1768423803&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/Robinhood_Mug_01_0003_R2.png?v=1768423803&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Robinhood_Mug_01_0003_R2.png?v=1768423803&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/Robinhood_Mug_01_0003_R2.png?v=1768423803&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Snow Peak Feather Mug</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$60.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/pms-neon-hoodie" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Sweatshirt_01_0002_Hero_R2.png?v=1768424680&amp;width=800" alt="Neon Robinhoodie" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Sweatshirt_01_0002_Hero_R2.png?v=1768424680&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Sweatshirt_01_0002_Hero_R2.png?v=1768424680&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Sweatshirt_01_0002_Hero_R2.png?v=1768424680&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Sweatshirt_01_0002_Hero_R2.png?v=1768424680&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Neon Robinhoodie</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$135.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/market-cap-white" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_White_Cap_01_0002_Hero_R1_R2_58dc8525-7415-4d9f-a62d-f0c1a0c90050.png?v=1769718706&amp;width=800" alt="The Market Cap" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_White_Cap_01_0002_Hero_R1_R2_58dc8525-7415-4d9f-a62d-f0c1a0c90050.png?v=1769718706&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_White_Cap_01_0002_Hero_R1_R2_58dc8525-7415-4d9f-a62d-f0c1a0c90050.png?v=1769718706&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_White_Cap_01_0002_Hero_R1_R2_58dc8525-7415-4d9f-a62d-f0c1a0c90050.png?v=1769718706&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_White_Cap_01_0002_Hero_R1_R2_58dc8525-7415-4d9f-a62d-f0c1a0c90050.png?v=1769718706&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">The Market Cap</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$35.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/waka-waka-chair" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_02_0002_Hero_R2.png?v=1768424110&amp;width=800" alt="Neon Waka Waka Chair" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Chair_02_0002_Hero_R2.png?v=1768424110&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_02_0002_Hero_R2.png?v=1768424110&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_02_0002_Hero_R2.png?v=1768424110&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Chair_02_0002_Hero_R2.png?v=1768424110&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Neon Waka Waka Chair</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$3,000.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/memobottle" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Bottle_01_0002_R2.png?v=1768423599&amp;width=800" alt="Liquid Asset MemoBottle" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Bottle_01_0002_R2.png?v=1768423599&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Bottle_01_0002_R2.png?v=1768423599&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Bottle_01_0002_R2.png?v=1768423599&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Bottle_01_0002_R2.png?v=1768423599&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Liquid Asset MemoBottle</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$55.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/black-hoodie" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744253&amp;width=800" alt="Black Robinhoodie" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744253&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744253&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744253&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744253&amp;width=800 800w" width="800" height="1200" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Black Robinhoodie</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$95.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/custom-rh-watch" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Watch_01_0002-0003_R3_b9d565a3-ceac-4206-96ac-b42ffaedcd65.png?v=1769718682&amp;width=800" alt="Neon Watch" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Watch_01_0002-0003_R3_b9d565a3-ceac-4206-96ac-b42ffaedcd65.png?v=1769718682&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Watch_01_0002-0003_R3_b9d565a3-ceac-4206-96ac-b42ffaedcd65.png?v=1769718682&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Watch_01_0002-0003_R3_b9d565a3-ceac-4206-96ac-b42ffaedcd65.png?v=1769718682&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Watch_01_0002-0003_R3_b9d565a3-ceac-4206-96ac-b42ffaedcd65.png?v=1769718682&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Neon Watch</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$330.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/investment-tee" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Tshirt_01_0002_Hero_R1_R2_150a788e-1f7e-454e-87a0-ee7f588fbe17.png?v=1769718579&amp;width=800" alt="Long-Term Investment Tee" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Tshirt_01_0002_Hero_R1_R2_150a788e-1f7e-454e-87a0-ee7f588fbe17.png?v=1769718579&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Tshirt_01_0002_Hero_R1_R2_150a788e-1f7e-454e-87a0-ee7f588fbe17.png?v=1769718579&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Tshirt_01_0002_Hero_R1_R2_150a788e-1f7e-454e-87a0-ee7f588fbe17.png?v=1769718579&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Tshirt_01_0002_Hero_R1_R2_150a788e-1f7e-454e-87a0-ee7f588fbe17.png?v=1769718579&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Long-Term Investment Tee</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$45.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/feather-cap-black" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Cap_01_0002_R1_R2_73951eaa-d5b6-431e-9214-76cad4ca25ed.png?v=1769718537&amp;width=800" alt="Feather Cap" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Cap_01_0002_R1_R2_73951eaa-d5b6-431e-9214-76cad4ca25ed.png?v=1769718537&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Cap_01_0002_R1_R2_73951eaa-d5b6-431e-9214-76cad4ca25ed.png?v=1769718537&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Cap_01_0002_R1_R2_73951eaa-d5b6-431e-9214-76cad4ca25ed.png?v=1769718537&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Cap_01_0002_R1_R2_73951eaa-d5b6-431e-9214-76cad4ca25ed.png?v=1769718537&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Feather Cap</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$35.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/cream-hoodie" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744391&amp;width=800" alt="Heather Robinhoodie" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744391&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744391&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744391&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Cream_Sweatshirt_01_0002_Hero_R1_R3.png?v=1772744391&amp;width=800 800w" width="800" height="1200" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Heather Robinhoodie</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$95.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/espresso-set" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/Espresso_01_c3008ccf-9be8-44e6-b493-803d7a7d1cdb.png?v=1772557677&amp;width=800" alt="Espresso Set" srcset="//shop.robinhood.com/cdn/shop/files/Espresso_01_c3008ccf-9be8-44e6-b493-803d7a7d1cdb.png?v=1772557677&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/Espresso_01_c3008ccf-9be8-44e6-b493-803d7a7d1cdb.png?v=1772557677&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Espresso_01_c3008ccf-9be8-44e6-b493-803d7a7d1cdb.png?v=1772557677&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/Espresso_01_c3008ccf-9be8-44e6-b493-803d7a7d1cdb.png?v=1772557677&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Espresso Set</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$55.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/pms-matched-crew-tee" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Tshirt_01_0002_Hero_Final_FeatherOnly.png?v=1774391620&amp;width=800" alt="Neon Logo Tee" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Tshirt_01_0002_Hero_Final_FeatherOnly.png?v=1774391620&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Tshirt_01_0002_Hero_Final_FeatherOnly.png?v=1774391620&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Tshirt_01_0002_Hero_Final_FeatherOnly.png?v=1774391620&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Neon_Tshirt_01_0002_Hero_Final_FeatherOnly.png?v=1774391620&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Neon Logo Tee</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$65.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/feather-tee" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Tshirt_01_0002_Hero_R2_eb12ea6b-4a78-42e5-a9d6-82390fa67d32.png?v=1768423268&amp;width=800" alt="Black Logo Tee" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Tshirt_01_0002_Hero_R2_eb12ea6b-4a78-42e5-a9d6-82390fa67d32.png?v=1768423268&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Tshirt_01_0002_Hero_R2_eb12ea6b-4a78-42e5-a9d6-82390fa67d32.png?v=1768423268&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Tshirt_01_0002_Hero_R2_eb12ea6b-4a78-42e5-a9d6-82390fa67d32.png?v=1768423268&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Tshirt_01_0002_Hero_R2_eb12ea6b-4a78-42e5-a9d6-82390fa67d32.png?v=1768423268&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Black Logo Tee</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$45.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/custom-sticker-pack" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Stickers_01_0002_Hero_R2_354d31d2-ca26-4b41-8e6c-0124cd0f2e1d.png?v=1769620622&amp;width=800" alt="Custom Sticker Pack" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Stickers_01_0002_Hero_R2_354d31d2-ca26-4b41-8e6c-0124cd0f2e1d.png?v=1769620622&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Stickers_01_0002_Hero_R2_354d31d2-ca26-4b41-8e6c-0124cd0f2e1d.png?v=1769620622&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Stickers_01_0002_Hero_R2_354d31d2-ca26-4b41-8e6c-0124cd0f2e1d.png?v=1769620622&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Stickers_01_0002_Hero_R2_354d31d2-ca26-4b41-8e6c-0124cd0f2e1d.png?v=1769620622&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Custom Sticker Pack</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$10.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/fine-jersey-onesie" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/Onesie_01.webp?v=1772557711&amp;width=800" alt="Long-Term Investment Onesie" srcset="//shop.robinhood.com/cdn/shop/files/Onesie_01.webp?v=1772557711&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/Onesie_01.webp?v=1772557711&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Onesie_01.webp?v=1772557711&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/Onesie_01.webp?v=1772557711&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Long-Term Investment Onesie</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$20.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/custom-neon-cap" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/Neon_Cap_Front_R2.png?v=1770411333&amp;width=800" alt="Neon Feather Cap" srcset="//shop.robinhood.com/cdn/shop/files/Neon_Cap_Front_R2.png?v=1770411333&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/Neon_Cap_Front_R2.png?v=1770411333&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Neon_Cap_Front_R2.png?v=1770411333&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/Neon_Cap_Front_R2.png?v=1770411333&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Neon Feather Cap</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$40.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/neoprene-duffle-bag" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/Duffle_01.png?v=1771436862&amp;width=800" alt="Travel Bag" srcset="//shop.robinhood.com/cdn/shop/files/Duffle_01.png?v=1771436862&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/Duffle_01.png?v=1771436862&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/Duffle_01.png?v=1771436862&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/Duffle_01.png?v=1771436862&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Travel Bag</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$190.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/liquid-asset-gray-wide-mouth-water-bottle" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Liquid_Bottle_R1.png?v=1777917649&amp;width=800" alt="Liquid Asset Water Bottle" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Liquid_Bottle_R1.png?v=1777917649&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Liquid_Bottle_R1.png?v=1777917649&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Liquid_Bottle_R1.png?v=1777917649&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Liquid_Bottle_R1.png?v=1777917649&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Liquid Asset Water Bottle</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$20.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+                  <div class="col-4 col-md-4 col-sm-2 product-grid__item">
+                    <div class="product-card">
+                      <a href="/products/black-market-cap-with-neon-feather" class="product-card__link">
+                        <!-- Product Image -->
+                        <div class="product-card__image-wrapper">
+                          
+                            <img src="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Market_Cap_Front_R2_1.png?v=1777921145&amp;width=800" alt="Midnight Market Cap" srcset="//shop.robinhood.com/cdn/shop/files/RobinHood_Black_Market_Cap_Front_R2_1.png?v=1777921145&amp;width=300 300w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Market_Cap_Front_R2_1.png?v=1777921145&amp;width=500 500w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Market_Cap_Front_R2_1.png?v=1777921145&amp;width=600 600w, //shop.robinhood.com/cdn/shop/files/RobinHood_Black_Market_Cap_Front_R2_1.png?v=1777921145&amp;width=800 800w" width="800" height="800" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 300px, (min-width: 768px) 250px, 150px" class="product-card__image">
+                          
+
+                          <!-- Hover overlay for hero slides only -->
+                          <div class="product-card__overlay">
+                            <div class="product-card__info">
+                              <span class="product-card__title">Midnight Market Cap</span>
+                              <div class="product-card__price">
+                                
+                                  <span class="product-card__price--regular">$35.00</span>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                
+              </div>
+
+              <!-- Footer at bottom of product grid -->
+              <div class="row">
+                <div class="col-12">
+                  <div class="hero-slide__footer">
+                    
+
+<footer class="footer">
+  <div class="footer__content">
+    
+    
+      
+      
+        <a href="/pages/faq" class="footer__link">FAQ</a>
+      
+        <a href="/pages/contact" class="footer__link">Contact</a>
+      
+        <a href="/pages/terms-of-use" class="footer__link">Terms of Use</a>
+      
+    
+    
+    
+    
+      <span class="footer__disclaimer">Not financial advice or a recommendation</span>
+    
+    
+    
+    
+      <span class="footer__copyright">© 2026 Robinhood Markets, Inc.</span>
+    
+  </div>
+</footer>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+    
+  </div>
+</div>
+
+<script>
+  class HeroSlides {
+    constructor(container) {
+      this.container = container;
+      this.nav = container.querySelector('[data-hero-nav]');
+      this.slidesContainer = container.querySelector('[data-hero-slides-container]');
+      this.slides = container.querySelectorAll('.hero-slide');
+      this.navItems = container.querySelectorAll('[data-slide-index]');
+
+      this.currentSlide = 0;
+
+      this.init();
+    }
+
+    init() {
+      this.setSlideCount();
+      this.bindEvents();
+      this.bindSlideClickEvents();
+      this.initializeVideos();
+      this.updateNavigationTheme();
+      this.setupScrollSnap();
+    }
+
+    setSlideCount() {
+      // Set CSS custom property for slide count
+      const slideCount = this.slides.length;
+      console.log('Setting slide count:', slideCount);
+      this.container.style.setProperty('--slide-count', slideCount);
+      // Also set on document root as fallback
+      document.documentElement.style.setProperty('--slide-count', slideCount);
+    }
+
+    setupScrollSnap() {
+      // Listen for scroll events to update navigation
+      this.container.addEventListener('scroll', () => {
+        this.updateCurrentSlide();
+      });
+    }
+
+    updateCurrentSlide() {
+      const scrollTop = this.container.scrollTop;
+      const slideHeight = this.container.clientHeight;
+      const newSlide = Math.round(scrollTop / slideHeight);
+
+      if (newSlide !== this.currentSlide && newSlide >= 0 && newSlide < this.slides.length) {
+        this.currentSlide = newSlide;
+        this.updateNavigation();
+        this.updateNavigationTheme();
+      }
+    }
+
+    updateNavigation() {
+      // Update navigation active states
+      this.navItems.forEach((item, index) => {
+        if (index === this.currentSlide) {
+          item.classList.add('hero-nav__item--active');
+        } else {
+          item.classList.remove('hero-nav__item--active');
+        }
+      });
+    }
+
+    updateNavigationTheme() {
+      const currentSlideElement = this.slides[this.currentSlide];
+      const isProductGridSlide =
+        currentSlideElement && currentSlideElement.classList.contains('hero-slide--product-grid');
+
+      if (isProductGridSlide) {
+        this.container.classList.add('product-grid-active');
+        document.body.classList.add('product-grid-active');
+      } else {
+        this.container.classList.remove('product-grid-active');
+        document.body.classList.remove('product-grid-active');
+      }
+    }
+
+    bindEvents() {
+      // Navigation click events
+      this.navItems.forEach((item, index) => {
+        item.addEventListener('click', () => {
+          this.goToSlide(index);
+        });
+      });
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowUp' && this.currentSlide > 0) {
+          this.goToSlide(this.currentSlide - 1);
+        } else if (e.key === 'ArrowDown' && this.currentSlide < this.slides.length - 1) {
+          this.goToSlide(this.currentSlide + 1);
+        }
+      });
+    }
+
+    goToSlide(index) {
+      if (index === this.currentSlide) return;
+
+      // Pause current slide video
+      this.pauseSlideVideo(this.currentSlide);
+
+      // Scroll to the target slide using scroll-snap
+      const slideHeight = this.container.clientHeight;
+      this.container.scrollTo({
+        top: index * slideHeight,
+        behavior: 'smooth',
+      });
+
+      // Play new slide video after a short delay
+      setTimeout(() => {
+        this.playSlideVideo(index);
+      }, 300);
+    }
+
+    bindSlideClickEvents() {
+      // Handle clicks on slide links
+      const slideLinks = this.container.querySelectorAll('[data-slide-link]');
+
+      slideLinks.forEach((link, index) => {
+        link.addEventListener('click', (e) => {
+          // Allow normal link behavior - let the browser handle the navigation
+        });
+      });
+    }
+
+    playSlideVideo(slideIndex) {
+      const slide = this.slides[slideIndex];
+      if (!slide) return;
+
+      // Play all videos in the slide (desktop and mobile)
+      const videos = slide.querySelectorAll('video');
+      videos.forEach(video => {
+        video.currentTime = 0; // Restart video from beginning
+        video.play().catch((e) => {
+          // Handle autoplay restrictions gracefully
+          console.log('Video autoplay was prevented:', e);
+        });
+      });
+    }
+
+    pauseSlideVideo(slideIndex) {
+      const slide = this.slides[slideIndex];
+      if (!slide) return;
+
+      // Pause all videos in the slide (desktop and mobile)
+      const videos = slide.querySelectorAll('video');
+      videos.forEach(video => {
+        video.pause();
+      });
+    }
+
+    pauseAllVideos() {
+      this.slides.forEach((slide, index) => {
+        this.pauseSlideVideo(index);
+      });
+    }
+
+    initializeVideos() {
+      // Pause all videos initially
+      this.pauseAllVideos();
+
+      // Play the first slide video if it exists
+      if (this.slides.length > 0) {
+        setTimeout(() => {
+          this.playSlideVideo(0);
+        }, 100); // Small delay to ensure DOM is ready
+      }
+    }
+  }
+
+  // Store instances for theme editor access
+  const heroSlidesInstances = new Map();
+
+  // Initialize when DOM is loaded
+  document.addEventListener('DOMContentLoaded', () => {
+    const heroSlidesContainers = document.querySelectorAll('[data-hero-slides]');
+    heroSlidesContainers.forEach((container) => {
+      const instance = new HeroSlides(container);
+      const sectionId = container.getAttribute('data-section-id');
+      if (sectionId) {
+        heroSlidesInstances.set(sectionId, instance);
+      }
+    });
+  });
+
+  // Theme Editor: Scroll to slide when block is selected
+  document.addEventListener('shopify:block:select', (event) => {
+    const blockElement = event.target;
+    const sectionElement = blockElement.closest('[data-section-id]');
+    
+    if (!sectionElement) return;
+    
+    const sectionId = sectionElement.getAttribute('data-section-id');
+    const instance = heroSlidesInstances.get(sectionId);
+    
+    if (!instance) return;
+    
+    // Find the slide index for this block
+    const slideElement = blockElement.closest('[data-slide]');
+    if (slideElement) {
+      const slideIndex = parseInt(slideElement.getAttribute('data-slide'), 10);
+      if (!isNaN(slideIndex)) {
+        instance.goToSlide(slideIndex);
+      }
+    }
+  });
+
+  // Theme Editor: Reload section when loaded
+  document.addEventListener('shopify:section:load', (event) => {
+    const sectionElement = event.target;
+    const container = sectionElement.querySelector('[data-hero-slides]');
+    
+    if (container) {
+      const instance = new HeroSlides(container);
+      const sectionId = container.getAttribute('data-section-id');
+      if (sectionId) {
+        heroSlidesInstances.set(sectionId, instance);
+      }
+    }
+  });
+
+  // Theme Editor: Handle section unload
+  document.addEventListener('shopify:section:unload', (event) => {
+    const sectionElement = event.target;
+    const sectionId = sectionElement.getAttribute('data-section-id');
+    
+    if (sectionId && heroSlidesInstances.has(sectionId)) {
+      heroSlidesInstances.delete(sectionId);
+    }
+  });
+
+  // Handle "All products" link clicks to scroll to product grid
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href*="#product-grid"]');
+    if (!link) return;
+    
+    const productGrid = document.getElementById('product-grid');
+    if (!productGrid) return;
+    
+    event.preventDefault();
+    
+    // Close mobile menu if open
+    const mobileMenu = document.getElementById('mobile-menu-overlay');
+    if (mobileMenu && mobileMenu.classList.contains('active')) {
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    
+    // Find the hero slides container
+    const heroContainer = productGrid.closest('[data-hero-slides]');
+    if (heroContainer) {
+      // Use smooth scroll to the product grid
+      productGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+</script>
+
+
+
+
+</div>
+
+    
+    
+
+<!-- Cart Slideout Overlay -->
+<div class="cart-slideout-overlay" id="cart-slideout-overlay"></div>
+
+<!-- Cart Slideout -->
+<div class="cart-slideout" id="cart-slideout">
+  <div class="cart-slideout__header">
+    <h2 class="cart-slideout__title">Cart (0)</h2>
+    <button type="button" class="cart-slideout__close" id="cart-slideout-close">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="cart-slideout__content">
+    
+      <div class="cart-slideout__empty">
+        <p>Your cart is empty</p>
+      </div>
+    
+  </div>
+</div>
+
+<style>
+  /* Cart Slideout Overlay */
+  .cart-slideout-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(238, 235, 230, 0.40);
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(100px);
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .cart-slideout-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Cart Slideout */
+  .cart-slideout {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    width: 100%;
+    max-width: 611px;
+    height: calc(100dvh - 50px);
+    background-color: var(--color-rh-gray-2);
+    z-index: 10001;
+    transform: translateX(100dvw);
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    color: var(--color-black);
+    font-size: var(--rem-20);
+  }
+
+  .cart-slideout.active {
+    transform: translateX(0);
+  }
+
+  /* Cart Header */
+  .cart-slideout__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px 0 20px;
+  }
+
+  .cart-slideout__title {
+    font-size: var(--rem-20);
+    font-weight: 500;
+    color: var(--color-black);
+    margin: 0;
+  }
+
+  .cart-slideout__close {
+    background: none;
+    border: none;
+    color: var(--color-black);
+    cursor: pointer;
+    padding: 4px;
+    transition: opacity 0.3s ease;
+    position: relative;
+  }
+
+  .cart-slideout__close:hover {
+    opacity: 0.7;
+  }
+
+  /* Cart Content */
+  .cart-slideout__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .cart-slideout__items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0 24px 24px;
+  }
+
+  .product-detail-wrap {
+    display: flex;
+    align-items: start;
+    gap: 16px;
+    width: 100%;
+  }
+
+  /* Cart Items */
+  .cart-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 0;
+    width: 100%;
+    border-bottom: 1px solid var(--theme-border);
+  }
+
+  @media (max-width: 1023px) {
+    .cart-item {
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+
+  .cart-item:last-child {
+    border-bottom: none;
+  }
+
+  .cart-item__image {
+    width: 92px;
+    height: 92px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 20px;
+    background-color: var(--color-rh-gray-1);
+  }
+
+  .cart-item__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cart-item__placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: var(--theme-surface-alt);
+    border-radius: 8px;
+  }
+
+  .cart-item__details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    line-height: 1;
+  }
+
+  .cart-item__title {
+    font-size: inherit;
+    text-wrap: balance;
+    font-weight: 400;
+    color: var(--color-black);
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .cart-item__variant {
+    font-size: inherit;
+    color: var(--color-black-50);
+    margin: 0;
+    text-transform: capitalize;
+  }
+
+  .cart-item__price {
+    font-size: inherit;
+    font-weight: 400;
+    color: var(--color-black-50);
+    margin: 0;
+  }
+
+  .cart-item__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    min-width: 80px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 1023px) {
+    .cart-item__actions {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      min-width: auto;
+      width: 100%;
+      padding-left: 80px;
+    }
+  }
+
+  /* Quantity Dropdown */
+  .cart-item__quantity-dropdown {
+    position: relative;
+  }
+
+  .cart-quantity-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: var(--color-rh-gray-1);
+    border: none;
+    border-radius: var(--global-border-radius);
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: inherit;
+    color: var(--color-black);
+    min-width: 60px;
+    transition: background-color 0.2s ease;
+  }
+
+  .cart-quantity-trigger:hover {
+    background-color: var(--theme-surface-alt);
+  }
+
+  .cart-quantity-trigger.active {
+    background-color: var(--theme-surface-alt);
+  }
+
+  .cart-quantity-trigger svg {
+    transition: transform 0.2s ease;
+  }
+
+  .cart-quantity-trigger.active svg {
+    transform: rotate(180deg);
+  }
+
+  .cart-quantity-menu {
+    display: flex;
+    gap: 4px;
+    flex-direction: column;
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    max-height: 255px;
+    overflow: auto;
+    background-color: var(--color-rh-gray-1);
+    border-radius: var(--global-border-radius);
+    padding: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.2s ease;
+    z-index: 1000;
+    min-width: 70px;
+    overflow: hidden;
+  }
+
+  .cart-quantity-menu.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .cart-quantity-option {
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: inherit;
+    color: var(--color-black);
+    transition: background-color 0.2s ease;
+    text-align: center;
+    border-radius: var(--global-border-radius);
+  }
+
+  .cart-quantity-option:hover {
+    background-color: var(--theme-surface-alt);
+    border-radius: var(--global-border-radius);
+  }
+
+  .cart-quantity-option.selected {
+    background-color: var(--theme-surface-alt);
+    border-radius: var(--global-border-radius);
+  }
+
+  
+
+  .cart-item__remove {
+    background: none;
+    border: none;
+    color: var(--color-black-50);
+    cursor: pointer;
+    font-size: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    padding: 4px 0;
+  }
+
+  .cart-item__remove:hover {
+    color: var(--color-black);
+    text-decoration: underline;
+  }
+
+  /* Cart Footer */
+  .cart-slideout__footer {
+    padding: 20px;
+    border-top: 1px solid var(--theme-border);
+  }
+
+  .cart-slideout__total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    font-size: inherit;
+    font-weight: 500;
+    color: var(--color-black);
+  }
+
+  .cart-checkout-btn {
+    width: 100%;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: var(--global-border-radius);
+
+    &:hover {
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.05) 100%), #CF0;
+    }
+  }
+
+  /* Free Product Notification */
+  .cart-free-product-notification {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background-color: var(--color-lime, #CCFF00);
+    border-radius: var(--global-border-radius);
+    text-align: center;
+    animation: slideInNotification 0.3s ease;
+  }
+
+  .cart-free-product-notification__text {
+    font-size: inherit;
+    font-weight: 500;
+    color: var(--color-black);
+  }
+
+  @keyframes slideInNotification {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Empty Cart */
+  .cart-slideout__empty {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .cart-slideout__empty p {
+    font-size: 18px;
+    color: var(--color-black);
+    margin-bottom: 20px;
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 1023px) {
+    .cart-slideout {
+      max-width: calc(100dvw - 24px);
+      height: calc(100dvh - 24px);
+      top: 12px;
+      left: 12px;
+    }
+
+    .cart-item__image {
+      width: 64px;
+      height: 64px;
+      padding: 12px;
+    }
+
+    /* Hide header when cart slideout is open on mobile */
+    body:has(.cart-slideout.active) header {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Fallback for browsers that don't support :has() */
+    .cart-slideout.active ~ header,
+    .cart-slideout-active header {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  }
+</style>
+
+<script>
+  // Price formatting function with comma separators (same as product page)
+  function formatPrice(priceInCents) {
+    const dollars = (priceInCents / 100).toFixed(2);
+    // Add commas for thousands
+    const formattedDollars = dollars.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return '$' + formattedDollars;
+  }
+
+  // Cart slideout functionality
+  async function openCartSlideout() {
+    const slideout = document.getElementById('cart-slideout');
+    const overlay = document.getElementById('cart-slideout-overlay');
+
+    if (slideout && overlay) {
+      slideout.classList.add('active');
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      
+      // Check for free product eligibility when cart is opened
+      try {
+        const cartResponse = await fetch('/cart.js');
+        if (cartResponse.ok) {
+          const cartData = await cartResponse.json();
+          await checkAndAddFreeProduct(cartData);
+        }
+      } catch (error) {
+        console.error('Error checking free product on cart open:', error);
+      }
+    }
+  }
+
+  function closeCartSlideout() {
+    const slideout = document.getElementById('cart-slideout');
+    const overlay = document.getElementById('cart-slideout-overlay');
+
+    if (slideout && overlay) {
+      slideout.classList.remove('active');
+      overlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+
+  // Initialize cart slideout when DOM is ready
+  document.addEventListener('DOMContentLoaded', function () {
+    // Close slideout when clicking close button
+    const closeBtn = document.getElementById('cart-slideout-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeCartSlideout);
+    }
+
+    // Close slideout when clicking overlay
+    const overlay = document.getElementById('cart-slideout-overlay');
+    if (overlay) {
+      overlay.addEventListener('click', closeCartSlideout);
+    }
+
+    // Initial setup of cart event listeners
+    attachCartEventListeners();
+
+    // Close quantity dropdowns when clicking outside
+    document.addEventListener('click', function () {
+      document.querySelectorAll('.cart-quantity-trigger.active').forEach((trigger) => {
+        trigger.classList.remove('active');
+      });
+      document.querySelectorAll('.cart-quantity-menu.active').forEach((menu) => {
+        menu.classList.remove('active');
+      });
+    });
+  });
+
+  // Update cart quantity directly
+  function updateCartQuantityDirect(variantId, quantity) {
+    const formData = new FormData();
+    formData.append('updates[' + variantId + ']', quantity);
+
+    fetch('/cart/update.js', {
+      method: 'POST',
+      body: formData,
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error('Cart update failed');
+        }
+        return response.json();
+      })
+      .then(async (data) => {
+        updateCartDisplay(data);
+        updateCartCount(data.item_count);
+        
+        // Check if eligible for free product after quantity update
+        await checkAndAddFreeProduct(data);
+      })
+      .catch((error) => {
+        console.error('Error updating cart:', error);
+        // On error, fetch current cart state to keep UI in sync
+        fetch('/cart.js')
+          .then(response => {
+            if (!response.ok) {
+              throw new Error('Failed to fetch cart');
+            }
+            return response.json();
+          })
+          .then(data => {
+            updateCartDisplay(data);
+            updateCartCount(data.item_count);
+            // Optionally show an error message to the user
+            alert('Unable to update quantity. The item quantity has been reset to the available amount.');
+          })
+          .catch(err => {
+            console.error('Error fetching cart state:', err);
+            // Last resort: reload the page to get fresh cart state
+            window.location.reload();
+          });
+      });
+  }
+
+  // Remove cart item
+  function removeCartItem(variantId) {
+    const formData = new FormData();
+    formData.append('updates[' + variantId + ']', 0);
+
+    fetch('/cart/update.js', {
+      method: 'POST',
+      body: formData,
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error('Cart update failed');
+        }
+        return response.json();
+      })
+      .then(async (data) => {
+        updateCartDisplay(data);
+        updateCartCount(data.item_count);
+        
+        // Check if we should remove the free product (if cart no longer qualifies)
+        await checkAndRemoveFreeProduct(data);
+      })
+      .catch((error) => {
+        console.error('Error removing item:', error);
+        // On error, fetch current cart state to keep UI in sync
+        fetch('/cart.js')
+          .then(response => {
+            if (!response.ok) {
+              throw new Error('Failed to fetch cart');
+            }
+            return response.json();
+          })
+          .then(data => {
+            updateCartDisplay(data);
+            updateCartCount(data.item_count);
+            alert('Unable to remove item. Please try again.');
+          })
+          .catch(err => {
+            console.error('Error fetching cart state:', err);
+            // Last resort: reload the page to get fresh cart state
+            window.location.reload();
+          });
+      });
+  }
+
+  // Update cart display with new cart data
+  function updateCartDisplay(cartData) {
+    const cartSlideout = document.getElementById('cart-slideout');
+    if (!cartSlideout || !cartData) {
+      console.error('Invalid cart data or slideout not found');
+      return;
+    }
+
+    // Validate cartData has required properties
+    if (typeof cartData.item_count === 'undefined' || !Array.isArray(cartData.items)) {
+      console.error('Cart data missing required properties:', cartData);
+      return;
+    }
+
+    // Safety check for item_count
+    const itemCount = cartData.item_count || 0;
+
+    // Update cart title
+    const cartTitle = cartSlideout.querySelector('.cart-slideout__title');
+    if (cartTitle) {
+      cartTitle.textContent = `Cart (${itemCount})`;
+    }
+
+    // Update cart items
+    const itemsContainer = cartSlideout.querySelector('.cart-slideout__items');
+    const footerContainer = cartSlideout.querySelector('.cart-slideout__footer');
+    const emptyContainer = cartSlideout.querySelector('.cart-slideout__empty');
+
+    if (itemCount === 0) {
+      // Show empty cart state
+      if (itemsContainer) itemsContainer.style.display = 'none';
+      if (footerContainer) footerContainer.style.display = 'none';
+
+      if (!emptyContainer) {
+        const emptyHTML = `
+          <div class="cart-slideout__empty">
+            <p>Your cart is empty</p>
+          </div>
+        `;
+        cartSlideout.querySelector('.cart-slideout__content').innerHTML = emptyHTML;
+      } else {
+        emptyContainer.style.display = 'flex';
+      }
+    } else {
+      // Show cart items
+      if (emptyContainer) emptyContainer.style.display = 'none';
+      
+      // Create cart structure if it doesn't exist
+      const contentContainer = cartSlideout.querySelector('.cart-slideout__content');
+      if (!itemsContainer || !footerContainer) {
+        // Rebuild the entire cart structure
+        contentContainer.innerHTML = `
+          <div class="cart-slideout__items"></div>
+          <div class="cart-slideout__footer">
+            <div class="cart-slideout__total">
+              <span class="cart-total__label">Subtotal</span>
+              <span class="cart-total__price">$0.00</span>
+            </div>
+            <form action="/checkout" method="get" novalidate class="cart-slideout__checkout" id="cart-checkout-form">
+              <button type="submit" class="cart-checkout-btn btn-theme-primary">Checkout</button>
+            </form>
+            <div class="cart-free-product-notification" id="cart-free-product-notification" style="display: none;">
+              <span class="cart-free-product-notification__text"></span>
+            </div>
+          </div>
+        `;
+      } else {
+        itemsContainer.style.display = 'block';
+        footerContainer.style.display = 'block';
+      }
+
+      // Re-query the containers after potential rebuild
+      const updatedItemsContainer = cartSlideout.querySelector('.cart-slideout__items');
+      const updatedFooterContainer = cartSlideout.querySelector('.cart-slideout__footer');
+
+      // Resize cart image URL for thumbnails (avoid full-resolution load). Shopify CDN supports ?width= &height=
+      function cartThumbnailUrl(url, size) {
+        if (!url || typeof url !== 'string') return url;
+        size = size || 120;
+        var sep = url.indexOf('?') !== -1 ? '&' : '?';
+        return url + sep + 'width=' + size + '&height=' + size + '&crop=center';
+      }
+
+      // Update items HTML
+      let itemsHTML = '';
+      cartData.items.forEach((item) => {
+        const variantTitle = item.variant_title && item.variant_title !== 'Default Title' ? item.variant_title : '';
+        const imageSrc = item.image ? cartThumbnailUrl(item.image, 120) : '';
+        const imageHTML = item.image
+          ? `<img src="${imageSrc}" alt="${item.product_title}" class="cart-item__img" loading="lazy" width="120" height="120">`
+          : `<div class="cart-item__placeholder"></div>`;
+
+        itemsHTML += `
+          <div class="cart-item" data-variant-id="${item.variant_id}">
+            <div class="product-detail-wrap">
+              <div class="cart-item__image">
+                ${imageHTML}
+              </div>
+              
+              <div class="cart-item__details">
+                <h3 class="cart-item__title">${item.product_title}</h3>
+                ${variantTitle ? `<p class="cart-item__variant">${variantTitle}</p>` : ''}
+                <div class="cart-item__price">
+                  ${formatPrice(item.final_line_price)}
+                </div>
+              </div>
+            </div>
+            
+            <div class="cart-item__actions">
+              <div class="cart-item__quantity-dropdown">
+                <button type="button" class="cart-quantity-trigger" data-variant-id="${item.variant_id}">
+                  <span class="cart-quantity-value">${item.quantity}</span>
+                  <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
+                    <path d="M10.6274 1.15685L5.97055 6.81371L1.3137 1.15685" stroke="currentColor" stroke-width="1.2"/>
+                  </svg>
+                </button>
+                <div class="cart-quantity-menu" data-variant-id="${item.variant_id}">
+                  ${Array.from({ length: 10 }, (_, i) => {
+                    const qty = i + 1;
+                    const selectedClass = qty === item.quantity ? ' selected' : '';
+                    return `<div class="cart-quantity-option${selectedClass}" data-quantity="${qty}" data-variant-id="${item.variant_id}">${qty}</div>`;
+                  }).join('')}
+                </div>
+              </div>
+              
+              <button type="button" class="cart-item__remove" data-action="remove" data-variant-id="${item.variant_id}">
+                Remove
+              </button>
+            </div>
+          </div>
+        `;
+      });
+
+      if (updatedItemsContainer) {
+        updatedItemsContainer.innerHTML = itemsHTML;
+      }
+
+      // Update total
+      const totalLabel = cartSlideout.querySelector('.cart-total__label');
+      const totalPrice = cartSlideout.querySelector('.cart-total__price');
+      if (totalLabel) {
+        totalLabel.textContent = `Subtotal (${itemCount} item${itemCount !== 1 ? 's' : ''})`;
+      }
+      if (totalPrice) {
+        totalPrice.textContent = formatPrice(cartData.total_price);
+      }
+
+      // Re-attach event listeners for new elements
+      attachCartEventListeners();
+    }
+  }
+
+  // Update cart count in header and other places
+  function updateCartCount(count) {
+    // Update header cart count
+    const cartCounts = document.querySelectorAll('.cart-count');
+    cartCounts.forEach((countElement) => {
+      if (count > 0) {
+        countElement.textContent = count;
+        countElement.style.display = 'inline';
+      } else {
+        countElement.style.display = 'none';
+      }
+    });
+
+    // Update any other cart count displays
+    const cartLinks = document.querySelectorAll('[href*="cart"], .cart-trigger, .cart-link');
+    cartLinks.forEach((link) => {
+      if (link.textContent.includes('Cart') || link.textContent.includes('Bag')) {
+        const newText = link.textContent.replace(/\(\d+\)/, count > 0 ? `(${count})` : '');
+        if (count > 0 && !newText.includes('(')) {
+          link.textContent = newText + ` (${count})`;
+        } else {
+          link.textContent = newText;
+        }
+      }
+    });
+  }
+
+  // Attach event listeners to cart elements
+  function attachCartEventListeners() {
+    // Handle quantity dropdown
+    const quantityTriggers = document.querySelectorAll('.cart-quantity-trigger');
+    quantityTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const variantId = this.getAttribute('data-variant-id');
+        const menu = document.querySelector(`.cart-quantity-menu[data-variant-id="${variantId}"]`);
+
+        // Close all other quantity menus
+        document.querySelectorAll('.cart-quantity-trigger.active').forEach((t) => {
+          if (t !== this) {
+            t.classList.remove('active');
+          }
+        });
+        document.querySelectorAll('.cart-quantity-menu.active').forEach((m) => {
+          if (m !== menu) {
+            m.classList.remove('active');
+          }
+        });
+
+        // Toggle current menu
+        this.classList.toggle('active');
+        if (menu) {
+          menu.classList.toggle('active');
+        }
+      });
+    });
+
+    // Handle quantity option selection
+    const quantityOptions = document.querySelectorAll('.cart-quantity-option');
+    quantityOptions.forEach((option) => {
+      option.addEventListener('click', function () {
+        const quantity = this.getAttribute('data-quantity');
+        const variantId = this.getAttribute('data-variant-id');
+        updateCartQuantityDirect(variantId, quantity);
+      });
+    });
+
+    // Handle item removal
+    const removeBtns = document.querySelectorAll('.cart-item__remove');
+    removeBtns.forEach((btn) => {
+      btn.addEventListener('click', function () {
+        const variantId = this.getAttribute('data-variant-id');
+        removeCartItem(variantId);
+      });
+    });
+  }
+
+  // Add to cart function (global - can be called from product pages)
+  window.addToCart = function (variantId, quantity = 1, properties = {}) {
+    const formData = new FormData();
+    formData.append('id', variantId);
+    formData.append('quantity', quantity);
+
+    // Add any custom properties
+    for (const [key, value] of Object.entries(properties)) {
+      formData.append(`properties[${key}]`, value);
+    }
+
+    return fetch('/cart/add.js', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    })
+      .then(async (response) => {
+        // Get the text first to check what we're receiving
+        const text = await response.text();
+        
+        // Check if response is empty
+        if (!text || text.trim() === '') {
+          console.error('Empty response from /cart/add.js');
+          throw new Error('Empty response from server. Please check your local dev environment.');
+        }
+        
+        // Check Content-Type
+        const contentType = response.headers.get('content-type');
+        console.log('Response Content-Type:', contentType);
+        console.log('Response status:', response.status);
+        console.log('Response text:', text);
+        
+        // Try to parse as JSON
+        let jsonData;
+        try {
+          jsonData = JSON.parse(text);
+        } catch (parseError) {
+          console.error('Failed to parse response as JSON:', parseError);
+          console.error('Raw response:', text);
+          
+          // Check if it's HTML
+          if (text.includes('<!DOCTYPE') || text.includes('<html')) {
+            throw new Error('Server returned HTML instead of JSON. Check your Shopify dev environment.');
+          }
+          
+          throw new Error('Invalid JSON response from server: ' + text.substring(0, 100));
+        }
+
+        if (!response.ok) {
+          throw new Error(jsonData.description || jsonData.message || 'Failed to add to cart');
+        }
+        
+        return jsonData;
+      })
+      .then((data) => {
+        // Get updated cart data
+        return fetch('/cart.js', {
+          headers: {
+            'Accept': 'application/json'
+          }
+        });
+      })
+      .then(async (response) => {
+        if (!response.ok) {
+          throw new Error('Failed to fetch cart');
+        }
+        
+        const text = await response.text();
+        
+        if (!text || text.trim() === '') {
+          throw new Error('Empty cart response from server.');
+        }
+        
+        let cartData;
+        try {
+          cartData = JSON.parse(text);
+        } catch (parseError) {
+          console.error('Failed to parse cart data:', parseError);
+          console.error('Cart response text:', text);
+          throw new Error('Invalid cart data received. Please refresh the page.');
+        }
+        
+        return cartData;
+      })
+      .then(async (cartData) => {
+        updateCartDisplay(cartData);
+        updateCartCount(cartData.item_count);
+
+        // Check if eligible for free product and add it automatically
+        await checkAndAddFreeProduct(cartData);
+
+        // Automatically open cart slideout after adding
+        openCartSlideout();
+
+        return cartData;
+      })
+      .catch((error) => {
+        console.error('Error adding to cart:', error);
+        alert(error.message || 'Unable to add item to cart. Please try again.');
+        throw error;
+      });
+  };
+
+  // Close slideout with escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeCartSlideout();
+    }
+  });
+
+  // Check for cart open parameter from redirect
+  document.addEventListener('DOMContentLoaded', function () {
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('open-cart') === 'true') {
+      // Remove the parameter from URL without page reload
+      const newUrl = window.location.pathname;
+      window.history.replaceState({}, '', newUrl);
+
+      // Open cart slideout after a short delay
+      setTimeout(() => {
+        openCartSlideout();
+      }, 100);
+    }
+  });
+
+  // Handle cart links that would normally go to /cart
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href="/cart"], a[href*="/cart"]');
+    if (link && link.getAttribute('href') === '/cart') {
+      e.preventDefault();
+      openCartSlideout();
+    }
+  });
+
+  // Free Product Promotion Logic
+  const freeProductConfig = {
+    enabled: false,
+    productId: null,
+    productHandle: null,
+    variantId: null,
+    conditionType: "minimum_quantity",
+    minimumAmount: parseFloat(50),
+    minimumQuantity: parseInt("1"),
+    requiredProducts: [],
+    showNotification: false,
+    notificationMessage: "Free gift added to your cart!"
+  };
+
+  // Debug: Log free product configuration
+  console.log('Free Product Config:', freeProductConfig);
+
+  // Check if cart is eligible for free product
+  function checkFreeProductEligibility(cartData) {
+    if (!freeProductConfig.enabled) {
+      console.log('Free product promotion is disabled');
+      return false;
+    }
+    
+    if (!freeProductConfig.productId) {
+      console.log('No free product selected in theme settings');
+      return false;
+    }
+
+    // Check if free product is already in cart
+    const hasFreeProduct = cartData.items.some(item => {
+      return item.product_id === freeProductConfig.productId || 
+             (freeProductConfig.variantId && item.variant_id === parseInt(freeProductConfig.variantId));
+    });
+
+    if (hasFreeProduct) {
+      console.log('Free product already in cart');
+      return false; // Already have the free product
+    }
+
+    // Check conditions based on type
+    switch (freeProductConfig.conditionType) {
+      case 'minimum_amount':
+        const subtotalInDollars = cartData.total_price / 100;
+        const qualifies = subtotalInDollars >= freeProductConfig.minimumAmount;
+        console.log(`Cart amount: $${subtotalInDollars.toFixed(2)}, Minimum: $${freeProductConfig.minimumAmount}, Qualifies: ${qualifies}`);
+        return qualifies;
+
+      case 'minimum_quantity':
+        const qtyQualifies = cartData.item_count >= freeProductConfig.minimumQuantity;
+        console.log(`Cart quantity: ${cartData.item_count}, Minimum: ${freeProductConfig.minimumQuantity}, Qualifies: ${qtyQualifies}`);
+        return qtyQualifies;
+
+      case 'specific_products':
+        if (!freeProductConfig.requiredProducts || freeProductConfig.requiredProducts.length === 0) {
+          console.log('No required products specified');
+          return false;
+        }
+        // Check if any of the required products are in cart
+        const hasRequiredProduct = cartData.items.some(item => {
+          return freeProductConfig.requiredProducts.includes(item.product_id.toString());
+        });
+        console.log(`Required products in cart: ${hasRequiredProduct}`);
+        return hasRequiredProduct;
+
+      default:
+        console.log('Unknown condition type:', freeProductConfig.conditionType);
+        return false;
+    }
+  }
+
+  // Add free product to cart
+  async function addFreeProductToCart() {
+    try {
+      // Determine which variant to add
+      let variantId = freeProductConfig.variantId ? parseInt(freeProductConfig.variantId) : null;
+
+      // If no variant ID available, try to fetch product data using handle
+      if (!variantId && freeProductConfig.productHandle) {
+        console.log('Fetching product data for:', freeProductConfig.productHandle);
+        const productResponse = await fetch(`/products/${freeProductConfig.productHandle}.js`);
+        if (!productResponse.ok) {
+          console.error('Failed to fetch product data, status:', productResponse.status);
+          throw new Error('Failed to fetch product data');
+        }
+        const productData = await productResponse.json();
+        // Get first available variant
+        const availableVariant = productData.variants.find(v => v.available);
+        if (availableVariant) {
+          variantId = availableVariant.id;
+        } else {
+          console.warn('No available variant found for free product');
+          return null;
+        }
+      }
+
+      if (!variantId) {
+        console.warn('No variant ID available for free product. Please check theme settings.');
+        return null;
+      }
+
+      // Add the free product with price 0 (Note: actual price will be set by Shopify discount)
+      const formData = new FormData();
+      formData.append('id', variantId);
+      formData.append('quantity', 1);
+      formData.append('properties[_free_gift]', 'true'); // Mark as free gift for tracking
+
+      const response = await fetch('/cart/add.js', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!response.ok) {
+        const error = await response.json();
+        throw new Error(error.description || 'Failed to add free product');
+      }
+
+      // Get updated cart
+      const cartResponse = await fetch('/cart.js');
+      if (!cartResponse.ok) {
+        throw new Error('Failed to fetch updated cart');
+      }
+      const cartData = await cartResponse.json();
+
+      // Update cart display
+      updateCartDisplay(cartData);
+      updateCartCount(cartData.item_count);
+
+      // Show notification if enabled
+      if (freeProductConfig.showNotification) {
+        showFreeProductNotification(freeProductConfig.notificationMessage);
+      }
+
+      return cartData;
+    } catch (error) {
+      console.error('Error adding free product:', error);
+      return null;
+    }
+  }
+
+  // Show free product notification
+  function showFreeProductNotification(message) {
+    const notification = document.getElementById('cart-free-product-notification');
+    const notificationText = notification.querySelector('.cart-free-product-notification__text');
+    
+    if (notification && notificationText) {
+      notificationText.textContent = message;
+      notification.style.display = 'block';
+      
+      // Hide notification after 5 seconds
+      setTimeout(() => {
+        notification.style.display = 'none';
+      }, 5000);
+    }
+  }
+
+  // Check cart eligibility and automatically add free product if conditions are met
+  let isAddingFreeProduct = false; // Prevent infinite loops
+  
+  async function checkAndAddFreeProduct(cartData) {
+    // Prevent multiple simultaneous free product additions
+    if (isAddingFreeProduct) {
+      return;
+    }
+
+    // Check if eligible
+    const isEligible = checkFreeProductEligibility(cartData);
+    
+    if (isEligible) {
+      isAddingFreeProduct = true;
+      
+      try {
+        // Add the free product
+        const updatedCart = await addFreeProductToCart();
+        
+        if (updatedCart) {
+          console.log('Free product automatically added to cart');
+        }
+      } catch (error) {
+        console.error('Error auto-adding free product:', error);
+      } finally {
+        isAddingFreeProduct = false;
+      }
+    }
+  }
+
+  // Check if cart no longer qualifies and remove free product if necessary
+  let isRemovingFreeProduct = false; // Prevent infinite loops
+  
+  async function checkAndRemoveFreeProduct(cartData) {
+    if (!freeProductConfig.enabled || !freeProductConfig.productId || isRemovingFreeProduct) {
+      return;
+    }
+
+    // Check if free product is in cart
+    const freeProductItem = cartData.items.find(item => {
+      return item.product_id === freeProductConfig.productId || 
+             (freeProductConfig.variantId && item.variant_id === parseInt(freeProductConfig.variantId));
+    });
+
+    if (!freeProductItem) {
+      return; // Free product not in cart, nothing to do
+    }
+
+    // Check if cart still meets the conditions (excluding the free product itself)
+    const cartWithoutFreeProduct = {
+      ...cartData,
+      items: cartData.items.filter(item => item.id !== freeProductItem.id),
+      item_count: cartData.item_count - freeProductItem.quantity,
+      total_price: cartData.total_price - freeProductItem.final_line_price
+    };
+
+    // Check eligibility without the free product
+    let stillEligible = false;
+    
+    switch (freeProductConfig.conditionType) {
+      case 'minimum_amount':
+        const subtotalInDollars = cartWithoutFreeProduct.total_price / 100;
+        stillEligible = subtotalInDollars >= freeProductConfig.minimumAmount;
+        break;
+
+      case 'minimum_quantity':
+        stillEligible = cartWithoutFreeProduct.item_count >= freeProductConfig.minimumQuantity;
+        break;
+
+      case 'specific_products':
+        if (freeProductConfig.requiredProducts && freeProductConfig.requiredProducts.length > 0) {
+          stillEligible = cartWithoutFreeProduct.items.some(item => {
+            return freeProductConfig.requiredProducts.includes(item.product_id.toString());
+          });
+        }
+        break;
+    }
+
+    // If no longer eligible, remove the free product
+    if (!stillEligible) {
+      isRemovingFreeProduct = true;
+      
+      try {
+        const formData = new FormData();
+        formData.append('updates[' + freeProductItem.variant_id + ']', 0);
+
+        const response = await fetch('/cart/update.js', {
+          method: 'POST',
+          body: formData
+        });
+
+        if (response.ok) {
+          const updatedCart = await response.json();
+          updateCartDisplay(updatedCart);
+          updateCartCount(updatedCart.item_count);
+          console.log('Free product removed (no longer eligible)');
+        }
+      } catch (error) {
+        console.error('Error removing free product:', error);
+      } finally {
+        isRemovingFreeProduct = false;
+      }
+    }
+  }
+
+  // Note: Free products are now added automatically when cart conditions are met,
+  // so checkout form can proceed normally without any interception
+</script>
+
+
+    
+    
+    
+    <script>
+
+      
+      // Dynamically set header height for body padding
+      function updateHeaderHeight() {
+        const header = document.querySelector('header');
+        if (header) {
+          const headerHeight = header.offsetHeight;
+          document.documentElement.style.setProperty('--header-height', headerHeight + 'px');
+        }
+      }
+      
+      
+      // Update on load and resize
+      document.addEventListener('DOMContentLoaded', function() {
+        updateHeaderHeight();
+      });
+      
+      window.addEventListener('resize', updateHeaderHeight);
+      window.addEventListener('orientationchange', updateHeaderHeight);
+    </script>
+  <script src="https://cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
+</body>
+</html>

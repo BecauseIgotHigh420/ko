@@ -1,0 +1,1432 @@
+[
+  {
+    "host": "crumbs.robinhood.com",
+    "url": "https://crumbs.robinhood.com/",
+    "status": "200",
+    "size": 69,
+    "final": "https://crumbs.robinhood.com/",
+    "ctype": "text/plain; charset=utf-8",
+    "err": "",
+    "snippet": "\"I've left a trail, like last time!' Hansel whispered to"
+  },
+  {
+    "host": "affiliates.robinhood.com",
+    "url": "https://affiliates.robinhood.com/",
+    "status": "200",
+    "size": 78334,
+    "final": "https://affiliates.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "ai-realtime.robinhood.com",
+    "url": "https://ai-realtime.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://ai-realtime.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "artifactory.dev.robinhood.com",
+    "url": "https://artifactory.dev.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://artifactory.dev.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "artifactory.robinhood.com",
+    "url": "https://artifactory.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://artifactory.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "banking-agent.robinhood.com",
+    "url": "https://banking-agent.robinhood.com/",
+    "status": "404",
+    "size": 0,
+    "final": "https://banking-agent.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "blog-test.robinhood.com",
+    "url": "https://blog-test.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://blog-test.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "blog.robinhood.com",
+    "url": "https://blog.robinhood.com/",
+    "status": "200",
+    "size": 315029,
+    "final": "https://robinhood.com/us/en/newsroom/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "cami.robinhood.com",
+    "url": "https://cami.robinhood.com/",
+    "status": "403",
+    "size": 235,
+    "final": "https://cami.robinhood.com/",
+    "ctype": "text/html; charset=UTF-8",
+    "err": "",
+    "snippet": "<html><head>"
+  },
+  {
+    "host": "cami.test.robinhood.com",
+    "url": "https://cami.test.robinhood.com/",
+    "status": "403",
+    "size": 235,
+    "final": "https://cami.test.robinhood.com/",
+    "ctype": "text/html; charset=UTF-8",
+    "err": "",
+    "snippet": "<html><head>"
+  },
+  {
+    "host": "careers.robinhood.com",
+    "url": "https://careers.robinhood.com/",
+    "status": "200",
+    "size": 178188,
+    "final": "https://careers.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "click.recruiting.robinhood.com",
+    "url": "https://click.recruiting.robinhood.com/",
+    "status": "404",
+    "size": 548,
+    "final": "https://click.recruiting.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<html>"
+  },
+  {
+    "host": "client.prd.harmonia.robinhood.com",
+    "url": "https://client.prd.harmonia.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://client.prd.harmonia.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "client.uat.harmonia.robinhood.com",
+    "url": "https://client.uat.harmonia.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://client.uat.harmonia.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "compute.robinhood.com",
+    "url": "https://compute.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://compute.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "content.research.robinhood.com",
+    "url": "https://content.research.robinhood.com/",
+    "status": "404",
+    "size": 25022,
+    "final": "https://content.research.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "corp.robinhood.com",
+    "url": "https://corp.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://corp.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "custodian-vault.moneta-doyensec.robinhood.com",
+    "url": "https://custodian-vault.moneta-doyensec.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://custodian-vault.moneta-doyensec.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "custodian-vault.moneta-include.robinhood.com",
+    "url": "https://custodian-vault.moneta-include.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://custodian-vault.moneta-include.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "custodian-vault.moneta-staging.robinhood.com",
+    "url": "https://custodian-vault.moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://custodian-vault.moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "custodian-vault.moneta.robinhood.com",
+    "url": "https://custodian-vault.moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://custodian-vault.moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "devicetrusttest.robinhood.com",
+    "url": "https://devicetrusttest.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://devicetrusttest.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "devx-artifactory.dev.robinhood.com",
+    "url": "https://devx-artifactory.dev.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://devx-artifactory.dev.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "devx.robinhood.com",
+    "url": "https://devx.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://devx.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "dropcopy.robinhood.com",
+    "url": "https://dropcopy.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://dropcopy.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "dtccmqprod.robinhood.com",
+    "url": "https://dtccmqprod.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://dtccmqprod.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "dtccmquat.robinhood.com",
+    "url": "https://dtccmquat.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://dtccmquat.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "duo.robinhood.com",
+    "url": "https://duo.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://duo.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "earlytalent.robinhood.com",
+    "url": "https://earlytalent.robinhood.com/",
+    "status": "200",
+    "size": 170451,
+    "final": "https://robinhood.com/us/en/careers/early-talent/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "email.research.robinhood.com",
+    "url": "https://email.research.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://email.research.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "emails-unsubscribe.collections.robinhood.com",
+    "url": "https://emails-unsubscribe.collections.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://emails-unsubscribe.collections.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "esg.robinhood.com",
+    "url": "https://esg.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://esg.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "events.robinhood.com",
+    "url": "https://events.robinhood.com/",
+    "status": "200",
+    "size": 292163,
+    "final": "https://robinhood.com/us/en/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "explorer.mainnet.chain.robinhood.com",
+    "url": "https://explorer.mainnet.chain.robinhood.com/",
+    "status": "200",
+    "size": 87129,
+    "final": "https://robinhoodchain.blockscout.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\" data-next-head=\"\"/><script id=\"usercentrics-cmp\" src=\"https://web.cmp.usercentrics.eu/ui/loader.js\" data-ruleset-id=\"M6Jkl5BTgFMHMJ\" asyn"
+  },
+  {
+    "host": "explorer.testnet.chain.robinhood.com",
+    "url": "https://explorer.testnet.chain.robinhood.com/",
+    "status": "200",
+    "size": 88717,
+    "final": "https://explorer.testnet.chain.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\" data-next-head=\"\"/><title data-next-head=\"\">Robinhood Chain Testnet blockchain explorer - View Robinhood Chain Testnet stats | Blockscout"
+  },
+  {
+    "host": "faucet.testnet.chain.robinhood.com",
+    "url": "https://faucet.testnet.chain.robinhood.com/",
+    "status": "403",
+    "size": 59,
+    "final": "https://faucet.testnet.chain.robinhood.com/",
+    "ctype": "text/plain; charset=utf-8",
+    "err": "",
+    "snippet": "Forbidden"
+  },
+  {
+    "host": "feed.mainnet.chain.robinhood.com",
+    "url": "https://feed.mainnet.chain.robinhood.com/",
+    "status": "400",
+    "size": 37,
+    "final": "https://feed.mainnet.chain.robinhood.com/",
+    "ctype": "text/plain; charset=utf-8",
+    "err": "",
+    "snippet": "handshake error: bad \"Upgrade\" header"
+  },
+  {
+    "host": "forensics.robinhood.com",
+    "url": "https://forensics.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://forensics.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "fp.robinhood.com",
+    "url": "https://fp.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://fp.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "gk-tlab.robinhood.com",
+    "url": "https://gk-tlab.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://gk-tlab.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "go.robinhood.com",
+    "url": "https://go.robinhood.com/",
+    "status": "200",
+    "size": 292163,
+    "final": "https://robinhood.com/us/en/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "golden-eagle-latest.robinhood.com",
+    "url": "https://golden-eagle-latest.robinhood.com/",
+    "status": "403",
+    "size": 919,
+    "final": "https://golden-eagle-latest.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">"
+  },
+  {
+    "host": "golden-eagle-qa.robinhood.com",
+    "url": "https://golden-eagle-qa.robinhood.com/",
+    "status": "403",
+    "size": 919,
+    "final": "https://golden-eagle-qa.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">"
+  },
+  {
+    "host": "golden-eagle.robinhood.com",
+    "url": "https://golden-eagle.robinhood.com/",
+    "status": "403",
+    "size": 919,
+    "final": "https://golden-eagle.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">"
+  },
+  {
+    "host": "grc-portal.robinhood.com",
+    "url": "https://grc-portal.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://grc-portal.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "harbor.robinhood.com",
+    "url": "https://harbor.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://harbor.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "harmonia.robinhood.com",
+    "url": "https://harmonia.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://harmonia.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "harmonia.uat.robinhood.com",
+    "url": "https://harmonia.uat.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://harmonia.uat.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "hermes-admin.moneta-staging.robinhood.com",
+    "url": "https://hermes-admin.moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://hermes-admin.moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "hermes-admin.moneta.robinhood.com",
+    "url": "https://hermes-admin.moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://hermes-admin.moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "hermes.moneta-staging.robinhood.com",
+    "url": "https://hermes.moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://hermes.moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "hermes.moneta.robinhood.com",
+    "url": "https://hermes.moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://hermes.moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "hightouch-1-trino.robinhood.com",
+    "url": "https://hightouch-1-trino.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://hightouch-1-trino.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "hightouch-2-trino.robinhood.com",
+    "url": "https://hightouch-2-trino.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://hightouch-2-trino.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "humio.robinhood.com",
+    "url": "https://humio.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://humio.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "instapage.robinhood.com",
+    "url": "https://instapage.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://instapage.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "investors.robinhood.com",
+    "url": "https://investors.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://investors.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "it.robinhood.com",
+    "url": "https://it.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://it.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "kafka-ui.robinhood.com",
+    "url": "https://kafka-ui.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://kafka-ui.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "kringle-cf.robinhood.com",
+    "url": "https://kringle-cf.robinhood.com/",
+    "status": "200",
+    "size": 34386,
+    "final": "https://rh-zt-prod.cloudflareaccess.com/cdn-cgi/access/login/kringle-cf.robinhood.com?kid=015146986ed3174082c94138bc1970143f38cac770d4b8512925035beb4382d2&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjMzODBiZGNkOTQ5YTI4MGE4Zjk5ZjZmZGRkNzFmY2NjMjNkNmY0ZTdhZjQ0ODFhYjUyMjhmYWE5ODE2YzNjMzEifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjAxNTE0Njk4NmVkMzE3NDA4MmM5NDEzOGJjMTk3MDE0M2YzOGNhYzc3MGQ0Yjg1MTI5MjUwMzViZWI0MzgyZDIiLCJob3N0bmFtZSI6ImtyaW5nbGUtY2Yucm9iaW5ob29kLmNvbSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzgzODAxMDczLCJuYmYiOjE3ODM4MDA3NzMsImlhdCI6MTc4MzgwMDc3MywiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjEwZTE1MDY0NzlkNjI0NmQ4MzdlNTJlZDUzNTcwM2ZmZWIxMzI4MjIxMjFhMzdmM2ZkYTVjMjg0ZDkyMTQ5N2QifQ.VLcn0MF2ryMZ6c15Bka68b3YxwvCeQ14_UG4Hcalod_y7gmQzhyDbvn8b4Z3LnZk_TriaPRIJ8bbtAkLaQ3K_75ph3giDCLiC1RX5dOeyOBlwPdvwhXwBQeZTZDQ1uLSDHPeRVYNw3E51GPpyw8IXNa78B-1OuwOa9MS5FR0CQdZFc1FdHmT3chkekSh_W1KA4hy7o2F8ej8cxdvgz4Io4x6Q0_C4JrfEVE7RHsGCq3pw6Bt6C3nEC8bMz-imHZF6w_MoDGcn2elyz1j2kT0Po_SbAHsA4kUDFtdDLQFatw0rrf8EdSq3PPTfR2EuDigfh24J-q6yvUoOtupmaLoTQ&redirect_url=%2F",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "mainnet.chain.robinhood.com",
+    "url": "https://mainnet.chain.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://mainnet.chain.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "metrics.robinhood.com",
+    "url": "https://metrics.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://metrics.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "minerva-staging.robinhood.com",
+    "url": "https://minerva-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://minerva-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "moneta-doyensec.robinhood.com",
+    "url": "https://moneta-doyensec.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://moneta-doyensec.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "moneta-include.robinhood.com",
+    "url": "https://moneta-include.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://moneta-include.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "moneta-staging.robinhood.com",
+    "url": "https://moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "moneta.robinhood.com",
+    "url": "https://moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "newsroom-test.aboutrobinhood.com",
+    "url": "https://newsroom-test.aboutrobinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://newsroom-test.aboutrobinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "newsroom.aboutrobinhood.com",
+    "url": "https://newsroom.aboutrobinhood.com/",
+    "status": "200",
+    "size": 315029,
+    "final": "https://robinhood.com/us/en/newsroom/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "newsroom.robinhood.com",
+    "url": "https://newsroom.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://newsroom.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "nummus.robinhood.com",
+    "url": "https://nummus.robinhood.com/",
+    "status": "200",
+    "size": 2,
+    "final": "https://nummus.robinhood.com/",
+    "ctype": "application/json",
+    "err": "",
+    "snippet": "{}"
+  },
+  {
+    "host": "oak-cf-test.robinhood.com",
+    "url": "https://oak-cf-test.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://oak-cf-test.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "oak.robinhood.com",
+    "url": "https://oak.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://oak.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "partners.robinhood.com",
+    "url": "https://partners.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://partners.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "partnerships.robinhood.com",
+    "url": "https://partnerships.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://partnerships.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "phabricator.robinhood.com",
+    "url": "https://phabricator.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://phabricator.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "policy.aboutrobinhood.com",
+    "url": "https://policy.aboutrobinhood.com/",
+    "status": "200",
+    "size": 772878,
+    "final": "https://robinhood.com/us/en/policy/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "press.robinhood.com",
+    "url": "https://press.robinhood.com/",
+    "status": "200",
+    "size": 61392,
+    "final": "https://press.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "prodsec.robinhood.com",
+    "url": "https://prodsec.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://prodsec.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "promlens.robinhood.com",
+    "url": "https://promlens.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://promlens.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "quorum-ui.robinhood.com",
+    "url": "https://quorum-ui.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://quorum-ui.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "quorum.robinhood.com",
+    "url": "https://quorum.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://quorum.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "reliability-hub.robinhood.com",
+    "url": "https://reliability-hub.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://reliability-hub.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "roadshow.robinhood.com",
+    "url": "https://roadshow.robinhood.com/",
+    "status": "200",
+    "size": 16891,
+    "final": "https://roadshow.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "robinhood.com",
+    "url": "https://robinhood.com/",
+    "status": "200",
+    "size": 292477,
+    "final": "https://robinhood.com/us/en/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "rpc.mainnet.chain.robinhood.com",
+    "url": "https://rpc.mainnet.chain.robinhood.com/",
+    "status": "400",
+    "size": 64,
+    "final": "https://rpc.mainnet.chain.robinhood.com/",
+    "ctype": "text/plain; charset=utf-8",
+    "err": "",
+    "snippet": "cannot parse JSON: cannot parse empty string; unparsed tail: \"\""
+  },
+  {
+    "host": "rpc.testnet.chain.robinhood.com",
+    "url": "https://rpc.testnet.chain.robinhood.com/",
+    "status": "400",
+    "size": 64,
+    "final": "https://rpc.testnet.chain.robinhood.com/",
+    "ctype": "text/plain; charset=utf-8",
+    "err": "",
+    "snippet": "cannot parse JSON: cannot parse empty string; unparsed tail: \"\""
+  },
+  {
+    "host": "rptuatjpmds.robinhood.com",
+    "url": "https://rptuatjpmds.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rptuatjpmds.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpprdjpmds.robinhood.com",
+    "url": "https://rtpprdjpmds.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpprdjpmds.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpprdjpmtc.robinhood.com",
+    "url": "https://rtpprdjpmtc.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpprdjpmtc.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpprdjpmts.robinhood.com",
+    "url": "https://rtpprdjpmts.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpprdjpmts.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpprodjpmds.robinhood.com",
+    "url": "https://rtpprodjpmds.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpprodjpmds.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpprodjpmtc.robinhood.com",
+    "url": "https://rtpprodjpmtc.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpprodjpmtc.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpuatjpmds.robinhood.com",
+    "url": "https://rtpuatjpmds.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpuatjpmds.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpuatjpmtc.robinhood.com",
+    "url": "https://rtpuatjpmtc.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpuatjpmtc.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "rtpuatjpmts.robinhood.com",
+    "url": "https://rtpuatjpmts.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://rtpuatjpmts.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "security.robinhood.com",
+    "url": "https://security.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://security.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "server.prd.harmonia.robinhood.com",
+    "url": "https://server.prd.harmonia.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://server.prd.harmonia.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "server.uat.harmonia.robinhood.com",
+    "url": "https://server.uat.harmonia.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://server.uat.harmonia.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "sevtool-api.corp.robinhood.com",
+    "url": "https://sevtool-api.corp.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://sevtool-api.corp.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "sevtool.corp.robinhood.com",
+    "url": "https://sevtool.corp.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://sevtool.corp.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "share.robinhood.com",
+    "url": "https://share.robinhood.com/",
+    "status": "200",
+    "size": 8146,
+    "final": "https://robinhood.com/signup",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "shop.robinhood.com",
+    "url": "https://shop.robinhood.com/",
+    "status": "200",
+    "size": 153946,
+    "final": "https://shop.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!doctype html>"
+  },
+  {
+    "host": "skills.robinhood.com",
+    "url": "https://skills.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://skills.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "snapshots.testnet.chain.robinhood.com",
+    "url": "https://snapshots.testnet.chain.robinhood.com/",
+    "status": "530",
+    "size": 17,
+    "final": "https://snapshots.testnet.chain.robinhood.com/",
+    "ctype": "text/plain; charset=UTF-8",
+    "err": "",
+    "snippet": "error code: 1016"
+  },
+  {
+    "host": "startinvesting.robinhood.com",
+    "url": "https://startinvesting.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://startinvesting.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "status.robinhood.com",
+    "url": "https://status.robinhood.com/",
+    "status": "200",
+    "size": 45317,
+    "final": "https://status.robinhood.com/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "superset-staging.corp.robinhood.com",
+    "url": "https://superset-staging.corp.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://superset-staging.corp.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "superset-staging.robinhood.com",
+    "url": "https://superset-staging.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://superset-staging.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "superset.robinhood.com",
+    "url": "https://superset.robinhood.com/",
+    "status": "403",
+    "size": 2045,
+    "final": "https://superset.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE html>"
+  },
+  {
+    "host": "support.robinhood.com",
+    "url": "https://support.robinhood.com/",
+    "status": "200",
+    "size": 246131,
+    "final": "https://robinhood.com/us/en/support/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><meta charSet=\"utf-8\"/><meta content=\"en_US\" property=\"og:locale\"/><title>Robinhood Support</title><meta content=\"Robinhood Help Center | Get answers\" name=\"description\"/><meta content=\"Robinhood Support\" property=\"og:title\"/><meta content=\"Robinhood Help Cent"
+  },
+  {
+    "host": "sustainability.robinhood.com",
+    "url": "https://sustainability.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://sustainability.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "tableau.robinhood.com",
+    "url": "https://tableau.robinhood.com/",
+    "status": "403",
+    "size": 919,
+    "final": "https://tableau.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">"
+  },
+  {
+    "host": "tbx.robinhood.com",
+    "url": "https://tbx.robinhood.com/",
+    "status": "403",
+    "size": 134,
+    "final": "https://tbx.robinhood.com/",
+    "ctype": "text/html; charset=UTF-8",
+    "err": "",
+    "snippet": "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+  },
+  {
+    "host": "testnet.chain.robinhood.com",
+    "url": "https://testnet.chain.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://testnet.chain.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "thankyou.robinhood.com",
+    "url": "https://thankyou.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://thankyou.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "travel-rule-dev.robinhood.com",
+    "url": "https://travel-rule-dev.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://travel-rule-dev.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "travel-rule.robinhood.com",
+    "url": "https://travel-rule.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://travel-rule.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "underthehoodpod.robinhood.com",
+    "url": "https://underthehoodpod.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://underthehoodpod.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "unifi.robinhood.com",
+    "url": "https://unifi.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://unifi.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "url6827.recruiting.robinhood.com",
+    "url": "https://url6827.recruiting.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://url6827.recruiting.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.dev.robinhood.com",
+    "url": "https://vault.dev.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.dev.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.it.robinhood.com",
+    "url": "https://vault.it.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.it.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.moneta-doyensec.robinhood.com",
+    "url": "https://vault.moneta-doyensec.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.moneta-doyensec.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.moneta-include.robinhood.com",
+    "url": "https://vault.moneta-include.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.moneta-include.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.moneta-staging.robinhood.com",
+    "url": "https://vault.moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.moneta.robinhood.com",
+    "url": "https://vault.moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.robinhood.com",
+    "url": "https://vault.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.security.robinhood.com",
+    "url": "https://vault.security.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.security.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vault.staging.robinhood.com",
+    "url": "https://vault.staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vault.staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vgs-agent.robinhood.com",
+    "url": "https://vgs-agent.robinhood.com/",
+    "status": "404",
+    "size": 0,
+    "final": "https://vgs-agent.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vgs-api.robinhood.com",
+    "url": "https://vgs-api.robinhood.com/",
+    "status": "200",
+    "size": 0,
+    "final": "https://vgs-api.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "vpn-staging.robinhood.com",
+    "url": "https://vpn-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://vpn-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "warm-custodian-vault.moneta-doyensec.robinhood.com",
+    "url": "https://warm-custodian-vault.moneta-doyensec.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://warm-custodian-vault.moneta-doyensec.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "warm-custodian-vault.moneta-include.robinhood.com",
+    "url": "https://warm-custodian-vault.moneta-include.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://warm-custodian-vault.moneta-include.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "warm-custodian-vault.moneta-staging.robinhood.com",
+    "url": "https://warm-custodian-vault.moneta-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://warm-custodian-vault.moneta-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "warm-custodian-vault.moneta.robinhood.com",
+    "url": "https://warm-custodian-vault.moneta.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://warm-custodian-vault.moneta.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "weareallinvestors.robinhood.com",
+    "url": "https://weareallinvestors.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://weareallinvestors.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "web-staging.robinhood.com",
+    "url": "https://web-staging.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://web-staging.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "web2-internal-cf.robinhood.com",
+    "url": "https://web2-internal-cf.robinhood.com/",
+    "status": "403",
+    "size": 919,
+    "final": "https://web2-internal-cf.robinhood.com/",
+    "ctype": "text/html",
+    "err": "",
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">"
+  },
+  {
+    "host": "web2.robinhood.com",
+    "url": "https://web2.robinhood.com/",
+    "status": "200",
+    "size": 292477,
+    "final": "https://robinhood.com/us/en/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  },
+  {
+    "host": "www.api.robinhood.com",
+    "url": "https://www.api.robinhood.com/",
+    "status": "000",
+    "size": 0,
+    "final": "https://www.api.robinhood.com/",
+    "ctype": "",
+    "err": "",
+    "snippet": ""
+  },
+  {
+    "host": "www.robinhood.com",
+    "url": "https://www.robinhood.com/",
+    "status": "200",
+    "size": 292477,
+    "final": "https://robinhood.com/us/en/",
+    "ctype": "text/html; charset=utf-8",
+    "err": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\"><head><meta content=\"740\" property=\"og:image:height\"/><meta content=\"image/png\" property=\"og:image:type\"/><meta content=\"1300\" property=\"og:image:width\"/><meta content=\"en_US\" property=\"og:locale\"/><meta content=\"Robinhood\" property=\"og:site_name\"/><meta content=\"websi"
+  }
+]

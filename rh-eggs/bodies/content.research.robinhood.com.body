@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased">
+  <head>
+  <title>
+    Great Question
+  </title>
+  <!-- <link rel="canonical" href="https://www.greatquestion.co/"> -->
+
+  <meta name="robots" content="index,follow">
+  <meta property="og:site_name" content='Great Question'>
+
+
+  <script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+    window.RAILS_ENV = 'production'
+  </script>
+
+      <meta name="description" content="The #1 platform to help you automate your UX research operations - from recruitment, to scheduling and incentives. BYO customers, or leverage our panel" />
+      <meta property="og:description" content="The #1 platform to help you automate your UX research operations.">
+      <meta property="og:title" content="Great Question - User Research Automated">
+
+      <meta property="og:image" content="https://content.research.robinhood.com/assets/share_img-c6eb849e973d9bacd1480fbc0a3215e35b7cc0f61451611cef2bcdc3e6d66fa4.png">
+      <meta property="og:url" content="https://greatquestion.co/">
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="0tFFseIU1QPM4WZz0zxb3IE8Ci5d9JZ6fbm1jZqkfjqj9Xua2K54MGXCV9KxqTxt9Yq2UXBj-66-rugtB6IMBg" />
+  <meta name="csp-nonce" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-174780234-1"></script>
+    <script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);} 
+      gtag('js', new Date());
+      // window.GA_TRACKING_ID = "UA-174780234-1":
+      // document.addEventListener("DOMContentLoaded", function(event) {
+      if(typeof(gtag) == "function") {
+        gtag('config', 'UA-174780234-1', {
+          'custom_map': {
+            'dimension1': 'logged_in',
+            'dimension2': 'account_type'
+          },
+          'logged_in': false,
+          'account_type': 'guest',
+          'anonymize_ip': true
+        });
+        gtag("config", "UA-174780234-1", {
+          "page_title": document.title,
+          "page_path": window.location.pathname
+        });
+      }
+// });
+    </script>
+
+    <!-- Google Tag Manager -->
+<script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M3XBGD2');</script>
+<!-- End Google Tag Manager -->
+
+      <meta id='loom-sdk-api-key' name='loom-sdk-api-key' content="edbde336-686a-4781-a9f1-60e64b3bdb2a">
+    <meta id='ai-api-host' name='ai-api-host' content="https://greatquestion.co">
+    <meta id='sentry-token' name='sentry-token' content="https://65ac010ea272440f87e5b1896e363400@o430005.ingest.sentry.io/5624009">
+  <meta id="datadog-rum-context" name="datadog-rum-context" content="{&quot;record_session&quot;:false}">
+  <meta name='stripe-key' content="pk_live_51H6PNTGYKwbkfl8wdEE2jDonccY0OOpaajRdOAZEozHsVAw9daJwaLMvZzRrRBKOztiqPIgRInyPEoCbgn6DyYBG00rsb2Ta0P">
+  <meta name='show_dev_error_page' content="false">
+  <script src="https://d9rsev1cwpgri.cloudfront.net/application-63340e16.js" type="text/javascript" integrity="sha384-v3H1fdfn583NGSVGomNmPm0hrHlNuwzfc0Y+m3MNuZFV6a3yl/oZB9JXjSwAQGfd" crossorigin="anonymous"></script><script src="https://d9rsev1cwpgri.cloudfront.net/runtime-abd2d4de.js" type="text/javascript" integrity="sha384-LYi51NlKDiv5RZui3zh6Hz6mIuoP5VNLyG4mtZtw8/7EA/1m4beCpsGzAKa2ylVp" crossorigin="anonymous"></script><script src="https://d9rsev1cwpgri.cloudfront.net/application-vendor-cf641426.js" type="text/javascript" integrity="sha384-bnk8Rri2G3gTfyPkbQu+SxKC95wVzDD3DbsXemdKOdWCJa6Pzkh8RoGRoJbVGiA7" crossorigin="anonymous"></script>
+  <link href="https://d9rsev1cwpgri.cloudfront.net/application-aaab2ba0.css" rel="stylesheet" /><link href="https://d9rsev1cwpgri.cloudfront.net/application-vendor-81544f4d.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#3733F9">
+
+<meta name="msapplication-TileColor" content="#3733F9">
+<meta name="theme-color" content="#ffffff">
+
+
+  <script src="https://js.stripe.com/v3/"></script>
+    <meta name="jam:team" content="4407c7a7-ca74-46b6-9192-0e4b32594bf0">
+<script type="module" src="https://js.jam.dev/recorder.js"></script>
+<script type="module" src="https://js.jam.dev/capture.js"></script>
+
+      <script type="text/javascript" nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+    !function(){var analytics=window.analytics=window.analytics||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware"];analytics.factory=function(e){return function(){var t=Array.prototype.slice.call(arguments);t.unshift(e);analytics.push(t);return analytics}};for(var e=0;e<analytics.methods.length;e++){var key=analytics.methods[e];analytics[key]=analytics.factory(key)}analytics.load=function(key,e){var t=document.createElement("script");t.type="text/javascript";t.async=!0;t.src="https://cdn.segment.com/analytics.js/v1/" + key + "/analytics.min.js";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(t,n);analytics._loadOptions=e};
+      analytics._writeKey="R2R97XA0QyxvoKk234Rr0XkHIcZBLFCl";
+      analytics.SNIPPET_VERSION="4.13.2";
+      analytics.load("R2R97XA0QyxvoKk234Rr0XkHIcZBLFCl", {});
+      analytics.page();
+    }}();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@200;300;400;600;700;900&display=swap" rel="stylesheet" />
+  <script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+    if (localStorage.getItem('auth_popup_opened') === 'true') {
+      localStorage.removeItem('auth_popup_opened');
+      window.close();
+    }
+  </script>
+  
+</head>
+
+  <body class="font-sans antialiased bg-gray-100">
+    <script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+  const script = document.createElement('script');
+  script.src = 'https://maps.googleapis.com/maps/api/js?key=AIzaSyBXJ1nQx2ijeHTz6-uemJk_6X7K2K3I3AU&libraries=places&loading=async';
+  script.async = true;
+  script.defer = true;
+  document.head.appendChild(script);
+
+  script.onload = function() {
+    window.googleMapsLoaded = true;
+    if (window.dispatchEvent) {
+      window.dispatchEvent(new Event('googleMapsLoaded'));
+    }
+  };
+</script>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3XBGD2"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+<script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+  if (window.analytics) {
+    window.analytics.page();
+  }
+</script>
+
+    <div class="flex items-center justify-center w-full h-screen p-4">
+    <div class="w-full max-w-xl">
+      <div class="flex justify-center mb-10">
+        <svg width="142" height="169" viewBox="0 0 142 169" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clip-path="url(#clip0_423_725)">
+        <path d="M35.638 47.5091C44.3348 47.5091 51.385 40.4945 51.385 31.8417C51.385 23.1888 44.3348 16.1743 35.638 16.1743C26.9411 16.1743 19.8909 23.1888 19.8909 31.8417C19.8909 40.4945 26.9411 47.5091 35.638 47.5091Z" fill="#374151"/>
+        <path d="M125.977 52.7315C134.673 52.7315 141.724 45.717 141.724 37.0642C141.724 28.4113 134.673 21.3968 125.977 21.3968C117.28 21.3968 110.229 28.4113 110.229 37.0642C110.229 45.717 117.28 52.7315 125.977 52.7315Z" fill="#374151"/>
+        <path d="M126.253 20.847C123.228 20.8471 120.268 21.7139 117.725 23.3438C115.182 24.9737 113.165 27.2978 111.915 30.0381C114.611 27.649 118.05 26.2542 121.656 26.0873C125.262 25.9204 128.817 26.9915 131.724 29.1213C134.631 31.251 136.714 34.31 137.624 37.7858C138.534 41.2615 138.216 44.9429 136.723 48.2132C139.108 46.1017 140.791 43.3189 141.549 40.2338C142.308 37.1488 142.106 33.9072 140.97 30.939C139.835 27.9708 137.819 25.4161 135.191 23.6138C132.562 21.8114 129.445 20.8465 126.253 20.847Z" fill="#5850EC"/>
+        <path d="M35.3618 15.6246C38.3865 15.6247 41.3472 16.4915 43.8899 18.1214C46.4325 19.7513 48.4495 22.0754 49.6997 24.8157C47.004 22.4266 43.565 21.0318 39.9588 20.8649C36.3527 20.698 32.7984 21.7691 29.8914 23.8989C26.9844 26.0286 24.9014 29.0876 23.9911 32.5633C23.0809 36.0391 23.3988 39.7205 24.8917 42.9908C22.5072 40.8793 20.8241 38.0965 20.0656 35.0114C19.3072 31.9264 19.5091 28.6848 20.6448 25.7166C21.7804 22.7484 23.796 20.1937 26.4244 18.3913C29.0528 16.589 32.1697 15.6241 35.3618 15.6246Z" fill="#5850EC"/>
+        <path d="M81.2218 109.904C81.2283 117.904 78.8494 125.727 74.3858 132.382C69.9223 139.038 63.575 144.226 56.1469 147.291C48.7188 150.355 40.5438 151.159 32.6566 149.6C24.7693 148.04 17.5242 144.188 11.838 138.531C6.15181 132.874 2.28016 125.665 0.712961 117.818C-0.854242 109.97 -0.0465609 101.837 3.03381 94.4464C6.11418 87.0559 11.3288 80.7406 18.0178 76.2997C24.7067 71.8588 32.5694 69.4919 40.6109 69.4984C45.9491 69.4804 51.2381 70.5133 56.1734 72.5375C61.1087 74.5617 65.5927 77.5372 69.3674 81.2928C73.1421 85.0483 76.1328 89.5097 78.1673 94.42C80.2017 99.3303 81.2398 104.593 81.2218 109.904Z" fill="#374151"/>
+        <path d="M81.2218 109.904C81.2294 115.688 79.9847 121.405 77.5723 126.668C70.6186 126.575 63.7678 124.984 57.492 122.003C51.2162 119.022 45.6646 114.722 41.2199 109.401C36.7752 104.079 33.543 97.8623 31.7462 91.1781C29.9494 84.4939 29.6306 77.5016 30.8118 70.683C36.7969 69.209 43.0407 69.1092 49.0704 70.391C55.1001 71.6729 60.7577 74.3028 65.6147 78.0818C70.4718 81.8607 74.401 86.6896 77.105 92.2028C79.8089 97.7161 81.2167 103.769 81.2218 109.904Z" fill="#5850EC"/>
+        <path d="M78.1828 120.623C104.731 120.623 126.253 99.2107 126.253 72.7967C126.253 46.3828 104.731 24.97 78.1828 24.97C51.6345 24.97 30.1128 46.3828 30.1128 72.7967C30.1128 99.2107 51.6345 120.623 78.1828 120.623Z" fill="#374151"/>
+        <path d="M89.8643 74.4327C92.354 71.107 96.0673 68.8989 100.191 68.2925C104.314 67.6861 108.51 68.7308 111.861 71.1977C113.722 68.7108 114.801 65.7302 114.959 62.6333C115.117 59.5364 114.348 56.4624 112.749 53.8005C111.15 51.1387 108.794 49.0088 105.977 47.6804C103.161 46.3521 100.012 45.8851 96.9287 46.3385C93.8455 46.792 90.9669 48.1455 88.6573 50.2277C86.3478 52.31 84.7112 55.0272 83.9547 58.0354C83.1983 61.0436 83.3561 64.2075 84.408 67.1265C85.46 70.0455 87.3589 72.5882 89.8643 74.4327Z" fill="white"/>
+        <path d="M53.1214 77.4562C55.611 74.1304 59.3244 71.9224 63.4476 71.316C67.5707 70.7096 71.7674 71.7543 75.1177 74.2212C76.9795 71.7343 78.0578 68.7537 78.216 65.6568C78.3742 62.5598 77.6051 59.4858 76.0063 56.824C74.4074 54.1622 72.0507 52.0323 69.2344 50.7039C66.4181 49.3756 63.269 48.9086 60.1858 49.362C57.1026 49.8155 54.224 51.169 51.9144 53.2512C49.6049 55.3334 47.9682 58.0507 47.2118 61.0589C46.4554 64.0671 46.6131 67.231 47.6651 70.15C48.7171 73.0689 50.616 75.6117 53.1214 77.4562Z" fill="white"/>
+        <path d="M63.5408 67.5743C66.7449 67.5743 69.3424 64.99 69.3424 61.8021C69.3424 58.6142 66.7449 56.0299 63.5408 56.0299C60.3367 56.0299 57.7393 58.6142 57.7393 61.8021C57.7393 64.99 60.3367 67.5743 63.5408 67.5743Z" fill="#374151"/>
+        <path d="M101.113 63.1765C104.317 63.1765 106.914 60.5922 106.914 57.4043C106.914 54.2164 104.317 51.6321 101.113 51.6321C97.9087 51.6321 95.3113 54.2164 95.3113 57.4043C95.3113 60.5922 97.9087 63.1765 101.113 63.1765Z" fill="#374151"/>
+        <path d="M81.7743 77.4695C83.4526 77.4695 84.8132 76.1159 84.8132 74.446C84.8132 72.7762 83.4526 71.4225 81.7743 71.4225C80.0959 71.4225 78.7354 72.7762 78.7354 74.446C78.7354 76.1159 80.0959 77.4695 81.7743 77.4695Z" fill="#EC4899"/>
+        <path d="M36.1906 160.031V146.736H31.7703V160.031C30.4777 160.486 29.3586 161.329 28.567 162.443C27.7754 163.556 27.3503 164.887 27.3501 166.251V166.251H40.6108V166.251C40.6106 164.887 40.1855 163.556 39.3939 162.443C38.6023 161.329 37.4832 160.486 36.1906 160.031Z" fill="#374151"/>
+        <path d="M52.4904 160.031V146.736H48.0701V160.031C46.7775 160.486 45.6584 161.329 44.8668 162.443C44.0752 163.556 43.6501 164.887 43.6499 166.251V166.251H56.9106V166.251C56.9105 164.887 56.4853 163.556 55.6937 162.443C54.9022 161.329 53.783 160.486 52.4904 160.031Z" fill="#374151"/>
+        <path d="M58.5302 29.5567C56.5273 26.3484 55.182 22.5797 55.5988 18.8257C56.0157 15.0718 58.4873 11.4088 62.126 10.333C65.7647 9.25719 70.2723 11.4859 70.958 15.2006C74.6025 8.93117 80.3675 4.15417 87.2241 1.72206C90.4043 0.607107 94.6306 0.354271 96.4695 3.16629C97.3796 4.55801 97.4769 6.45022 98.6961 7.58404C100.607 9.36147 103.672 8.10959 106.284 8.26151C109.956 8.47515 112.913 11.8854 113.376 15.5167C113.838 19.148 112.222 22.7973 109.836 25.5834C107.45 28.3695 104.346 30.4364 101.284 32.4663" fill="#374151"/>
+        <path d="M87.0587 85.5166C87.2566 85.3085 87.4608 85.1071 87.6742 84.9148C87.7686 84.8297 87.8645 84.7464 87.9619 84.6647C88.0227 84.6137 88.084 84.5635 88.146 84.5139C88.253 84.4281 88.2869 84.4072 88.1571 84.503C88.6267 84.1533 89.1215 83.8382 89.6373 83.5602C89.8748 83.4333 90.1164 83.3146 90.3622 83.204C90.4201 83.178 90.4783 83.153 90.5363 83.1273C90.2758 83.2427 90.4801 83.1511 90.547 83.1243C90.6945 83.0654 90.843 83.0094 90.9927 82.9562C91.5479 82.759 92.1162 82.6003 92.6934 82.481C92.9595 82.4259 93.227 82.3832 93.4953 82.3406C93.6759 82.3119 93.2679 82.3657 93.4499 82.347C93.5294 82.3388 93.6086 82.3283 93.6881 82.32C93.8471 82.3035 94.0064 82.2899 94.1659 82.2791C94.7404 82.24 95.3169 82.238 95.8916 82.273C96.1788 82.2904 96.4646 82.3194 96.7503 82.353C96.4622 82.3191 96.7922 82.3608 96.8935 82.3774C97.0509 82.4031 97.2077 82.4316 97.364 82.4631C97.9255 82.5757 98.4786 82.7264 99.0195 82.9141C99.1543 82.9609 99.2883 83.0102 99.4214 83.0618C99.4953 83.0905 99.5687 83.1203 99.6422 83.1498C99.6051 83.1349 99.4001 83.0428 99.6078 83.1366C99.8677 83.254 100.125 83.3748 100.377 83.5082C100.894 83.7858 101.39 84.1002 101.861 84.449C102.004 84.5537 101.7 84.3161 101.835 84.4306C101.896 84.4818 101.959 84.5302 102.021 84.5811C102.119 84.6627 102.215 84.746 102.31 84.8311C102.553 85.049 102.786 85.278 103.011 85.5149C103.215 85.7313 103.412 85.9546 103.602 86.1849C103.599 86.1817 103.815 86.4478 103.7 86.3043C103.604 86.1839 103.74 86.3569 103.762 86.3857C103.876 86.5381 103.987 86.6928 104.095 86.8499C104.446 87.3636 104.763 87.8993 105.044 88.4537C105.178 88.7161 105.304 88.9821 105.423 89.2517C105.449 89.3108 105.54 89.5292 105.442 89.2915C105.468 89.3559 105.495 89.4202 105.521 89.4848C105.586 89.6467 105.649 89.8095 105.709 89.9732C106.144 91.1754 106.478 92.4115 106.707 93.6688C106.767 93.9881 106.822 94.3083 106.872 94.6295C106.895 94.7727 106.916 94.9161 106.937 95.0596C106.936 95.0559 106.984 95.4096 106.959 95.219C106.937 95.0492 106.975 95.3472 106.979 95.379C107.063 96.0485 107.129 96.72 107.183 97.3925C107.288 98.7115 107.344 100.034 107.385 101.356C107.487 104.711 107.574 108.066 107.669 111.421L108.248 131.971L108.827 152.522L108.899 155.073C108.899 155.401 109.03 155.715 109.263 155.947C109.497 156.179 109.813 156.31 110.143 156.31C110.472 156.31 110.788 156.179 111.022 155.947C111.255 155.715 111.386 155.401 111.386 155.073L110.79 133.956L110.199 112.98L109.901 102.422C109.822 99.5948 109.707 96.7706 109.27 93.9718C108.465 88.8173 106.125 83.4587 101.122 81.1182C96.4502 78.9321 90.6682 79.4392 86.5749 82.6179C86.1217 82.9686 85.6958 83.3529 85.3006 83.7673C85.0675 83.9993 84.9365 84.3139 84.9365 84.642C84.9365 84.97 85.0675 85.2846 85.3006 85.5166C85.5338 85.7485 85.85 85.8789 86.1797 85.8789C86.5094 85.8789 86.8256 85.7485 87.0588 85.5166L87.0587 85.5166Z" fill="#5850EC"/>
+        <path d="M96.4165 124.472C96.0503 124.472 95.6992 124.617 95.4402 124.875C95.1813 125.132 95.0356 125.482 95.0352 125.846L97.7973 167.608C97.7957 167.789 97.8303 167.97 97.899 168.138C97.9677 168.307 98.0691 168.46 98.1975 168.589C98.3259 168.719 98.4787 168.822 98.6472 168.892C98.8156 168.963 98.9964 168.999 99.1791 169H121.833C122.199 169 122.55 168.855 122.809 168.597C123.068 168.339 123.214 167.99 123.214 167.626L125.977 125.828C125.973 125.466 125.825 125.121 125.567 124.867C125.308 124.613 124.959 124.471 124.595 124.472H96.4165Z" fill="#F9FAFB"/>
+        <path d="M98.6033 126.533C98.4142 126.533 98.227 126.572 98.0535 126.647C97.88 126.722 97.7238 126.831 97.5946 126.969C97.4654 127.106 97.366 127.269 97.3024 127.446C97.2389 127.623 97.2126 127.811 97.2252 127.999L99.7653 165.656C99.7896 166.003 99.9453 166.329 100.201 166.567C100.457 166.805 100.793 166.937 101.143 166.938H119.868C120.219 166.937 120.555 166.805 120.811 166.567C121.067 166.329 121.222 166.003 121.247 165.656L123.787 127.999C123.799 127.811 123.773 127.623 123.709 127.446C123.646 127.269 123.546 127.106 123.417 126.969C123.288 126.831 123.132 126.722 122.958 126.647C122.785 126.572 122.598 126.533 122.408 126.533H98.6033Z" fill="#5850EC"/>
+        <path d="M106.914 132.993C106.768 132.993 106.627 133.051 106.524 133.154C106.42 133.257 106.362 133.397 106.362 133.542V136.566C106.362 136.712 106.42 136.851 106.524 136.954C106.627 137.057 106.768 137.115 106.914 137.115H111.611C111.757 137.115 111.898 137.057 112.001 136.954C112.105 136.851 112.163 136.712 112.163 136.566V133.542C112.163 133.397 112.105 133.257 112.001 133.154C111.898 133.051 111.757 132.993 111.611 132.993H106.914Z" fill="#F9FAFB"/>
+        <path d="M112.163 140.964C112.017 140.964 111.876 141.022 111.773 141.125C111.669 141.228 111.611 141.367 111.611 141.513V144.537C111.611 144.683 111.669 144.822 111.773 144.925C111.876 145.028 112.017 145.086 112.163 145.087H116.86C117.006 145.086 117.147 145.028 117.25 144.925C117.354 144.822 117.412 144.683 117.412 144.537V141.513C117.412 141.367 117.354 141.228 117.25 141.125C117.147 141.022 117.006 140.964 116.86 140.964H112.163Z" fill="#F9FAFB"/>
+        <path d="M107.191 147.56C107.044 147.561 106.904 147.619 106.8 147.722C106.697 147.825 106.638 147.964 106.638 148.11V151.134C106.638 151.279 106.697 151.419 106.8 151.522C106.904 151.625 107.044 151.683 107.191 151.683H111.887C112.034 151.683 112.174 151.625 112.278 151.522C112.381 151.419 112.44 151.279 112.44 151.134V148.11C112.44 147.964 112.381 147.825 112.278 147.722C112.174 147.619 112.034 147.561 111.887 147.56H107.191Z" fill="#F9FAFB"/>
+        <path d="M17.9653 131.662C19.4029 132.136 20.4153 133.353 21.2577 134.546C22.126 135.776 22.9219 137.111 24.1086 138.071C24.6069 138.502 25.1917 138.823 25.8241 139.012C26.4565 139.201 27.1221 139.254 27.7768 139.168C29.0779 138.973 30.181 138.068 30.3789 136.733C30.6394 134.976 29.4029 133.349 28.3182 132.098L28.0252 132.802C29.7535 132.987 31.2561 133.968 32.8387 134.599C34.355 135.203 36.1485 135.533 37.6633 134.745C38.8256 134.14 39.5503 132.93 39.7959 131.676C40.0471 130.308 39.837 128.895 39.1981 127.658C38.3918 126.018 37.0695 124.692 35.7869 123.415L35.3837 124.105C37.2906 124.389 39.4167 124.655 41.0713 123.436C41.7331 122.972 42.205 122.287 42.4008 121.505C42.5695 120.641 42.4259 119.746 41.9955 118.977C41.1255 117.291 39.4834 116.103 38.0112 114.972C34.5767 112.33 30.8554 110.08 26.917 108.263C26.4364 108.041 26.0149 108.751 26.4987 108.975C29.8726 110.534 33.0892 112.41 36.1046 114.577C37.5553 115.621 39.0884 116.697 40.2973 118.021C41.3235 119.144 42.2583 120.863 41.1374 122.253C39.819 123.887 37.4333 123.583 35.604 123.309C35.5165 123.288 35.4244 123.296 35.3416 123.331C35.2587 123.366 35.1895 123.427 35.1442 123.504C35.0989 123.582 35.0799 123.672 35.0901 123.761C35.1003 123.85 35.1392 123.933 35.2008 123.999C37.1125 125.901 39.3828 128.186 39.0504 131.114C38.9243 132.225 38.3949 133.359 37.4018 133.946C36.052 134.744 34.3638 134.333 33.0042 133.781C31.3536 133.111 29.8328 132.171 28.0252 131.977C27.6357 131.936 27.5229 132.44 27.7322 132.681C28.6092 133.692 29.6612 135.008 29.5833 136.426C29.5182 137.612 28.4786 138.321 27.3638 138.388C24.528 138.559 23.0963 135.622 21.6586 133.695C20.7486 132.476 19.6688 131.356 18.1856 130.867C17.6782 130.699 17.4607 131.495 17.9653 131.662H17.9653Z" fill="#5850EC"/>
+    </g>
+    <defs>
+        <clipPath id="clip0_423_725">
+            <rect width="142" height="168.063" fill="white" transform="translate(0 0.936646)"/>
+        </clipPath>
+    </defs>
+</svg>
+
+      </div>
+      <p class="mb-4 text-xl font-bold text-gray-500">404 error</p>
+      <p class="mb-4 text-2xl font-bold text-gray-700">Sorry, we can't find that page.</p>
+      <p class="mb-8 text-gray-700">That's all we know, but you can try:</p>
+      <ul class="mb-6 ml-6 list-disc">
+        <li>Double checking the URL for errors or typos </li>
+        <li>Double checking the content wasn't moved to another URL</li>
+        <li>Contacting the content owner to ask</li>
+        <li>
+          Contact us at <a href="/cdn-cgi/l/email-protection#5c2f292c2c332e281c3b2e393d282d29392f28353332723f33"><span class="__cf_email__" data-cfemail="ff8c8a8f8f908d8bbf988d9a9e8b8e8a9a8c8b969091d19c90">[email&#160;protected]</span></a>
+        </li>
+      </ul>
+      <div class="tablet:flex-row tablet:space-y-0 tablet:justify-center flex flex-col items-center space-y-6 text-center">
+          <a class="shadow border border-transparent text-sm rounded-md text-white bg-indigo-600 hover:bg-indigo-500 hover:text-white focus:outline-none focus:border-indigo-700 focus:ring-indigo transition duration-150 ease-in-out px-4 py-2.5 tablet:mr-6" href="/">Go to homepage</a>
+          <a class="cursor-pointer items-center justify-center font-medium focus:ring focus:ring-blue focus:outline-none border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 active:bg-gray-50 active:text-gray-800 focus:border-blue-300 text-sm leading-5 px-4 py-2.5 rounded-md" href="https://greatquestion.co/support">Visit help center</a>
+      </div>
+    </div>
+</div>
+
+    
+  
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=">
+  (function(){var e=window;var t=document;var n=function(){n.e(arguments)};n.q=[];n.e=function(e){n.q.push(e)};e.Pylon=n;var r=function(){var e=t.createElement("script");e.setAttribute("type","text/javascript");e.setAttribute("async","true");e.setAttribute("src","https://widget.usepylon.com/widget/542f7462-ff89-4321-b40d-8f822d01fdf0");var n=t.getElementsByTagName("script")[0];n.parentNode.insertBefore(e,n)};if(t.readyState==="complete"){r()}else if(e.addEventListener){e.addEventListener("load",r,false)}})();
+  </script>
+
+    <!-- Start of HubSpot Embed Code -->
+  <script nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=" type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/20721882.js"></script>
+  <!-- End of HubSpot Embed Code -->
+  <script type="text/javascript" src="https://cdn.vitally.io/vitally.js/v1/vitally.js" defer nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE="></script>
+<script type="text/javascript" nonce="hiZZg6ANS7rJ6Zp5TlaXLEZrfTW+8Sg49u/cjzwg6yE=" >
+  !function(n,t,r){for(var i=n[t]=n[t]||[],o=function(r){i[r]=i[r]||function(){for(var n=[],t=0;t<arguments.length;t++)n[t]=arguments[t];return i.push([r,n])}},u=0,c=["init","user","account","track","nps"];u<c.length;u++){o(c[u])}}(window,"Vitally");
+
+  Vitally.init('ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmhkV1FpT2lJNU9Ua3lORGhoTmkwM1pqVXlMVFEyT1dZdFlUQmhZUzAwT1dJNVpHSTRPVFprT1RBaUxDSmhjR2tpT2lKbE9XWXdNRGN3TUMwMFptUXhMVFEzWVRJdFlqZ3lOQzFrWkdGa01HUmxaakExWlRnaUxDSnpaV01pT2lKaVltVTBOVEEzWXlKOS5XWE5aWFViN0ZQdFhyc2RScmZPUzB6UXVvdkY2Y1VoY05WdXBOUUtab1c4Og==','https://greatquestion.api.vitally.io/analytics/v1');
+
+  Vitally.nps('survey', {
+    productName: 'Great Question',
+    autoLoadSegment: true,
+    delay: 1000
+  });
+</script>
+
+
+
+  </body>
+</html>
